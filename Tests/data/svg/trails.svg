@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="0 0 400 300">
+<defs><path id="scaled" transform="translate(230 20) scale(2 1)" d="M0 40Q40 0 80 40"/><path id="said" pathLength="10" d="M20 240C70 200 120 200 170 240"/></defs>
+<g fill="none" stroke="#bbb"><path id="wave" d="M20 60C60 0 80 0 115 60S170 120 210 60"/><path id="loop" d="M50 140a40 40 0 1 1 80 0a40 40 0 1 1 -80 0z"/>
+<path id="corners" d="M160 170l40-40 40 40M270 170l40-40 40 40"/><path id="low" d="M210 240C260 200 310 280 360 240"/></g>
+<g font-family="DejaVu Sans" font-size="14">
+<text><textPath xlink:href="#wave">AVA offices, down and up, and beyond the end</textPath></text>
+<text font-size="12" x="10"><textPath href="#scaled">not <tspan fill="#c00" font-weight="bold">scaled</tspan> itself</textPath></text>
+<text text-anchor="middle"><textPath xlink:href="#loop" startOffset="25%">all the way round</textPath></text>
+<text><textPath xlink:href="#loop" startOffset="50%" side="right">inside</textPath></text>
+<text><textPath xlink:href="#corners"> over corners <tspan dy="-4">and</tspan><tspan dx="4" dy="4"> gaps</tspan> </textPath> after</text>
+<text text-anchor="end"><textPath xlink:href="#said" startOffset="9">at nine of ten</textPath></text>
+<text><textPath xlink:href="#low" textLength="120">wide</textPath></text>
+<text><textPath xlink:href="#low" startOffset="-10" fill="none" stroke="#036" stroke-width=".5" dominant-baseline="hanging">cut and below, <tspan x="100">placed</tspan></textPath></text>
+<text x="20" y="280">before <textPath xlink:href="#none">left out</textPath></text>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+The files in this folder were written for Typeproof, apart from what is named here and from the data in `glyphlist.txt`,
+`zapfdingbats.txt` and `standardwidths.txt`, whose terms are at their beginning.
+
+
+`transformLine` in `Jpeg.lean` follows `jidctflt.c` from the JPEG software of the Independent JPEG Group, which says:
+
+  Copyright (C) 1994-1998, Thomas G. Lane.
+  Modified 2010-2017 by Guido Vollbeding.
+  This file is part of the Independent JPEG Group's software.
+  For conditions of distribution and use, see the accompanying README file.
+
+That README is in `README.ijg`. The steps were written again in Lean and changed: there is one function for rows and columns, it counts
+in double precision, and what multiplies by the quantization table and rounds to bytes is our own and stands elsewhere. Nothing else
+of the software is here.
+
+`Code` in the same file builds its tables as `stb_image.h` 2.34 does, by Sean Barrett and others, which is in the public domain.
+
+
+`Code`, `Code.ofLengths` and `Code.find` in `Inflate.lean` follow `puff.c`, which comes with zlib 1.3.1. They were written again in Lean
+and changed: the bits of a code come as a number, and the answer is a symbol together with the length of its code. The rest of
+`Inflate.lean` is our own. This is not puff, which has this notice:
+
+  Copyright (C) 2002-2013 Mark Adler, all rights reserved
+  version 2.3, 21 Jan 2013
+
+  This software is provided 'as-is', without any express or implied
+  warranty.  In no event will the author be held liable for any damages
+  arising from the use of this software.
+
+  Permission is granted to anyone to use this software for any purpose,
+  including commercial applications, and to alter it and redistribute it
+  freely, subject to the following restrictions:
+
+  1. The origin of this software must not be misrepresented; you must not
+     claim that you wrote the original software. If you use this software
+     in a product, an acknowledgment in the product documentation would be
+     appreciated but is not required.
+  2. Altered source versions must be plainly marked as such, and must not be
+     misrepresented as being the original software.
+  3. This notice may not be removed or altered from any source distribution.
+
+  Mark Adler    madler@alumni.caltech.edu
+
+
+`Deflate.lean` is our own, but looks for copies in the way of zlib, and moves its window as zlib does. It is not zlib, which has this
+notice:
+
+  Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler
+
+  This software is provided 'as-is', without any express or implied
+  warranty.  In no event will the authors be held liable for any damages
+  arising from the use of this software.
+
+  Permission is granted to anyone to use this software for any purpose,
+  including commercial applications, and to alter it and redistribute it
+  freely, subject to the following restrictions:
+
+  1. The origin of this software must not be misrepresented; you must not
+     claim that you wrote the original software. If you use this software
+     in a product, an acknowledgment in the product documentation would be
+     appreciated but is not required.
+  2. Altered source versions must be plainly marked as such, and must not be
+     misrepresented as being the original software.
+  3. This notice may not be removed or altered from any source distribution.
+
+  Jean-loup Gailly        Mark Adler
+  jloup@gzip.org          madler@alumni.caltech.edu
+
+
+`presentation.txt` is made from the Unicode Character Database. The notice for this data is in `Font/OpenType/COPYING`.

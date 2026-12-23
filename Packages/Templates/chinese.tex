@@ -1,0 +1,30 @@
+% !TeX program = xelatex
+\documentclass{ctexart}
+
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\title{@title@}
+\author{@author@}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+摘要用几句话说明本文研究的问题、所用的方法和得到的结果。
+\end{abstract}
+
+\section{引言}
+
+在这里写正文，编译后页面会显示在旁边。段落之间空一行。中文与 English 之间的间距会自动调整。
+
+行内公式如 $e^{i\pi} + 1 = 0$ 写在两个美元符号之间，单独成行并带编号的公式写成
+\begin{equation}
+  \int_0^\infty e^{-x^2} \, dx = \frac{\sqrt{\pi}}{2}.
+  \label{eq:gauss}
+\end{equation}
+正文中可以用式~\eqref{eq:gauss} 引用它。
+
+\end{document}

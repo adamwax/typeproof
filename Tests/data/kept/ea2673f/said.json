@@ -1,0 +1,842 @@
+{
+ "ada": [
+  {
+   "id": "adc341df164a312b546d3f65590a5598",
+   "name": "Our paper",
+   "role": "owner",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "editor"
+    },
+    {
+     "user": "cyd",
+     "role": "commenter"
+    }
+   ],
+   "links": [],
+   "files": [
+    {
+     "id": "0dc07da5e8f74699942ac4cc1e12c103",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "73352a420480f872",
+     "revision": 622,
+     "text": " word\n∑w\n∑ woär∑ d word ä wäor wordrä\n∑ \n word wo\nrdd\n∑ w∑∑ r∑\n  woärä\n ∑ d do\nnä ord\n∑ä d\ndä wo wordrd{ \n∑ \n w \nwordoärd\nä\n∑ ∑ wwo\n\när∑ ∑  w\nd∑ ddä\nä wäord∑r  \nr w∑ o\nrädää\nä∑∑∑\n ä\n\nr\nd w∑ä word äor\nd∑   wo äwor∑ ∑  \n r∑ ∑ word wr wordd wo∑ rdora \n wordäwor∑wor∑ d \nwoä\nräd wo\nrd wordä∑∑  ∑ \nät ∑ \n\n\nä wo\nrd worädwo\n word∑ word \n w ∑ wordoär wo∑ d w \n wo∑ rä∑ w\n ä∑ orä wo∑ rdd\n ääd äw\nrdä∑ ärrr w∑ ord\nddä∑∑ ä  wor wordd  \n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797987596709,
+       "text": "4a8a9372d9827480"
+      },
+      {
+       "revision": 602,
+       "authors": [
+        "ada",
+        "ben"
+       ],
+       "time": 1797987600981,
+       "text": "ff3095ab90d11a0f"
+      },
+      {
+       "revision": 603,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797987600981,
+       "text": "8eb1ac61c93d50e1"
+      },
+      {
+       "revision": 622,
+       "authors": [
+        "ben",
+        "ada"
+       ],
+       "time": 1797987600989,
+       "text": "73352a420480f872"
+      }
+     ]
+    },
+    {
+     "id": "2f6d030e14a0e9a199735c8ad50a67a4",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "4cc45516b074b0ef5d37f465bba1c1d2",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "881a3d59b5b1be7d5cb00a0e5c94a778",
+     "parent": "chapters",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "chapters",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "intro",
+     "parent": "chapters",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ben"
+       ],
+       "time": 1797987596731,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "0dc07da5e8f74699942ac4cc1e12c103",
+   "words": [
+    "Blatt"
+   ],
+   "comments": [
+    [
+     "draft",
+     {
+      "doc": "intro",
+      "words": "pdf",
+      "remarks": [
+       {
+        "id": "deed-8",
+        "author": "cyd",
+        "time": 1797987596766,
+        "text": "Why this?",
+        "revised": null
+       }
+      ],
+      "done": null
+     }
+    ],
+    [
+     "leaf",
+     {
+      "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+      "words": "🌿",
+      "remarks": [
+       {
+        "id": "deed-4",
+        "author": "cyd",
+        "time": 1797987596764,
+        "text": "Which one?",
+        "revised": null
+       }
+      ],
+      "done": {
+       "user": "ada",
+       "time": 1797987596764
+      }
+     }
+    ],
+    [
+     "size",
+     {
+      "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+      "words": "Größe",
+      "remarks": [
+       {
+        "id": "deed-1",
+        "author": "cyd",
+        "time": 1797987596761,
+        "text": "How large is it?",
+        "revised": 1797987596763
+       },
+       {
+        "id": "deed-2",
+        "author": "ada",
+        "time": 1797987596763,
+        "text": "Very.",
+        "revised": null
+       }
+      ],
+      "done": null
+     }
+    ]
+   ],
+   "marks": [
+    {
+     "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+     "revision": 622,
+     "comment": "leaf",
+     "start": 423,
+     "stop": 423,
+     "isGone": true
+    },
+    {
+     "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+     "revision": 622,
+     "comment": "size",
+     "start": 129,
+     "stop": 211,
+     "isGone": false
+    },
+    {
+     "doc": "intro",
+     "revision": 1,
+     "comment": "draft",
+     "start": 0,
+     "stop": 3,
+     "isGone": false
+    }
+   ]
+  },
+  {
+   "id": "def499b9e68faf8b3a695979cf14cf0d",
+   "name": "My copy",
+   "role": "owner",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "viewer"
+    }
+   ],
+   "links": [
+    {
+     "role": "viewer",
+     "secret": "9cce52476ed389efcf7d6689cc465363"
+    },
+    {
+     "role": "commenter",
+     "secret": "e8f95532a962b8dd18896e619fdd8d2f"
+    }
+   ],
+   "files": [
+    {
+     "id": "1b92ccc07bf0ff02f4ac2910db290f87",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "54c30a18cce1912face3d9d51c402994",
+     "parent": "a170e44b2a204b069d3cf90a1a8b1d94",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "71dc2f8f693e77999df8f40625a2882d",
+     "parent": "a170e44b2a204b069d3cf90a1a8b1d94",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797987596780,
+       "text": "71159902ff099267"
+      }
+     ]
+    },
+    {
+     "id": "a170e44b2a204b069d3cf90a1a8b1d94",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "b53c0ca24e15aea1d77b383348a37d0c",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "4a8a9372d9827480",
+     "revision": 1,
+     "text": "\\section{Größe}\nEin Blatt: 🌿\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797987596780,
+       "text": "4a8a9372d9827480"
+      }
+     ]
+    },
+    {
+     "id": "f79604c1b5cfb11a1210a438af4c0646",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    }
+   ],
+   "root": "b53c0ca24e15aea1d77b383348a37d0c",
+   "words": [],
+   "comments": [],
+   "marks": []
+  }
+ ],
+ "ben": [
+  {
+   "id": "adc341df164a312b546d3f65590a5598",
+   "name": "Our paper",
+   "role": "editor",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "editor"
+    },
+    {
+     "user": "cyd",
+     "role": "commenter"
+    }
+   ],
+   "files": [
+    {
+     "id": "0dc07da5e8f74699942ac4cc1e12c103",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "73352a420480f872",
+     "revision": 622,
+     "text": " word\n∑w\n∑ woär∑ d word ä wäor wordrä\n∑ \n word wo\nrdd\n∑ w∑∑ r∑\n  woärä\n ∑ d do\nnä ord\n∑ä d\ndä wo wordrd{ \n∑ \n w \nwordoärd\nä\n∑ ∑ wwo\n\när∑ ∑  w\nd∑ ddä\nä wäord∑r  \nr w∑ o\nrädää\nä∑∑∑\n ä\n\nr\nd w∑ä word äor\nd∑   wo äwor∑ ∑  \n r∑ ∑ word wr wordd wo∑ rdora \n wordäwor∑wor∑ d \nwoä\nräd wo\nrd wordä∑∑  ∑ \nät ∑ \n\n\nä wo\nrd worädwo\n word∑ word \n w ∑ wordoär wo∑ d w \n wo∑ rä∑ w\n ä∑ orä wo∑ rdd\n ääd äw\nrdä∑ ärrr w∑ ord\nddä∑∑ ä  wor wordd  \n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797987596709,
+       "text": "4a8a9372d9827480"
+      },
+      {
+       "revision": 602,
+       "authors": [
+        "ada",
+        "ben"
+       ],
+       "time": 1797987600981,
+       "text": "ff3095ab90d11a0f"
+      },
+      {
+       "revision": 603,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797987600981,
+       "text": "8eb1ac61c93d50e1"
+      },
+      {
+       "revision": 622,
+       "authors": [
+        "ben",
+        "ada"
+       ],
+       "time": 1797987600989,
+       "text": "73352a420480f872"
+      }
+     ]
+    },
+    {
+     "id": "2f6d030e14a0e9a199735c8ad50a67a4",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "4cc45516b074b0ef5d37f465bba1c1d2",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "881a3d59b5b1be7d5cb00a0e5c94a778",
+     "parent": "chapters",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "chapters",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "intro",
+     "parent": "chapters",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ben"
+       ],
+       "time": 1797987596731,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "0dc07da5e8f74699942ac4cc1e12c103",
+   "words": [
+    "Blatt"
+   ],
+   "comments": [
+    [
+     "draft",
+     {
+      "doc": "intro",
+      "words": "pdf",
+      "remarks": [
+       {
+        "id": "deed-8",
+        "author": "cyd",
+        "time": 1797987596766,
+        "text": "Why this?",
+        "revised": null
+       }
+      ],
+      "done": null
+     }
+    ],
+    [
+     "leaf",
+     {
+      "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+      "words": "🌿",
+      "remarks": [
+       {
+        "id": "deed-4",
+        "author": "cyd",
+        "time": 1797987596764,
+        "text": "Which one?",
+        "revised": null
+       }
+      ],
+      "done": {
+       "user": "ada",
+       "time": 1797987596764
+      }
+     }
+    ],
+    [
+     "size",
+     {
+      "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+      "words": "Größe",
+      "remarks": [
+       {
+        "id": "deed-1",
+        "author": "cyd",
+        "time": 1797987596761,
+        "text": "How large is it?",
+        "revised": 1797987596763
+       },
+       {
+        "id": "deed-2",
+        "author": "ada",
+        "time": 1797987596763,
+        "text": "Very.",
+        "revised": null
+       }
+      ],
+      "done": null
+     }
+    ]
+   ],
+   "marks": [
+    {
+     "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+     "revision": 622,
+     "comment": "leaf",
+     "start": 423,
+     "stop": 423,
+     "isGone": true
+    },
+    {
+     "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+     "revision": 622,
+     "comment": "size",
+     "start": 129,
+     "stop": 211,
+     "isGone": false
+    },
+    {
+     "doc": "intro",
+     "revision": 1,
+     "comment": "draft",
+     "start": 0,
+     "stop": 3,
+     "isGone": false
+    }
+   ]
+  },
+  {
+   "id": "def499b9e68faf8b3a695979cf14cf0d",
+   "name": "My copy",
+   "role": "viewer",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "viewer"
+    }
+   ],
+   "files": [
+    {
+     "id": "1b92ccc07bf0ff02f4ac2910db290f87",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "54c30a18cce1912face3d9d51c402994",
+     "parent": "a170e44b2a204b069d3cf90a1a8b1d94",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "71dc2f8f693e77999df8f40625a2882d",
+     "parent": "a170e44b2a204b069d3cf90a1a8b1d94",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797987596780,
+       "text": "71159902ff099267"
+      }
+     ]
+    },
+    {
+     "id": "a170e44b2a204b069d3cf90a1a8b1d94",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "b53c0ca24e15aea1d77b383348a37d0c",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "4a8a9372d9827480",
+     "revision": 1,
+     "text": "\\section{Größe}\nEin Blatt: 🌿\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797987596780,
+       "text": "4a8a9372d9827480"
+      }
+     ]
+    },
+    {
+     "id": "f79604c1b5cfb11a1210a438af4c0646",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    }
+   ],
+   "root": "b53c0ca24e15aea1d77b383348a37d0c",
+   "words": [],
+   "comments": [],
+   "marks": []
+  }
+ ],
+ "cyd": [
+  {
+   "id": "adc341df164a312b546d3f65590a5598",
+   "name": "Our paper",
+   "role": "commenter",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "editor"
+    },
+    {
+     "user": "cyd",
+     "role": "commenter"
+    }
+   ],
+   "files": [
+    {
+     "id": "0dc07da5e8f74699942ac4cc1e12c103",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "73352a420480f872",
+     "revision": 622,
+     "text": " word\n∑w\n∑ woär∑ d word ä wäor wordrä\n∑ \n word wo\nrdd\n∑ w∑∑ r∑\n  woärä\n ∑ d do\nnä ord\n∑ä d\ndä wo wordrd{ \n∑ \n w \nwordoärd\nä\n∑ ∑ wwo\n\när∑ ∑  w\nd∑ ddä\nä wäord∑r  \nr w∑ o\nrädää\nä∑∑∑\n ä\n\nr\nd w∑ä word äor\nd∑   wo äwor∑ ∑  \n r∑ ∑ word wr wordd wo∑ rdora \n wordäwor∑wor∑ d \nwoä\nräd wo\nrd wordä∑∑  ∑ \nät ∑ \n\n\nä wo\nrd worädwo\n word∑ word \n w ∑ wordoär wo∑ d w \n wo∑ rä∑ w\n ä∑ orä wo∑ rdd\n ääd äw\nrdä∑ ärrr w∑ ord\nddä∑∑ ä  wor wordd  \n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797987596709,
+       "text": "4a8a9372d9827480"
+      },
+      {
+       "revision": 602,
+       "authors": [
+        "ada",
+        "ben"
+       ],
+       "time": 1797987600981,
+       "text": "ff3095ab90d11a0f"
+      },
+      {
+       "revision": 603,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797987600981,
+       "text": "8eb1ac61c93d50e1"
+      },
+      {
+       "revision": 622,
+       "authors": [
+        "ben",
+        "ada"
+       ],
+       "time": 1797987600989,
+       "text": "73352a420480f872"
+      }
+     ]
+    },
+    {
+     "id": "2f6d030e14a0e9a199735c8ad50a67a4",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "4cc45516b074b0ef5d37f465bba1c1d2",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "881a3d59b5b1be7d5cb00a0e5c94a778",
+     "parent": "chapters",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "chapters",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "intro",
+     "parent": "chapters",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ben"
+       ],
+       "time": 1797987596731,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "0dc07da5e8f74699942ac4cc1e12c103",
+   "words": [
+    "Blatt"
+   ],
+   "comments": [
+    [
+     "draft",
+     {
+      "doc": "intro",
+      "words": "pdf",
+      "remarks": [
+       {
+        "id": "deed-8",
+        "author": "cyd",
+        "time": 1797987596766,
+        "text": "Why this?",
+        "revised": null
+       }
+      ],
+      "done": null
+     }
+    ],
+    [
+     "leaf",
+     {
+      "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+      "words": "🌿",
+      "remarks": [
+       {
+        "id": "deed-4",
+        "author": "cyd",
+        "time": 1797987596764,
+        "text": "Which one?",
+        "revised": null
+       }
+      ],
+      "done": {
+       "user": "ada",
+       "time": 1797987596764
+      }
+     }
+    ],
+    [
+     "size",
+     {
+      "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+      "words": "Größe",
+      "remarks": [
+       {
+        "id": "deed-1",
+        "author": "cyd",
+        "time": 1797987596761,
+        "text": "How large is it?",
+        "revised": 1797987596763
+       },
+       {
+        "id": "deed-2",
+        "author": "ada",
+        "time": 1797987596763,
+        "text": "Very.",
+        "revised": null
+       }
+      ],
+      "done": null
+     }
+    ]
+   ],
+   "marks": [
+    {
+     "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+     "revision": 622,
+     "comment": "leaf",
+     "start": 423,
+     "stop": 423,
+     "isGone": true
+    },
+    {
+     "doc": "0dc07da5e8f74699942ac4cc1e12c103",
+     "revision": 622,
+     "comment": "size",
+     "start": 129,
+     "stop": 211,
+     "isGone": false
+    },
+    {
+     "doc": "intro",
+     "revision": 1,
+     "comment": "draft",
+     "start": 0,
+     "stop": 3,
+     "isGone": false
+    }
+   ]
+  }
+ ],
+ "git": {
+  "password": "typeproof_60bawdwmmhqwbr24ygysndej69",
+  "list": [
+   {
+    "id": "e394074d1f4617a9d65318efee781a42bcabca9404eca30488e76008f310123f",
+    "name": "laptop",
+    "made": 1797987596794,
+    "used": 1797987596795
+   }
+  ]
+ }
+}

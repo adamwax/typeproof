@@ -1,0 +1,66 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,tikz,hyperref,xcolor,enumitem,caption,float,array,multicol,fancyvrb,listings,endnotes}
+\DeclareMathOperator{\argmax}{arg\,max}
+\begin{document}
+\section{Heading \texorpdfstring{$x$}{x} here}\label{sec:a}
+\begin{tikzpicture}
+\node[draw] (a) {Node text};
+\node[draw] (b) at (3,0) {Other \textbf{node}};
+\draw[->] (a) -- node[above] {edge} (b);
+\end{tikzpicture}
+\textcolor{red}{Red words}, \href{https://example.org}{link text} and \url{https://example.org/path}.
+Section \ref{sec:a}, \autoref{sec:a}, citation \cite{knuth} and \cite{knuth,lamport}.
+\begin{equation}
+\argmax_{x \in \mathbb{R}} f(x) = \left( \sum_{i=1}^{n} \begin{pmatrix} p & q \\ r & s \end{pmatrix} \right)
+\end{equation}
+\begin{equation*}
+\begin{cases} u & \text{if } v > 0 \\ w & \text{otherwise} \end{cases}
+\end{equation*}
+\begin{figure}[H]
+\centering
+\fbox{Boxed figure}
+\caption{Caption words}
+\end{figure}
+\begin{tabular}{|p{3cm}|>{\bfseries}l|}
+Paragraph cell & bold column
+\end{tabular}
+\begin{enumerate}[label=(\alph*)]
+\item Lettered
+\item List
+\end{enumerate}
+\parbox{4cm}{A small box of words}
+\begin{minipage}{4cm}Another small page\end{minipage}
+\MakeUppercase{upper words} \underline{underlined}
+\begin{multicols}{2}
+Text in columns goes here and there and on and on until both of them have some of it.
+\end{multicols}
+\begin{lstlisting}[language=C]
+int x = 42; // comment
+\end{lstlisting}
+\VerbatimInput{part.tex}
+Words\endnote{Text of a note with \emph{stress}} and \detokenize{more words}.
+\theendnotes
+\begin{thebibliography}{9}
+\bibitem{knuth} Donald Knuth, \emph{Computers}.
+\bibitem{lamport} Leslie Lamport.
+\end{thebibliography}
+\end{document}
+
+1: \section{Heading
+1: \ref{sec:a}
+section1: \autoref{sec:a}
+1: \cite{knuth} and
+12: \cite{knuth,lamport}
+argmax: \argmax_{x
+1: \end{equation}
+Figure1: \caption{Caption
+a: \item Lettered
+b: \item List
+UPPERWORDS: \MakeUppercase{upper
+1: \endnote{Text
+Notes: \theendnotes
+1: } and \detokenize
+References: thebibliography}
+1: \bibitem{knuth}
+2: \bibitem{lamport}
+1: \end{document}

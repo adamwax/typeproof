@@ -1,0 +1,545 @@
+{
+ "ada": [
+  {
+   "id": "346dc219c39377cdf01ba66dd7b3d4d5",
+   "name": "My copy",
+   "role": "owner",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "viewer"
+    }
+   ],
+   "links": [
+    {
+     "role": "viewer",
+     "secret": "49bb52a3870dd1956ed2f3d890f63a3c"
+    }
+   ],
+   "files": [
+    {
+     "id": "40a4375fbea8a8ca87f8291dfd213cea",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "6018221b05115479cccc0e8e8db606f2",
+     "parent": "bf4843ce8d7742c9d50d72ea4b327f78",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "bf4843ce8d7742c9d50d72ea4b327f78",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "d21cea39b733430f5ad8f40d5295d5fd",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "f0581f4188a30dc4dda13764f83b6ff4",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "4a8a9372d9827480",
+     "revision": 1,
+     "text": "\\section{Größe}\nEin Blatt: 🌿\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797956606291,
+       "text": "4a8a9372d9827480"
+      }
+     ]
+    },
+    {
+     "id": "f0ccb680f5830e7976de9d97670d36f3",
+     "parent": "bf4843ce8d7742c9d50d72ea4b327f78",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797956606291,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "f0581f4188a30dc4dda13764f83b6ff4"
+  },
+  {
+   "id": "6ee5c939f8ec296da6112be1d8611238",
+   "name": "Our paper",
+   "role": "owner",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "editor"
+    },
+    {
+     "user": "cyd",
+     "role": "viewer"
+    }
+   ],
+   "links": [],
+   "files": [
+    {
+     "id": "355f185cda227fdae44b5fd02b6bfc1a",
+     "parent": "chapters",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "6df4c8a473de0c651a1d51d286c7cf82",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "e2676d525cc81e45",
+     "revision": 622,
+     "text": "ä∑ä\n wo\nrd\n \n∑ ∑ wordwä word∑ä    wo\n\nr\ndw\nrd∑ ord∑ä äo∑ \n∑ r d\n∑  wo wo wordrdrääär\nd{äääG∑\n ä\n wordß\n∑\n äwo∑ rd\näo wordwor ä  rdwo\n\nd\n\n∑  w\näor\nd äw wordordä\n word∑ ∑ rä \n word\n\n wo\n∑ ää\n∑ ∑\n E∑   woää w∑ or∑ä  wor∑ dä\nd\nw∑ ∑ äo wr\ndä∑ \n \n\n worädwä ääo∑ äärä w d∑ ord ∑ wo wordräd∑ ∑∑∑   \nw\n woräd   w word word∑ oärd∑\n∑ word or w\no\nrd äworddw wäordoä\nrd woä∑\n\n woor∑ dd ä\nä∑ word  ∑ ∑ \nä\n\näo\n\n∑ rä wd∑ ä\nt word ∑  woärdä\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797956606217,
+       "text": "4a8a9372d9827480"
+      },
+      {
+       "revision": 602,
+       "authors": [
+        "ada",
+        "ben"
+       ],
+       "time": 1797956606922,
+       "text": "78259994834b0d4b"
+      },
+      {
+       "revision": 603,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797956606923,
+       "text": "9d4c753b9d70eed1"
+      },
+      {
+       "revision": 622,
+       "authors": [
+        "ben",
+        "ada"
+       ],
+       "time": 1797956606935,
+       "text": "e2676d525cc81e45"
+      }
+     ]
+    },
+    {
+     "id": "82d9c730ddefea263478e39d8ecb793e",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "c00216757f657773296ba49cf515fc1c",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "chapters",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "intro",
+     "parent": "chapters",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ben"
+       ],
+       "time": 1797956606246,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "6df4c8a473de0c651a1d51d286c7cf82"
+  }
+ ],
+ "ben": [
+  {
+   "id": "346dc219c39377cdf01ba66dd7b3d4d5",
+   "name": "My copy",
+   "role": "viewer",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "viewer"
+    }
+   ],
+   "files": [
+    {
+     "id": "40a4375fbea8a8ca87f8291dfd213cea",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "6018221b05115479cccc0e8e8db606f2",
+     "parent": "bf4843ce8d7742c9d50d72ea4b327f78",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "bf4843ce8d7742c9d50d72ea4b327f78",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "d21cea39b733430f5ad8f40d5295d5fd",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "f0581f4188a30dc4dda13764f83b6ff4",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "4a8a9372d9827480",
+     "revision": 1,
+     "text": "\\section{Größe}\nEin Blatt: 🌿\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797956606291,
+       "text": "4a8a9372d9827480"
+      }
+     ]
+    },
+    {
+     "id": "f0ccb680f5830e7976de9d97670d36f3",
+     "parent": "bf4843ce8d7742c9d50d72ea4b327f78",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "cyd"
+       ],
+       "time": 1797956606291,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "f0581f4188a30dc4dda13764f83b6ff4"
+  },
+  {
+   "id": "6ee5c939f8ec296da6112be1d8611238",
+   "name": "Our paper",
+   "role": "editor",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "editor"
+    },
+    {
+     "user": "cyd",
+     "role": "viewer"
+    }
+   ],
+   "files": [
+    {
+     "id": "355f185cda227fdae44b5fd02b6bfc1a",
+     "parent": "chapters",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "6df4c8a473de0c651a1d51d286c7cf82",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "e2676d525cc81e45",
+     "revision": 622,
+     "text": "ä∑ä\n wo\nrd\n \n∑ ∑ wordwä word∑ä    wo\n\nr\ndw\nrd∑ ord∑ä äo∑ \n∑ r d\n∑  wo wo wordrdrääär\nd{äääG∑\n ä\n wordß\n∑\n äwo∑ rd\näo wordwor ä  rdwo\n\nd\n\n∑  w\näor\nd äw wordordä\n word∑ ∑ rä \n word\n\n wo\n∑ ää\n∑ ∑\n E∑   woää w∑ or∑ä  wor∑ dä\nd\nw∑ ∑ äo wr\ndä∑ \n \n\n worädwä ääo∑ äärä w d∑ ord ∑ wo wordräd∑ ∑∑∑   \nw\n woräd   w word word∑ oärd∑\n∑ word or w\no\nrd äworddw wäordoä\nrd woä∑\n\n woor∑ dd ä\nä∑ word  ∑ ∑ \nä\n\näo\n\n∑ rä wd∑ ä\nt word ∑  woärdä\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797956606217,
+       "text": "4a8a9372d9827480"
+      },
+      {
+       "revision": 602,
+       "authors": [
+        "ada",
+        "ben"
+       ],
+       "time": 1797956606922,
+       "text": "78259994834b0d4b"
+      },
+      {
+       "revision": 603,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797956606923,
+       "text": "9d4c753b9d70eed1"
+      },
+      {
+       "revision": 622,
+       "authors": [
+        "ben",
+        "ada"
+       ],
+       "time": 1797956606935,
+       "text": "e2676d525cc81e45"
+      }
+     ]
+    },
+    {
+     "id": "82d9c730ddefea263478e39d8ecb793e",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "c00216757f657773296ba49cf515fc1c",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "chapters",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "intro",
+     "parent": "chapters",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ben"
+       ],
+       "time": 1797956606246,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "6df4c8a473de0c651a1d51d286c7cf82"
+  }
+ ],
+ "cyd": [
+  {
+   "id": "6ee5c939f8ec296da6112be1d8611238",
+   "name": "Our paper",
+   "role": "viewer",
+   "members": [
+    {
+     "user": "ada",
+     "role": "owner"
+    },
+    {
+     "user": "ben",
+     "role": "editor"
+    },
+    {
+     "user": "cyd",
+     "role": "viewer"
+    }
+   ],
+   "files": [
+    {
+     "id": "355f185cda227fdae44b5fd02b6bfc1a",
+     "parent": "chapters",
+     "name": "notes.tex",
+     "kind": "file",
+     "bytes": "e3b0c44298fc1c14",
+     "revision": 0,
+     "text": "",
+     "versions": []
+    },
+    {
+     "id": "6df4c8a473de0c651a1d51d286c7cf82",
+     "parent": null,
+     "name": "main.tex",
+     "kind": "file",
+     "bytes": "e2676d525cc81e45",
+     "revision": 622,
+     "text": "ä∑ä\n wo\nrd\n \n∑ ∑ wordwä word∑ä    wo\n\nr\ndw\nrd∑ ord∑ä äo∑ \n∑ r d\n∑  wo wo wordrdrääär\nd{äääG∑\n ä\n wordß\n∑\n äwo∑ rd\näo wordwor ä  rdwo\n\nd\n\n∑  w\näor\nd äw wordordä\n word∑ ∑ rä \n word\n\n wo\n∑ ää\n∑ ∑\n E∑   woää w∑ or∑ä  wor∑ dä\nd\nw∑ ∑ äo wr\ndä∑ \n \n\n worädwä ääo∑ äärä w d∑ ord ∑ wo wordräd∑ ∑∑∑   \nw\n woräd   w word word∑ oärd∑\n∑ word or w\no\nrd äworddw wäordoä\nrd woä∑\n\n woor∑ dd ä\nä∑ word  ∑ ∑ \nä\n\näo\n\n∑ rä wd∑ ä\nt word ∑  woärdä\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797956606217,
+       "text": "4a8a9372d9827480"
+      },
+      {
+       "revision": 602,
+       "authors": [
+        "ada",
+        "ben"
+       ],
+       "time": 1797956606922,
+       "text": "78259994834b0d4b"
+      },
+      {
+       "revision": 603,
+       "authors": [
+        "ada"
+       ],
+       "time": 1797956606923,
+       "text": "9d4c753b9d70eed1"
+      },
+      {
+       "revision": 622,
+       "authors": [
+        "ben",
+        "ada"
+       ],
+       "time": 1797956606935,
+       "text": "e2676d525cc81e45"
+      }
+     ]
+    },
+    {
+     "id": "82d9c730ddefea263478e39d8ecb793e",
+     "parent": null,
+     "name": "chart.png",
+     "kind": "file",
+     "bytes": "539d14ec9fc3a3ed",
+     "reason": "That file is not text."
+    },
+    {
+     "id": "c00216757f657773296ba49cf515fc1c",
+     "parent": null,
+     "name": "old.tex",
+     "kind": "file",
+     "bytes": "7076ae01dbfc936f",
+     "reason": "That file is not in UTF-8. TeX can read it, but to edit it here, save it in UTF-8 and upload it again."
+    },
+    {
+     "id": "chapters",
+     "parent": null,
+     "name": "chapters",
+     "kind": "folder"
+    },
+    {
+     "id": "intro",
+     "parent": "chapters",
+     "name": "intro.tex",
+     "kind": "file",
+     "bytes": "71159902ff099267",
+     "revision": 1,
+     "text": "pdf of the introduction\n",
+     "versions": [
+      {
+       "revision": 1,
+       "authors": [
+        "ben"
+       ],
+       "time": 1797956606246,
+       "text": "71159902ff099267"
+      }
+     ]
+    }
+   ],
+   "root": "6df4c8a473de0c651a1d51d286c7cf82"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+% !TeX program = xelatex
+\documentclass{article}
+
+\usepackage[hangul]{kotex}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+
+\title{@title@}
+\author{@author@}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+이 글에서 다루는 문제와 방법, 얻은 결과를 몇 문장으로 요약합니다.
+\end{abstract}
+
+\section{서론}
+
+여기에 본문을 쓰고 컴파일하면 옆에 결과가 나타납니다. 문단 사이에는 빈 줄을 넣습니다.
+
+문장 안의 수식은 $e^{i\pi} + 1 = 0$처럼 달러 기호 사이에 씁니다. 번호가 붙는 별행 수식은 다음과 같이 씁니다.
+\begin{equation}
+  \int_0^\infty e^{-x^2} \, dx = \frac{\sqrt{\pi}}{2}
+  \label{eq:gauss}
+\end{equation}
+본문에서는 식~\eqref{eq:gauss}\와 같이 인용합니다.
+
+\end{document}

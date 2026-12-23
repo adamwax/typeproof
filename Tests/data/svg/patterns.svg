@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<defs>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3" fill="#c33"/></pattern>
+<pattern id="turned" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="8" fill="#36c"/></pattern>
+<pattern id="share" width=".25" height=".5"><rect width="10" height="10" fill="#393"/><path d="M0 0l15 15" stroke="black"/></pattern>
+<pattern id="view" width="20" height="20" patternUnits="userSpaceOnUse" viewBox="0 0 4 4"><path d="M0 0h2v2h2v2h-2v-2h-2z" fill="#a5a"/></pattern>
+<pattern id="moved" x="5" y="5" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#088"/></pattern>
+<pattern id="child" xlink:href="#moved" patternTransform="scale(2)"/>
+</defs>
+<rect x="10" y="10" width="90" height="60" fill="url(#dots)" stroke="black"/>
+<rect x="110" y="10" width="90" height="60" fill="url(#turned)" stroke="black"/>
+<rect x="210" y="10" width="100" height="60" fill="url(#share)" stroke="black"/>
+<rect x="10" y="85" width="90" height="60" fill="url(#view)" stroke="black"/>
+<rect x="110" y="85" width="90" height="60" fill="url(#moved)" stroke="black"/>
+<rect x="210" y="85" width="100" height="60" fill="url(#child)" stroke="black"/>
+<circle cx="60" cy="190" r="30" fill="none" stroke="url(#dots)" stroke-width="20"/>
+<g transform="translate(120 160) scale(1.5)"><rect width="50" height="40" fill="url(#dots)"/></g>
+<text x="215" y="215" font-family="DejaVu Sans" font-weight="bold" font-size="60" fill="url(#turned)">AB</text>
+</svg>

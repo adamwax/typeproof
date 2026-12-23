@@ -1,0 +1,51 @@
+\documentclass[11pt,openany]{book}
+\usepackage{imakeidx}
+\makeindex[intoc]
+\makeindex[name=persons,title=Persons,options=-s iso]
+\newcommand{\person}[2]{#1 #2\index[persons]{#2, #1}}
+\title{Two Indexes at the End}
+\author{A. Compositor}
+\date{4 July 1776}
+\begin{document}
+\frontmatter
+\maketitle
+\tableofcontents
+
+\chapter{Preface}
+Nobody reads an index\index{index} from beginning to end, but everybody has looked for something in one and not found
+it. This small book has two of them, so that the program that sorts\index{sorting} them has something to do. The first
+one is for things and the second for persons, such as \person{Pehong}{Chen} and \person{Leslie}{Lamport}.
+
+\mainmatter
+\chapter{Entries}
+\index{entry|(}
+An entry\index{entry|textbf} has a word and a page number. It can have entries below it\index{entry!below another}, and
+these can have some of their own\index{entry!below another!and another}. There are no more levels than that.
+
+A word can be sorted by something else than what is printed. The letter~$\alpha$\index{alpha@$\alpha$} comes among the
+words with~a, \TeX\index{TeX@\TeX} among those with~t, and \verb+\index+\index{index@\verb+\index+} next to its name.
+Symbols such as the plus sign\index{+} come before numbers such as~10\index{10} and~9\index{9}, which are sorted by their
+size.
+
+An exclamation mark\index{exclamation mark ("!)} has a meaning in an entry, and so do the at sign\index{at sign ("@)} and the
+bar\index{bar ("|)}. A quotation mark before them takes it away.
+
+\newpage
+Some entries go on for several pages, like the one for this chapter. It has begun on the page before, and ends on the
+next one. \person{Donald E.}{Knuth} set his own indexes in this way.
+
+\newpage
+Others only say where to look: whoever wants to know about lemmas\index{lemma|see{entry}} has to look elsewhere.
+\index{entry|)}
+
+\chapter{Pages}
+Three pages in a row are one range\index{range}, and two are not.
+\newpage
+This is the second page about ranges\index{range}, and also one about sorting\index{sorting}.
+\newpage
+This is the third\index{range}. \person{Leslie}{Lamport} is here again, and capital letters\index{Letters, capital} are
+sorted with small ones\index{letters, small}.
+
+\printindex
+\printindex[persons]
+\end{document}

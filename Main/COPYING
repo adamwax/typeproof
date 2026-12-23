@@ -1,0 +1,172 @@
+Lean 4.37.1 links parts of the following into every program that it builds. None of it is in this repository. What is in the client for
+the browser is in `Wasm/COPYING`.
+
+
+GMP 6.3.0 (https://gmplib.org) calculates with large numbers. Its code is unchanged and has this notice:
+
+  Copyright 1991, 1993-1997, 1999-2016, 2020, 2021 Free Software Foundation, Inc.
+
+  The GNU MP Library is free software; you can redistribute it and/or modify
+  it under the terms of either:
+
+    * the GNU Lesser General Public License as published by the Free
+      Software Foundation; either version 3 of the License, or (at your
+      option) any later version.
+
+  or
+
+    * the GNU General Public License as published by the Free Software
+      Foundation; either version 2 of the License, or (at your option) any
+      later version.
+
+  or both in parallel, as here.
+
+  The GNU MP Library is distributed in the hope that it will be useful, but
+  WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY
+  or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+  for more details.
+
+  You should have received copies of the GNU General Public License and the
+  GNU Lesser General Public License along with the GNU MP Library.  If not,
+  see https://www.gnu.org/licenses/.
+
+Typeproof uses GMP under the GNU Lesser General Public License, version 3, which is in `Main/COPYING.LESSERv3` and builds on the GNU
+General Public License in `Main/COPYINGv3`. They hold for GMP, not for the rest of Typeproof. Whoever passes on a finished program has
+to pass on this notice and both texts with it, and to say where to find the source:
+
+- of GMP: https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz
+- of Lean: https://github.com/leanprover/lean4/tree/v4.37.1
+- of Typeproof, for the version that the program was built from
+
+To build the programs with another GMP, configure it with `--with-pic` and put its `libgmp.a` in place of `lib/libgmp.a` in the folder
+that `lean --print-prefix` names. Then delete `.lake/build/bin` and build again.
+
+
+CaDiCaL 3.0.1 (https://github.com/arminbiere/cadical) solves logic problems for Lean. Typeproof has no use for it, but Lean links it into
+every program. It is under the MIT licence below:
+
+  Copyright (c) 2016-2021 Armin Biere, Johannes Kepler University Linz, Austria
+  Copyright (c) 2020-2021 Mathias Fleury, Johannes Kepler University Linz, Austria
+  Copyright (c) 2020-2021 Nils Froleyks, Johannes Kepler University Linz, Austria
+  Copyright (c) 2022-2026 Katalin Fazekas, Vienna University of Technology, Austria
+  Copyright (c) 2021-2026 Armin Biere, University of Freiburg, Germany
+  Copyright (c) 2021-2026 Mathias Fleury, University of Freiburg, Germany
+  Copyright (c) 2023-2026 Florian Pollitt, University of Freiburg, Germany
+  Copyright (c) 2024-2026 Tobias Faller, University of Freiburg, Germany
+
+
+libuv 1.53.0 (https://libuv.org) reads files and talks to the network. It is under the MIT licence below:
+
+  Copyright (c) 2015-present libuv project contributors.
+  Copyright Joyent, Inc. and other Node contributors. All rights reserved.
+
+Its files `queue.h` and `heap-inl.h` have this notice:
+
+  Copyright (c) 2013, Ben Noordhuis <info@bnoordhuis.nl>
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+`inet.c` has this one:
+
+  Copyright (c) 2004 by Internet Systems Consortium, Inc. ("ISC")
+  Copyright (c) 1996-1999 by Internet Software Consortium.
+
+  Permission to use, copy, modify, and distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND ISC DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS.  IN NO EVENT SHALL ISC BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT
+  OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+And `tree.h` has this one:
+
+  Copyright 2002 Niels Provos <provos@citi.umich.edu>
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions
+  are met:
+  1. Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+  2. Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+
+  THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+mimalloc 3.4.5 (https://github.com/microsoft/mimalloc) manages the memory. It is under the MIT licence below:
+
+  Copyright (c) 2018-2025 Microsoft Corporation, Daan Leijen
+
+
+libc++, libc++abi, libunwind and compiler-rt, from LLVM 23.1.3 (https://llvm.org), are what every program in C++ needs. Parts of them are
+in the programs for Linux. On a Mac they belong to the system. LLVM is under the Apache License, Version 2.0, which is in `LICENSE`, with
+this exception:
+
+  As an exception, if, as a result of your compiling your source code, portions
+  of this Software are embedded into an Object form of such source code, you
+  may redistribute such embedded portions in such Object form without complying
+  with the conditions of Sections 4(a), 4(b) and 4(d) of the License.
+
+Older parts of them are under the MIT licence below:
+
+  Copyright (c) 2009-2014 by the contributors listed in CREDITS.TXT
+  Copyright (c) 2009-2015 by the contributors listed in CREDITS.TXT
+
+
+glibc (https://www.gnu.org/software/libc) belongs to the system, but the code that starts a program comes from it, and is in the programs
+for Linux: from glibc 2.26 for x86-64, and from 2.27 for arm64. The source is at https://ftp.gnu.org/gnu/glibc/. It is copyright of the
+Free Software Foundation, Inc., and under the GNU Lesser General Public License, version 2.1 or later. Its files, except for `csu/init.c`
+and `sysdeps/aarch64/start.S`, also say:
+
+  In addition to the permissions in the GNU Lesser General Public
+  License, the Free Software Foundation gives you unlimited
+  permission to link the compiled version of this file with other
+  programs, and to distribute those programs without any restriction
+  coming from the use of this file.
+
+
+The MIT licence:
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.

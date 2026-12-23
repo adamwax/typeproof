@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<style>
+/* A comment { } */
+rect { fill: #ccc; stroke-width: 2 }
+.a { fill: #e66 } .b.c { fill: #6e6 }
+#d { fill: #66e }
+g.outer rect.a { stroke: black }
+g > .direct { fill: orange }
+.x, .y { fill: purple; }
+rect.important { fill: teal !important }
+[data-kind="k"] { fill: hotpink }
+rect:first-child { stroke: #a0a }
+.a + .next { fill: brown }
+@media print { .printed { fill: #0aa } }
+.thick { stroke-width: 6 } .thinner { stroke-width: -1 }
+</style>
+<g><rect x="10" y="10" width="40" height="30"/></g>
+<rect class="a" x="60" y="10" width="40" height="30"/>
+<rect class="next" x="110" y="10" width="40" height="30"/>
+<rect class="b c" x="160" y="10" width="40" height="30"/>
+<rect class="b" x="210" y="10" width="40" height="30" fill="black"/>
+<rect id="d" class="a" x="260" y="10" width="40" height="30"/>
+<g class="outer"><path d=""/><g><rect class="a" x="10" y="60" width="40" height="30"/></g><rect class="direct" x="60" y="60" width="40" height="30"/></g>
+<rect class="x" x="110" y="60" width="40" height="30"/>
+<rect class="important" style="fill:red" x="160" y="60" width="40" height="30"/>
+<rect data-kind="k" x="210" y="60" width="40" height="30"/>
+<rect class="a" style="fill: rgb(10%, 60%, 90%); stroke: #000; stroke-width: 4px" x="260" y="60" width="40" height="30"/>
+<g color="#7a3"><rect x="10" y="110" width="40" height="30" style="fill:currentColor"/><rect x="60" y="110" width="40" height="30" style="fill:currentColor" color="#37a"/></g>
+<g fill="#a37" stroke="#333"><circle cx="130" cy="125" r="15"/><circle cx="180" cy="125" r="15" fill="none"/><circle cx="230" cy="125" r="15" style="fill:inherit"/></g>
+<rect class="printed" x="260" y="110" width="40" height="30"/>
+<g style="stroke:none">
+<circle cx="25" cy="180" r="15" fill="hsl(210, 80%, 40%)"/><circle cx="65" cy="180" r="15" fill="rgba(200,30,30,.5)"/>
+<circle cx="105" cy="180" r="15" fill="#83f"/><circle cx="145" cy="180" r="15" fill="LightSeaGreen"/>
+<circle cx="185" cy="180" r="15" fill="#123456" opacity=".4"/><circle cx="225" cy="180" r="15" fill="rgb(300,100,-5)"/>
+<circle cx="265" cy="180" r="15" fill="nonsense" stroke="black"/></g>
+<path class="thick thinner" d="M10 220H310" stroke="#555"/>
+</svg>

@@ -1,0 +1,72 @@
+\documentclass[12pt,a4paper,oneside]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage[left=3.5cm,right=2.5cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage[nottoc]{tocbibind}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\onehalfspacing
+
+% To compile only the chapter that you are writing, take away the first
+% percent sign of the next line. The numbers of the others stay the same.
+% \includeonly{chapters/background}
+
+\begin{document}
+
+\frontmatter
+
+\begin{titlepage}
+  \centering
+  {\Large Name of the University\par}
+  \medskip
+  {\large Name of the Department\par}
+  \vfill
+  {\Huge\bfseries @title@\par}
+  \vfill
+  {\Large @author@\par}
+  \vfill
+  A thesis submitted for the degree of\par
+  {\large Name of the Degree\par}
+  \bigskip
+  Supervisor: Name of the Supervisor\par
+  \bigskip
+  \today\par
+\end{titlepage}
+
+\chapter{Abstract}
+
+Say on one page what the thesis is about, how you went about it, and what
+is new.
+
+\chapter{Acknowledgements}
+
+Thank those without whom this would not have been possible.
+
+\tableofcontents
+
+\mainmatter
+
+\include{chapters/introduction}
+\include{chapters/background}
+\include{chapters/conclusion}
+
+\appendix
+
+\include{chapters/appendix}
+
+\backmatter
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

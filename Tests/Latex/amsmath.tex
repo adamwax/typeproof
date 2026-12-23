@@ -1,0 +1,125 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\numberwithin{equation}{section}
+\allowdisplaybreaks
+\begin{document}
+\section{Displays}
+A single equation has a number unless it asks for none:
+\begin{equation}
+  \label{eq:euler}
+  \zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p\ \text{prime}} \frac{1}{1-p^{-s}},
+  \qquad \Re s > 1,
+\end{equation}
+\begin{equation*}
+  \lim_{x\to 0} \frac{\sin x}{x} = 1.
+\end{equation*}
+Several can be aligned, and each line of~\eqref{eq:first} and~\eqref{eq:last} has a number of its own:
+\begin{align}
+  \label{eq:first}
+  f(x) &= x^2 + 2x + 1 & g(x) &= \sqrt[3]{x+1} \\
+       &= (x+1)^2      &      &= \bigl(x+1\bigr)^{1/3} \notag \\
+  \intertext{and after a remark between the lines}
+  \label{eq:last}
+  h(x) &= \binom{n}{k} x^k & k(x) &= \dfrac{\tfrac12 x}{\cfrac{1}{1+\cfrac{1}{x}}}.
+\end{align}
+A long formula is split over lines:
+\begin{multline}
+  (a+b+c+d+e)^2 = a^2+b^2+c^2+d^2+e^2 + 2ab+2ac+2ad+2ae \\
+  + 2bc+2bd+2be \\
+  + 2cd+2ce+2de,
+\end{multline}
+or gathered without any alignment:
+\begin{gather}
+  \iint_D f\,dA \quad \iiint_V f\,dV \quad \idotsint f \\
+  \oint_{\partial D} P\,dx + Q\,dy = \iint_D \left( \frac{\partial Q}{\partial x}
+    - \frac{\partial P}{\partial y} \right) dx\,dy. \tag{Green}
+\end{gather}
+The whole of the next display has one number:
+\begin{equation}
+  \begin{split}
+    \lvert x+y \rvert^2 &= \langle x+y, x+y \rangle \\
+      &= \lvert x \rvert^2 + 2\langle x,y \rangle + \lvert y \rvert^2 \\
+      &\le \bigl(\lvert x \rvert + \lvert y \rvert\bigr)^2.
+  \end{split}
+\end{equation}
+\begin{subequations}
+\begin{align}
+  \nabla\cdot\mathbf{E} &= \frac{\rho}{\varepsilon_0}, & \nabla\cdot\mathbf{B} &= 0, \\
+  \nabla\times\mathbf{E} &= -\frac{\partial\mathbf{B}}{\partial t}, &
+  \nabla\times\mathbf{B} &= \mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}.
+\end{align}
+\end{subequations}
+
+\section{Pieces}
+Cases and matrices:
+\[
+  \lvert x \rvert =
+  \begin{cases}
+    x  & \text{if } x \ge 0, \\
+    -x & \text{otherwise,}
+  \end{cases}
+  \qquad
+  \begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1}
+  = \frac{1}{ad-bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix},
+  \qquad
+  \begin{vmatrix} 1 & \cdots & n \\ \vdots & \ddots & \vdots \\ n & \hdotsfor{1} & 1 \end{vmatrix}
+  \ne \begin{Vmatrix} 0 \end{Vmatrix}.
+\]
+Operators with limits, as in $\tr A = \sum_i a_{ii}$ and
+\[
+  \argmax_{\substack{x \in X \\ x \ne 0}} \varphi(x),
+  \quad \sideset{_1^2}{_3^4}\prod_{k}, \quad
+  A \xrightarrow[\text{below}]{\text{above}} B \xleftarrow{f} C, \quad
+  \overset{*}{X} \underset{*}{Y}, \quad
+  \overline{\underbrace{x_1+\dots+x_n}_{n}}, \quad \boxed{E=mc^2}.
+\]
+Fonts and symbols: $\mathbb{R}^n \subset \mathcal{H}$, $\mathfrak{g} \cong \mathfrak{sl}_2$, $\mathrm{d}x$,
+$\mathsf{T}$, $\boldsymbol{\alpha} \cdot \mathbf{v}$, $\nexists x\colon x \nleq x$, $f\colon A \twoheadrightarrow B$,
+$a \equiv b \pmod{m}$, $\gcd(a,b) \bmod c$, $\widehat{xyz} + \widetilde{abc} + \vec{v} + \ddot{x} + \dddot{y}$,
+$\Biggl\{ \Biggr\rangle \lfloor x \rfloor \lceil y \rceil \Bigm| \biggl/ \biggr\Downarrow$.
+
+\section{Statements}
+\begin{definition}
+  A number is \emph{perfect} if it is the sum of its proper divisors.
+\end{definition}
+\begin{lemma}
+  \label{lem:mersenne}
+  If $2^p-1$ is prime, then so is $p$.
+\end{lemma}
+\begin{proof}
+  If $p=ab$ with $a,b>1$, then $2^a-1$ divides $2^{ab}-1$, since
+  \[ 2^{ab}-1 = \bigl(2^a-1\bigr)\bigl(1+2^a+2^{2a}+\dots+2^{(b-1)a}\bigr). \qedhere \]
+\end{proof}
+\begin{theorem}[Euclid]
+  If $2^p-1$ is prime, then $2^{p-1}(2^p-1)$ is perfect.
+\end{theorem}
+\begin{proof}
+  Let $q=2^p-1$. The divisors of $2^{p-1}q$ are $1,2,\dots,2^{p-1}$ and $q,2q,\dots,2^{p-1}q$, and all of them add up
+  to $(1+q)(2^p-1)=2^p q$, which is twice the number itself. By Lemma~\ref{lem:mersenne} the exponent is prime, but
+  that was not needed here. The paragraph goes on for a while with inline formulas such as $x_1,x_2,\dots,x_n$ and
+  $\frac{a}{b}+\frac{c}{d}=\frac{ad+bc}{bd}$, where a line can end after a relation or a binary operation, as in
+  $a+b+c+d+e+f+g+h=i+j+k+l+m+n+o+p+q+r+s+t+u+v+w+x+y+z$, and where the lines have to make room for the taller
+  parts of the formulas in them.
+\end{proof}
+\begin{align*}
+  \cos 2\theta &= \cos^2\theta - \sin^2\theta \\
+               &= 2\cos^2\theta - 1, \\
+  \sin 2\theta &= 2\sin\theta\cos\theta, \\
+  \tan 2\theta &= \frac{2\tan\theta}{1-\tan^2\theta}, \\
+  e^{i\theta} &= \cos\theta + i\sin\theta.
+\end{align*}
+\begin{flalign}
+  && x &= 1, & y &= 2, &&\\
+  && x &= 10, & y &= 20. &&
+\end{flalign}
+\begin{alignat}{2}
+  10x+\phantom{0}y &= 3, &\quad &\text{first}\\
+  x-10y &= 4, && \text{second}
+\end{alignat}
+\end{document}

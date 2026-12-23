@@ -1,0 +1,448 @@
+name = "typeproof"
+version = "0.1.0"
+defaultTargets = ["typeproof", "leantex"]
+testDriver = "tests"
+moreLeancArgs = ["-Wno-incompatible-library-redeclaration"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Collab"
+globs = ["Collab.*"]
+
+[[lean_lib]]
+name = "Net"
+
+[[lean_lib]]
+name = "Store"
+
+[[lean_lib]]
+name = "Packages"
+globs = ["Packages.+"]
+needs = ["templates"]
+
+[[input_dir]]
+name = "templates"
+path = "Packages/Templates"
+text = true
+
+[[lean_lib]]
+name = "Git"
+globs = ["Git.+"]
+
+[[lean_lib]]
+name = "Setup"
+globs = ["Setup.+"]
+
+[[lean_lib]]
+name = "Tex"
+
+[[lean_lib]]
+name = "Font"
+needs = ["fontTables"]
+
+[[input_dir]]
+name = "fontTables"
+path = "Font/OpenType"
+text = true
+filter.extension = ["txt"]
+
+[[lean_lib]]
+name = "Pdf"
+needs = ["remedies"]
+
+[[input_file]]
+name = "remedies"
+path = "Pdf/remedies.txt"
+text = true
+
+[[lean_lib]]
+name = "Ps"
+globs = ["Ps.+"]
+
+[[lean_lib]]
+name = "Dvips"
+globs = ["Dvips.+"]
+
+[[lean_lib]]
+name = "Bib"
+globs = ["Bib.+"]
+
+[[lean_lib]]
+name = "Xml"
+
+[[lean_lib]]
+name = "Svg"
+globs = ["Svg.+"]
+
+[[lean_lib]]
+name = "Biber"
+globs = ["Biber.+"]
+
+[[lean_lib]]
+name = "Index"
+globs = ["Index.+"]
+
+[[lean_lib]]
+name = "Mf"
+globs = ["Mf.+"]
+
+[[lean_lib]]
+name = "Latex"
+globs = ["Latex.+"]
+
+[[lean_lib]]
+name = "Spell"
+globs = ["Spell.+"]
+needs = ["englishWords"]
+
+[[input_file]]
+name = "englishWords"
+path = "Spell/English.txt"
+text = true
+
+[[lean_lib]]
+name = "Pygments"
+globs = ["Pygments.+"]
+needs = ["pygmentsTables"]
+
+[[input_dir]]
+name = "pygmentsTables"
+path = "Pygments/Tables"
+text = true
+
+[[lean_lib]]
+name = "Web"
+
+[[lean_exe]]
+name = "typeproof"
+root = "Main.Server"
+
+[[lean_exe]]
+name = "leantex"
+root = "Main.Tex"
+
+[[lean_exe]]
+name = "leanbib"
+root = "Main.Bib"
+
+[[lean_exe]]
+name = "leanbiber"
+root = "Main.Biber"
+
+[[lean_exe]]
+name = "biber-data"
+root = "Main.BiberData"
+
+[[lean_exe]]
+name = "leanindex"
+root = "Main.Index"
+
+[[lean_exe]]
+name = "leanmf"
+root = "Main.Metafont"
+
+[[lean_exe]]
+name = "latex-format"
+root = "Main.LatexFormat"
+needs = ["leantex"]
+
+[[lean_exe]]
+name = "start"
+root = "Main.Start"
+needs = ["typeproof", "leantex", "leanbib", "leanbiber", "leanindex", "build-web", "Web"]
+
+[[lean_exe]]
+name = "release"
+root = "Main.Release"
+needs = ["typeproof", "leantex", "leanbib", "leanbiber", "leanindex", "build-web", "Web"]
+
+[[lean_lib]]
+name = "CollabTests"
+roots = ["Tests.Collab", "Tests.CollabBench"]
+
+[[lean_lib]]
+name = "AxiomTests"
+roots = ["Tests.Axioms"]
+
+[[lean_exe]]
+name = "test-collab"
+root = "Tests.Collab"
+
+[[lean_exe]]
+name = "bench-collab"
+root = "Tests.CollabBench"
+
+[[lean_lib]]
+name = "ServerTests"
+roots = ["Tests.Server", "Tests.StandIn"]
+
+[[lean_exe]]
+name = "test-server"
+root = "Tests.Server"
+needs = ["typeproof", "leantex", "leanbib", "leanbiber", "leanindex", "test-leantex"]
+
+[[lean_exe]]
+name = "test-leantex"
+root = "Tests.StandIn"
+
+[[lean_exe]]
+name = "test-git"
+root = "Tests.Git"
+
+[[lean_exe]]
+name = "pltotf"
+root = "Main.PlToTf"
+
+[[lean_exe]]
+name = "tftopl"
+root = "Main.TfToPl"
+
+[[lean_exe]]
+name = "dvitype"
+root = "Main.DviType"
+
+[[lean_exe]]
+name = "fetch-latex"
+root = "Main.FetchLatex"
+
+[[lean_exe]]
+name = "fetch-references"
+root = "Main.FetchReferences"
+
+[[lean_exe]]
+name = "list-fonts"
+root = "Main.ListFonts"
+
+[[lean_lib]]
+name = "PdfTestSupport"
+roots = ["Tests.PdfSupport", "Tests.PdfDvi", "Tests.PdfDrawing", "Tests.PdfFile", "Tests.PdfPages", "Tests.PdfWords"]
+
+[[lean_exe]]
+name = "test-flate"
+root = "Tests.Flate"
+
+[[lean_exe]]
+name = "test-tfm"
+root = "Tests.Tfm"
+
+[[lean_exe]]
+name = "test-type1"
+root = "Tests.Type1"
+
+[[lean_lib]]
+name = "FontTestSupport"
+roots = ["Tests.TexLive", "Tests.Typesetting"]
+
+[[lean_exe]]
+name = "test-glyph-names"
+root = "Tests.GlyphNames"
+
+[[lean_exe]]
+name = "test-shaping"
+root = "Tests.Shaping"
+
+[[lean_exe]]
+name = "test-virtual"
+root = "Tests.Virtual"
+
+[[lean_exe]]
+name = "test-mismatches"
+root = "Tests.Mismatches"
+
+[[lean_exe]]
+name = "test-pdf-images"
+root = "Tests.PdfImages"
+
+[[lean_exe]]
+name = "test-pdf-read"
+root = "Tests.PdfRead"
+
+[[lean_exe]]
+name = "test-pdf-write"
+root = "Tests.PdfWrite"
+
+[[lean_exe]]
+name = "pdf-tool"
+root = "Tests.PdfTool"
+
+[[lean_exe]]
+name = "test-ps"
+root = "Tests.Ps"
+
+[[lean_exe]]
+name = "test-dvips"
+root = "Tests.Dvips"
+needs = ["leantex", "latex-format"]
+
+[[lean_exe]]
+name = "ps-tool"
+root = "Tests.PsTool"
+
+[[lean_lib]]
+name = "TexTestSupport"
+roots = ["Tests.TripSupport"]
+
+[[lean_exe]]
+name = "test-memory"
+root = "Tests.Memory"
+
+[[lean_exe]]
+name = "test-trip"
+root = "Tests.Trip"
+
+[[lean_exe]]
+name = "test-trap"
+root = "Tests.Trap"
+
+[[lean_exe]]
+name = "test-bitmaps"
+root = "Tests.Bitmaps"
+needs = ["leantex"]
+
+[[lean_exe]]
+name = "test-commands"
+root = "Tests.Commands"
+needs = ["leantex"]
+
+[[lean_exe]]
+name = "test-latex-index"
+root = "Tests.LatexIndex"
+
+[[lean_exe]]
+name = "test-latexmkrc"
+root = "Tests.Latexmkrc"
+
+[[lean_exe]]
+name = "test-latexmk"
+root = "Tests.Latexmk"
+needs = ["leantex", "leanbib", "leanbiber", "leanindex", "latex-format"]
+
+[[lean_exe]]
+name = "test-etrip"
+root = "Tests.ETrip"
+
+[[lean_exe]]
+name = "test-directions"
+root = "Tests.Directions"
+
+[[lean_exe]]
+name = "test-errors"
+root = "Tests.Errors"
+
+[[lean_exe]]
+name = "test-rerun"
+root = "Tests.Rerun"
+
+[[lean_exe]]
+name = "test-specials"
+root = "Tests.Specials"
+
+[[lean_exe]]
+name = "test-lost-letters"
+root = "Tests.LostLetters"
+needs = ["leantex", "latex-format"]
+
+[[lean_exe]]
+name = "test-sources"
+root = "Tests.Sources"
+
+[[lean_exe]]
+name = "test-stay"
+root = "Tests.Stay"
+needs = ["leantex", "latex-format"]
+
+[[lean_lib]]
+name = "WebTests"
+roots = ["Tests.Web"]
+
+[[lean_exe]]
+name = "test-templates"
+root = "Tests.Templates"
+needs = ["leantex", "leanbib", "leanbiber", "leanindex", "latex-format"]
+
+[[lean_exe]]
+name = "test-web"
+root = "Tests.Web"
+
+[[lean_lib]]
+name = "WasmVersion"
+roots = ["Wasm.Version"]
+
+[[lean_exe]]
+name = "build-web"
+root = "Wasm.Build"
+
+[[lean_exe]]
+name = "test-web-wire"
+root = "Tests.WebWire"
+
+[[lean_lib]]
+name = "BrowserTests"
+roots = ["Tests.Browser", "Tests.EndToEnd", "Tests.LongRun", "Tests.TryRelease"]
+
+[[lean_exe]]
+name = "test-browser"
+root = "Tests.Browser"
+
+[[lean_exe]]
+name = "test-painting"
+root = "Tests.Painting"
+
+[[lean_exe]]
+name = "test-end-to-end"
+root = "Tests.EndToEnd"
+needs = ["start"]
+
+[[lean_exe]]
+name = "long-run"
+root = "Tests.LongRun"
+needs = ["start"]
+
+[[lean_exe]]
+name = "try-release"
+root = "Tests.TryRelease"
+
+[[lean_exe]]
+name = "test-bib"
+root = "Tests.Bib"
+needs = ["leanbib"]
+
+[[lean_exe]]
+name = "test-biber"
+root = "Tests.Biber"
+needs = ["leanbiber"]
+
+[[lean_exe]]
+name = "test-index"
+root = "Tests.Index"
+needs = ["leanindex", "leantex", "latex-format"]
+
+[[lean_exe]]
+name = "test-pygments"
+root = "Tests.Pygments"
+needs = ["leantex", "latex-format"]
+
+[[lean_exe]]
+name = "test-externalize"
+root = "Tests.Externalize"
+needs = ["leantex", "latex-format"]
+
+[[lean_exe]]
+name = "test-spell"
+root = "Tests.Spell"
+
+[[lean_exe]]
+name = "test-svg"
+root = "Tests.Svg"
+needs = ["leantex", "latex-format"]
+
+[[lean_exe]]
+name = "test-line-ends"
+root = "Tests.LineEnds"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests.All"

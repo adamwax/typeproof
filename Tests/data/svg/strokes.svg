@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<g fill="none" stroke="#357" stroke-width="12">
+<path d="M20 50l20-30 20 30"/>
+<path d="M80 50l20-30 20 30" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140 50l20-30 20 30" stroke-linejoin="bevel" stroke-linecap="square"/>
+<path d="M210 50l8-30 8 30"/>
+<path d="M250 50l8-30 8 30" stroke-miterlimit="10"/>
+</g>
+<g stroke="black" stroke-width="5">
+<path d="M10 80h300" stroke-dasharray="20 10"/>
+<path d="M10 95h300" stroke-dasharray="20,10,5" stroke-dashoffset="15"/>
+<path d="M10 110h300" stroke-dasharray="0 12" stroke-linecap="round"/>
+<path d="M10 125h300" stroke-dasharray="none"/>
+</g>
+<g fill="none" stroke="#a33" stroke-width="2">
+<circle r="10" transform="translate(40 180) scale(3 1.5)"/>
+<circle r="10" transform="translate(120 180) skewX(40)" stroke-width="5" stroke-dasharray="6 3"/>
+<rect x="-20" y="-20" width="40" height="40" transform="translate(200 185) rotate(30)" stroke-width=".2em"/>
+<rect x="240" y="160" width="60" height="50" stroke-width="0"/>
+<rect x="250" y="165" width="50" height="40" stroke="orange" fill="#036" stroke-width="10" paint-order="stroke"/>
+</g>
+<path d="M10 230h300" stroke="#0a0" stroke-opacity=".6" stroke-width="8"/>
+<path d="M30 215v20" stroke="#0a0" stroke-width="8" stroke-opacity=".5"/>
+</svg>

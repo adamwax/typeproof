@@ -1,0 +1,14 @@
+The files in this folder are a port of Metafont 2.71828182 to Lean. Its source, `mf.web`, has this notice:
+
+% This program is copyright (C) 1984 by D. E. Knuth; all rights are reserved.
+% Unlimited copying and redistribution of this file are permitted as long
+% as this file is not modified. Modifications are permitted, but only if
+% the resulting file is not named mf.web. (The WEB system provides
+% for alterations via an auxiliary file; the master file should stay intact.)
+% In other words, METAFONT is under essentially the same ground rules as TeX.
+
+% TeX is a trademark of the American Mathematical Society.
+% METAFONT is a trademark of Addison-Wesley Publishing Company.
+
+`Foundry.lean` finds the source of a font and runs Metafont on it in the same way as TeX Live's scripts `mktexmf`, `mktextfm`
+and `mktexpk`. Thomas Esser wrote them, the last two with Karl Berry and Olaf Weber, and they are in the public domain.

@@ -1,0 +1,30 @@
+% !TeX program = xelatex
+\documentclass[xelatex,ja=standard]{bxjsarticle}
+
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+
+\title{@title@}
+\author{@author@}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+この論文で扱う問題と、その方法、得られた結果を数文でまとめます。
+\end{abstract}
+
+\section{はじめに}
+
+ここに本文を書いてコンパイルすると、隣にページが表示されます。段落の間には空行を入れます。日本語と English の間の空きは自動で調整されます。
+
+文中の数式は $e^{i\pi} + 1 = 0$ のようにドル記号で囲みます。番号付きの別行立ての数式は次のように書きます。
+\begin{equation}
+  \int_0^\infty e^{-x^2} \, dx = \frac{\sqrt{\pi}}{2}
+  \label{eq:gauss}
+\end{equation}
+本文からは式~\eqref{eq:gauss} のように参照できます。
+
+\end{document}

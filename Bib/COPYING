@@ -1,0 +1,18 @@
+The files in this folder are a port of BibTeX 0.99e to Lean. Its source, `bibtex.web`, has this notice:
+
+This program is copyright (C) 1985, 1988, 2010, 2025 by Oren Patashnik; all rights are reserved.
+
+This program, BibTeX, is available under the same terms as Donald Knuth's TeX program.
+
+`tex.web` has these terms:
+
+Unlimited copying and redistribution of this file are permitted as long as this file is not modified. Modifications are
+permitted, but only if the resulting file is not named tex.web.
+
+
+The port also has the changes that TeX Live makes to BibTeX. They are in the file `bibtex.ch`, which Howard Trickey began and
+Tim Morgan, Karl Berry and others continued. The file doesn't name its terms, but the manual of Web2c, to which it
+belongs, says: "The Stanford TeX programs and Web2c system itself are in the public domain (https://tug.org/texlive/copying.html).
+The sources may be copied verbatim, or used as the starting point of new software under different names; however, per the wishes of
+the authors, they should be modified only through a .ch file, but this is in the nature of a development request rather than a legal
+requirement."

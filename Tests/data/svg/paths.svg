@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<path d="M10 10h40v30H30l-20 10z" fill="#c33"/>
+<path d="M 60,10 70,40 80,10 90,40 m 10,0 0,-30 20,0" fill="none" stroke="black" stroke-width="2"/>
+<path d="M130 40C130 0 170 0 170 40S210 80 210 40s40-30 40 10" fill="none" stroke="#06c" stroke-width="4"/>
+<path d="M10 100Q30 60 50 100T90 100t40 0q10-30 20 0" fill="none" stroke="#090" stroke-width="3"/>
+<path d="M170 100a20 20 0 0 1 40 0a10 10 0 1 0 20 0A30 15 30 0 0 290 90z" fill="#fd8" stroke="#a50"/>
+<path d="M20 150a25 15 0 0140 20a25 15 0 1140 20" fill="none" stroke="red" stroke-width="2"/>
+<path d="M110 150a5 5 0 1 1 60 30" fill="none" stroke="blue" stroke-width="2"/>
+<path d="M190,150c10,0,20,10,20,20s10,20,20,20h.5.5v-10-10l1e1-5 5-1E1z" fill="#8ad"/>
+<path d="M260 140l20 40-40 0zm0 15 0 20 10 0z" fill="#555"/>
+<path d="M260 190l20 40-40 0zm0 15 0 20 10 0z" fill="#555" fill-rule="evenodd"/>
+<path d="M20 210 L60 210 Lx 100 230" fill="none" stroke="brown" stroke-width="5"/>
+<path d="M80 210z M100 210 l0 0 M120 210h20z l10 20" fill="none" stroke="#333" stroke-width="6" stroke-linecap="round"/>
+<path d="L 10 10" stroke="red"/>
+<path d="M160 200a0 10 0 0 1 20 20M190 220a10 10 0 0 1 0 0h15" fill="none" stroke="magenta" stroke-width="3"/>
+</svg>

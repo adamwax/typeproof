@@ -1,0 +1,75 @@
+% !TeX program = xelatex
+\documentclass{article}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\newcommand{\twice}[1]{\textbf{#1#1}}
+\newcommand{\greet}[2][hey]{(#1 #2)}
+\newtheorem{thm}{Theorem}
+\title{A title of \emph{mixed} words}
+\author{Ada Lovelace\thanks{Supported by nobody at all.}}
+\date{May 1843}
+\begin{document}
+\maketitle
+\tableofcontents
+\section{First heading}
+Plain words, \textbf{bold ones} and \emph{more \textit{nested} text}.
+A note\footnote{Hidden words with \textbf{bold} in them.} follows.
+Macros: \twice{ab}, \greet{you} and \greet[ho]{there}.
+Zwölf Boxkämpfer jagen Viktor quer über den großen Sylter Deich.
+Cafe\'e and na\"{\i}ve, \c{c}a. An --- office ``quoted'' waffle.
+Ελλάδα and Москва, a well-known in-ter-face.
+\section*{Second heading with \texttt{code}}
+\begin{align}
+a &= b + c \label{one} \\
+d &= \frac{e}{f} - \sqrt{g}
+\end{align}
+See (\ref{one}).
+\begin{table}
+\centering
+\begin{tabular}{lr@{ to }c}
+one & two & three \\
+\multicolumn{2}{c}{wide cell} & four
+\end{tabular}
+\caption{A caption for \emph{this} table.}
+\end{table}
+\begin{thm}[Noted]
+Every theorem is true.
+\end{thm}
+\begin{itemize}
+\item Alpha
+\item[Beta] gamma
+\end{itemize}
+\verb|verbatim text| ends.
+\begin{verbatim}
+  int main() { return 0; }
+\end{verbatim}
+\input{part}
+\end{document}
+
+Contents: \tableofcontents
+1First: \tableofcontents
+he: \tableofcontents
+ding: bleofcontents
+1: \tableofcontents
+1: \section{First
+1: \footnote{Hidden
+ab: }, \greet{you}
+hey: greet{you}
+ho: greet[ho]{there}
+ve: {\i}ve
+a: {c}a.
+quoted: uoted''
+1: \
+2: lign}
+1: \ref{one}
+T: thm}[Noted]
+eorem: m}[Noted]
+1: thm}[Noted]
+Noted: hm}[Noted]
+1: \footnote{Hidden
+Table: \caption{A caption
+1: \caption{A caption
+1: \item Numbered
+1: \item Numbered
+2: \item Things
+2: \end{document}

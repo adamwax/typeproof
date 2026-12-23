@@ -1,0 +1,22 @@
+The files in this folder, and what `Tex/Engine` does when `eTeXMode` is on, are a port of the change file `etex.ch` to Lean. The
+port was made for Typeproof in December 2026, so that its TeX engine has e-TeX's extensions. It is not e-TeX, whose name belongs
+to the NTS group. `etex.ch` comes with this notice:
+
+% e-TeX is copyright (C) 1999-2012 by P. Breitenlohner (1994,98 by the NTS
+% team); all rights are reserved. Copying of this file is authorized only if
+% (1) you are P. Breitenlohner, or if (2) you make absolutely no changes to
+% your copy. (Programs such as TIE allow the application of several change
+% files to tex.web; the master files tex.web and etex.ch should stay intact.)
+
+e-TeX's legal page, https://tug.ctan.org/systems/doc/etex/legal.html, says about programs like this one: "In creating e-TeX, we
+have followed his example: we release e-TeX to the world under exactly the same conditions as Don released TeX." Those are the
+following, in `tex.web`:
+
+% This program is copyright (C) 1982 by D. E. Knuth; all rights are reserved.
+% Unlimited copying and redistribution of this file are permitted as long
+% as this file is not modified. Modifications are permitted, but only if
+% the resulting file is not named tex.web.
+
+`Tex/Engine` also has some of the changes that TeX Live makes to TeX. They are in files of Web2c, each of which says that it is in the
+public domain: `tex.ch`, by Tim Morgan and many others, `partoken.ch` and `tracingstacklevels.ch`, by Petr Olšák, `showstream.ch`, by
+Marcel Krüger, and `unbalanced-braces.ch`, by David Fuchs.

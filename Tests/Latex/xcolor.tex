@@ -1,0 +1,51 @@
+\documentclass{article}
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{brick}{RGB}{178,34,34}
+\definecolor{sea}{HTML}{2E8B57}
+\definecolor{ink}{cmyk}{1,0.6,0,0.4}
+\definecolor{fog}{gray}{0.85}
+\colorlet{mix}{brick!40!sea}
+\begin{document}
+\section{\textcolor{brick}{A heading in colour}}
+Text can be \textcolor{red}{red}, \textcolor{ForestGreen}{forest green}, {\color{sea} sea green up to the end of its
+group, even if that is a long way off and takes the line past its end}, \textcolor[rgb]{0.2,0.4,0.9}{a blue that has no
+name}, \textcolor{blue!50!black}{a dark blue}, \textcolor{mix}{a mixture}, \textcolor{ink}{an ink for print},
+\textcolor{-yellow}{the complement of yellow} or \textcolor{DodgerBlue!80}{a tint}.
+
+\colorbox{fog}{A box with a background}, \fcolorbox{brick}{yellow!20}{one with a frame}, and
+\colorbox{black}{\textcolor{white}{white on black}} stand in a line of text.
+
+\begin{itemize}
+  \color{ink}
+  \item The colour of a list ends with the list.
+  \item It holds for its formulas, too: $\frac{a}{\textcolor{red}{b}} = \sqrt{\color{sea}c}$.
+\end{itemize}
+
+{\color{brick}
+A coloured paragraph can go on to the next page, and then its colour has to go on as well. \vspace{13cm}
+
+This text comes near the end of the first page.\footnote{A note in the colour of its own text, which is black.} It is
+followed by more text, so that there is a page break somewhere in the coloured part, and the header and the footer of
+the page stay black, while the text at the top of the next page has the colour that the text had at the end of the page
+before it. The sentences go on for a few lines, because the page break should come between two lines of one paragraph
+and not between two paragraphs, which would be too easy.
+
+\vspace{2cm}
+This is still in the same colour, wherever it may be.\par}
+
+\noindent
+\rule{\textwidth}{0.4pt}
+\textcolor{blue}{\rule{2cm}{4pt}}
+\textcolor{fog}{\rule{2cm}{4pt}}
+
+\newpage
+\pagecolor{yellow!10}
+A page can have a colour, too.
+\extractcolorspecs{mix}{\model}{\specs}
+Its model is \texttt{\model} and its values are \texttt{\specs}.
+\convertcolorspec{HTML}{2E8B57}{rgb}\values
+In another model a colour is \texttt{\values}.
+\newpage
+\nopagecolor
+And the next page has none.
+\end{document}

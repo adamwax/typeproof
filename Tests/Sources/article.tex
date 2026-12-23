@@ -1,0 +1,78 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\newcommand{\twice}[1]{\textbf{#1#1}}
+\newcommand{\greet}[2][hey]{(#1 #2)}
+\newtheorem{thm}{Theorem}
+\newenvironment{claim}{Claimed }{ shown}
+\NewDocumentCommand{\hail}{O{salve} m}{#1 and #2}
+\NewDocumentEnvironment{remark}{m}{Noted, #1: }{ done}
+\DeclareRobustCommand{\firm}{Firm}
+\title{A title of \emph{mixed} words}
+\author{Ada Lovelace\thanks{Supported by nobody at all.}}
+\date{May 1843}
+\begin{document}
+\maketitle
+\tableofcontents
+\section{First heading}
+Plain words, \textbf{bold ones} and \emph{more \textit{nested} text}.
+A note\footnote{Hidden words with \textbf{bold} in them.} follows.
+Macros: \twice{ab}, \greet{you} and \greet[ho]{there}.
+Zwölf Boxkämpfer jagen Viktor quer über den großen Sylter Deich.
+Cafe\'e and na\"{\i}ve, \c{c}a.
+\section*{Second heading with \texttt{code}}
+\begin{align}
+a &= b + c \label{one} \\
+d &= \frac{e}{f} - \sqrt{g}
+\end{align}
+See (\ref{one}).
+\begin{table}
+\centering
+\begin{tabular}{lr@{ to }c}
+one & two & three \\
+\multicolumn{2}{c}{wide cell} & four
+\end{tabular}
+\caption{A caption for \emph{this} table.}
+\end{table}
+\begin{thm}[Noted]
+Every theorem is true.
+\end{thm}
+\begin{claim}
+So is this.
+\end{claim}
+\begin{remark}{once}
+\hail{you}
+\end{remark}
+\firm{} words.
+\begin{itemize}
+\item Alpha
+\item[Beta] gamma
+\end{itemize}
+\verb|verbatim text| ends.
+\begin{verbatim}
+  int main() { return 0; }
+\end{verbatim}
+\input{part}
+\end{document}
+
+Contents1Firstheading1: \tableofcontents
+1: \section{First
+1: \footnote{Hidden
+hey: \greet{you}
+1: \\
+2: align}
+1: \ref{one}
+Theorem1: thm}[Noted]
+Claimed: claim}
+shown: \end{claim}
+Noted: remark}{once}
+salveand: \hail{you}
+done: \end{remark}
+Firm: \firm{}
+1: \footnote{Hidden
+Table1: \caption{A
+1: \item Numbered
+1: \item Numbered
+2: \item Things
+2: \end{document}

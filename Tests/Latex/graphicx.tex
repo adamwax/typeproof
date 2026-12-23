@@ -1,0 +1,54 @@
+\documentclass{article}
+\usepackage{graphicx}
+\graphicspath{{images/}}
+\begin{document}
+\section{Pictures from files}
+A picture keeps its own size if nothing else is asked for: \includegraphics{chart.png}. It can be scaled to a width,
+as in Figure~\ref{fig:width}, or to a height, or to both.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{photo.jpg}
+  \caption{A photograph that is half as wide as the text.}
+  \label{fig:width}
+\end{figure}
+
+\begin{center}
+  \includegraphics[height=2cm]{chart}
+  \includegraphics[width=3cm,height=2cm,keepaspectratio]{photo}
+  \includegraphics[width=3cm,height=1cm]{photo}
+  \fbox{\includegraphics[scale=0.4]{drawing.pdf}}
+\end{center}
+
+A picture can be cut and turned:
+\includegraphics[trim=10 10 20 5,clip,scale=0.5]{drawing.pdf}
+\includegraphics[angle=30,width=2cm]{chart.png}
+\includegraphics[viewport=0 0 40 30,clip,width=2cm]{drawing}
+\includegraphics[angle=90,origin=c,height=1.5cm]{photo.jpg}
+\includegraphics[width=2cm]{alpha.png}
+The same file is used more than once, but it should be in the result only once, and text goes on around the pictures as
+it goes on around a box of any other kind, with lines that are as high as the tallest thing in them.
+
+\section{Boxes that change}
+Any box can be turned, \rotatebox{45}{like this}, or \rotatebox[origin=c]{180}{like that}; it can be scaled, with
+\scalebox{2}{one factor} or \scalebox{1.5}[0.75]{two of them}; it can be \reflectbox{reflected}; and it can be made to
+fit, as in \resizebox{3cm}{!}{a width of 3 cm} or \resizebox{2cm}{0.5cm}{both}.
+
+\begin{table}[htbp]
+  \centering
+  \begin{tabular}{lcc}
+    \rotatebox{60}{Heading one} & \rotatebox{60}{Heading two} & \rotatebox{60}{Three} \\
+    \hline
+    a & b & c \\
+    d & e & \rotatebox{90}{\includegraphics[width=1cm]{chart}}
+  \end{tabular}
+  \caption{Turned headings.}
+\end{table}
+
+\noindent\resizebox{\textwidth}{!}{This line is exactly as wide as the text around it.}
+
+\bigskip
+\noindent
+\rotatebox{10}{\begin{minipage}{6cm}A paragraph in a box that is turned by ten degrees, with a formula such as
+$\sum_{k=0}^\infty x^k = \frac{1}{1-x}$ in it.\end{minipage}}
+\end{document}

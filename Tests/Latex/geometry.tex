@@ -1,0 +1,31 @@
+\documentclass[twoside,a4paper]{article}
+\usepackage[top=2cm,bottom=2.5cm,inner=3cm,outer=2cm,headheight=15pt,marginparwidth=1.5cm,includefoot]{geometry}
+\pagestyle{headings}
+\newcommand{\filler}{The margins of a page are not all alike. The inner ones of two pages that face each other are seen
+  together, and the lower one is the largest, because a page looks as if it were falling out of its frame if the text
+  is set in the middle. How wide the text should be depends on the size of the type: about sixty letters to a line are
+  comfortable, and more than eighty are not, since the eye loses its way on the long journey back to the start of the
+  next line. }
+\begin{document}
+\section{Portrait}
+\filler\filler
+
+\filler\marginpar{In the outer margin.}\filler
+\subsection{Another heading}
+\filler\filler\filler
+
+\filler\filler
+\newpage
+\section{The other side}
+\filler
+\newgeometry{margin=4cm}
+\section{Wider margins}
+\filler\filler\filler
+\restoregeometry
+\section{And back}
+\filler\filler
+
+\filler\filler\filler\filler
+
+\filler\filler\filler\filler
+\end{document}

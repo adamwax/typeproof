@@ -1,0 +1,42 @@
+\chapter{Background}
+\label{ch:background}
+
+Others have written about this before~\cite{knuth1984,lamport1994}. The
+file \texttt{references.bib} has an entry for each of them, and the list at
+the end of the thesis has those that are cited.
+
+\section{Definitions}
+
+\begin{definition}
+  \label{def:even}
+  A whole number $n$ is \emph{even} if there is a whole number $k$ with
+  $n = 2k$.
+\end{definition}
+
+\begin{theorem}
+  \label{thm:even}
+  The sum of two even numbers is even.
+\end{theorem}
+
+\begin{proof}
+  Let $m = 2j$ and $n = 2k$ as in Definition~\ref{def:even}. Then
+  $m + n = 2(j + k)$.
+\end{proof}
+
+\section{Earlier work}
+
+Table~\ref{tab:earlier} compares what others have done.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Earlier work}
+  \label{tab:earlier}
+  \begin{tabular}{lll}
+    \toprule
+    Author  & Year & Subject \\
+    \midrule
+    Knuth   & 1984 & \TeX \\
+    Lamport & 1994 & \LaTeX \\
+    \bottomrule
+  \end{tabular}
+\end{table}

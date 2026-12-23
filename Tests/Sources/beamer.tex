@@ -1,0 +1,33 @@
+\documentclass{beamer}
+\usepackage{listings}
+\title{A talk}
+\author{Somebody}
+\date{Today}
+\begin{document}
+\frame{\titlepage}
+\begin{frame}{Frame title}
+\begin{itemize}
+\item First point
+\item<2-> Second point with \alert{warning}
+\end{itemize}
+\begin{block}{Block title}
+Text in a block, and $x^2 + y = z$.
+\end{block}
+\end{frame}
+\begin{frame}[fragile]{Fragile title}
+Some \verb|verbatim text| and words.
+\begin{verbatim}
+  int main() { return 0; }
+\end{verbatim}
+\begin{itemize}
+\item<1-> First point
+\item<2-> Later \emph{things}
+\end{itemize}
+\end{frame}
+\begin{frame}[fragile]
+\frametitle{Another title}
+\begin{lstlisting}[language=C]
+int x = 42;	// comment
+\end{lstlisting}
+\end{frame}
+\end{document}

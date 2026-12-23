@@ -1,0 +1,95 @@
+\documentclass[runningheads]{llncs}
+
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{graphicx}
+
+\begin{document}
+
+\title{@title@}
+% \titlerunning{A short title for the head of the pages}
+
+\author{@author@\inst{1}\orcidID{0000-1111-2222-3333} \and
+  Name of the Second Author\inst{2}}
+\authorrunning{@author@ et al.}
+
+\institute{Name of the University, Town, Country\\
+  \email{name@example.org} \and
+  Name of the Company, Town, Country\\
+  \email{name@example.com}}
+
+\maketitle
+
+\begin{abstract}
+The abstract sums up the paper in 150 to 250 words. It has neither
+formulas nor references.
+
+\keywords{First keyword \and Second keyword \and Third keyword}
+\end{abstract}
+
+\section{Introduction}
+
+What is the problem, and what do you add to what others have
+done~\cite{knuth1984,lamport1994}? Section~\ref{sec:method} explains how,
+and Table~\ref{tab:results} shows how well it works.
+
+\section{Method}
+\label{sec:method}
+
+\begin{definition}
+A whole number $n$ is \emph{even} if there is a whole number $k$ with
+$n = 2k$.
+\end{definition}
+
+\begin{theorem}
+The sum of two even numbers is even.
+\end{theorem}
+
+\begin{proof}
+Let $m = 2j$ and $n = 2k$. Then $m + n = 2(j + k)$. \qed
+\end{proof}
+
+\subsection{Experiments}
+
+The class has \texttt{theorem}, \texttt{lemma}, \texttt{proof},
+\texttt{example}, \texttt{remark} and others of this kind.
+
+\section{Results}
+
+\begin{table}
+\centering
+\caption{The caption of a table stands above it}
+\label{tab:results}
+\begin{tabular}{lrr}
+\toprule
+Method  & Time (s) & Errors \\
+\midrule
+Earlier & 12.4 & 17 \\
+Ours    &  3.1 &  2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% \begin{figure}
+% \centering
+% \includegraphics[width=0.8\textwidth]{picture}
+% \caption{The caption of a picture stands below it}
+% \label{fig:picture}
+% \end{figure}
+
+\section{Conclusion}
+
+Say what follows from the results, and what is still open.
+
+\begin{credits}
+\subsubsection{\ackname}
+Thank those who paid for the work or helped with it.
+
+\subsubsection{\discintname}
+The authors have no competing interests to declare.
+\end{credits}
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}

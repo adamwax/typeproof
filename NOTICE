@@ -1,0 +1,40 @@
+Typeproof
+Copyright 2026 The Typeproof authors
+
+Typeproof is licensed under the Apache License, Version 2.0, which is in LICENSE. Some parts of it are ported from other programs, or
+made from data of others. Their terms hold for these parts, too, and are in the files in brackets:
+
+- Tex/Engine: TeX, by Donald E. Knuth, with some of the changes that TeX Live makes to it (Tex/ETeX/COPYING)
+- Mf, Tex/PdfTeX/Random.lean: Metafont, by Donald E. Knuth (Mf/COPYING)
+- Font/Tfm, Font/DviType.lean: PLtoTF, TFtoPL and DVItype, by Donald E. Knuth, each "not copyrighted and can be used freely"
+- Tex/ETeX, parts of Tex/Engine: e-TeX, by Peter Breitenlohner and the NTS team (Tex/ETeX/COPYING)
+- Tex/XeTeX, parts of Tex/Engine: XeTeX, by SIL International, Jonathan Kew and others (Tex/XeTeX/COPYING)
+- Tex/Engine/Synctex.lean: SyncTeX, by Jérôme Laurens (Tex/Synctex/LICENSE)
+- Bib: BibTeX, by Oren Patashnik (Bib/COPYING)
+- Biber: some rules and tables of Biber, by François Charette and Philip Kime, and data from Unicode (Biber/COPYING)
+- Font/OpenType: HarfBuzz 12.3.2, for OpenType's tables as well as Apple's, parts of XeTeX, FreeType and ICU, ICU's lists of words, and
+  data from Unicode and Microsoft (Font/OpenType/COPYING, Font/OpenType/FTL.TXT)
+- Pdf: small parts of the Independent JPEG Group's software and of zlib, and data from Unicode (Pdf/COPYING, Pdf/README.ijg), and data from
+  Adobe (its terms are at the beginning of Pdf/glyphlist.txt, Pdf/zapfdingbats.txt and Pdf/standardwidths.txt)
+- Dvips, the table of colours in Tex/Dvipdfmx/Colors.lean: parts of dvips, by Tomas Rokicki, and of its lines of tpic, by Dorab Patel
+  (Dvips/COPYING)
+- Svg/Noise.lean: code from the standards for SVG, by the World Wide Web Consortium (Svg/COPYING)
+- Pygments: Pygments and its data, and some rules and messages of latexminted, by Geoffrey M. Poore (Pygments/LICENSE,
+  Pygments/AUTHORS)
+- Wasm/runtime: the runtime of Lean 4, by Microsoft Corporation and Lean FRO, LLC (Wasm/runtime/LICENSE)
+- Web/Unicode.lean, Web/Letters.lean: data from Unicode (Web/COPYING)
+- Tests/data: in apple.txt, texts from the tests of HarfBuzz and of Unicode, and in line-ends.txt, words from ICU's lists
+  (Font/OpenType/COPYING)
+
+The finished programs also contain the following, which Lean 4 and Emscripten link into them:
+
+- All of them: parts of the runtime and the library of Lean 4, by Microsoft Corporation, Lean FRO, LLC and others, under the Apache License,
+  Version 2.0
+- The programs for Linux and the Mac: GMP, by the Free Software Foundation, Inc. GMP and its use are covered by the GNU Lesser General
+  Public License, version 3 (Main/COPYING, Main/COPYING.LESSERv3, Main/COPYINGv3).
+- The programs for Linux and the Mac: CaDiCaL, libuv and mimalloc, and on Linux parts of LLVM and glibc (Main/COPYING)
+- The client in the browser: parts of musl, Emscripten and LLVM (Wasm/COPYING)
+
+This software is based in part on the work of the Independent JPEG Group.
+
+Portions of this software are copyright © 2025 The FreeType Project (https://freetype.org). All rights reserved.

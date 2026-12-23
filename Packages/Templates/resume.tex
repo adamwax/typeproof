@@ -1,0 +1,64 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[margin=2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em,topsep=2pt,itemsep=1pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{14pt}{6pt}
+
+% What you did, when, for whom, and where.
+\newcommand{\entry}[4]{\textbf{#1}\hfill #2\par\emph{#3}\hfill\emph{#4}\par}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries @author@}\par
+  \medskip
+  Town, Country \quad
+  \href{tel:+1234567890}{+1 234 567 890} \quad
+  \href{mailto:name@example.org}{name@example.org} \quad
+  \href{https://example.org}{example.org}
+\end{center}
+
+\section{Experience}
+
+\entry{Your Position}{2024 -- today}{Name of the Company}{Town, Country}
+\begin{itemize}
+  \item Begin with what came of your work, and give a number if there is one.
+  \item Then say how you did it, and with whom.
+\end{itemize}
+
+\medskip
+
+\entry{An Earlier Position}{2021 -- 2024}{Name of the Company}{Town, Country}
+\begin{itemize}
+  \item Two or three lines are enough for what is longer ago.
+\end{itemize}
+
+\section{Education}
+
+\entry{Name of the Degree}{2018 -- 2021}{Name of the University}{Town, Country}
+\begin{itemize}
+  \item Thesis: \emph{What it was about}
+\end{itemize}
+
+\section{Skills}
+
+\begin{tabular}{@{}ll@{}}
+  Languages & English (fluent), Spanish (good) \\
+  Software  & \LaTeX, and what the job needs
+\end{tabular}
+
+\section{Publications and Awards}
+
+\begin{itemize}
+  \item Year. Name of the award or the title of the paper.
+\end{itemize}
+
+\end{document}

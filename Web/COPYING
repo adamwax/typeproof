@@ -1,0 +1,2 @@
+The tables in `Unicode.lean`, and most of those in `Letters.lean`, are made from the Unicode Character Database. The notice
+for this data is in `Font/OpenType/COPYING`.

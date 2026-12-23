@@ -1,0 +1,48 @@
+diff --git a/src/runtime/mpz.cpp b/src/runtime/mpz.cpp
+index 66c34b2..9971653 100644
+--- a/src/runtime/mpz.cpp
++++ b/src/runtime/mpz.cpp
+@@ -1143,9 +1143,10 @@ std::ostream & operator<<(std::ostream & out, mpz const & v) {
+ 
+ 
+ std::string mpz::to_string() const {
+-    std::ostringstream out;
+-    out << *this;
+-    return out.str();
++    buffer<char, 1024> tmp;
++    tmp.resize(11*m_size, 0);
++    std::string digits = mpn_to_string(m_digits, m_size, tmp.begin(), tmp.size());
++    return m_sign ? "-" + digits : digits;
+ }
+ }
+ 
+diff --git a/src/runtime/object.cpp b/src/runtime/object.cpp
+index 8a2d3d9..47459a0 100644
+--- a/src/runtime/object.cpp
++++ b/src/runtime/object.cpp
+@@ -130,12 +130,7 @@ extern "C" LEAN_EXPORT void lean_set_panic_messages(bool flag) {
+ }
+ 
+ static void panic_eprintln(char const * line, size_t size, bool force_stderr) {
+-    if (force_stderr || g_exit_on_panic || should_abort_on_panic()) {
+-        // If we are about to kill the process, we should skip the Lean stderr buffer
+-        std::cerr.write(line, size) << "\n";
+-    } else {
+-        io_eprintln(lean_mk_string_from_bytes(line, size));
+-    }
++    io_eprintln(lean_mk_string_from_bytes(line, size));
+ }
+ 
+ static void panic_eprintln(char const * line, bool force_stderr) {
+diff --git a/src/runtime/thread.h b/src/runtime/thread.h
+index 307da36..ee90396 100644
+--- a/src/runtime/thread.h
++++ b/src/runtime/thread.h
+@@ -68,6 +68,7 @@ public:
+ 
+ #else
+ // NO MULTI THREADING SUPPORT
++#include <mutex>
+ #include <utility>
+ #include <cstdlib>
+ #define LEAN_THREAD_LOCAL

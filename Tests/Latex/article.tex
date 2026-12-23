@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\title{On Setting a Page of Type}
+\author{A. Compositor\thanks{Set by hand, and then by machine.} \and B. Reader}
+\date{4 July 1776}
+\begin{document}
+\maketitle
+\begin{abstract}
+  A paragraph is broken into lines all at once, not one line after another. This note goes through the parts of a
+  small article, so that every one of them can be compared with the same article as another program sets it.
+\end{abstract}
+\tableofcontents
+
+\section{Paragraphs}
+\label{sec:paragraphs}
+When a compositor fills a line, the last word either fits or it does not. If it does not, the spaces of the line are
+stretched until the measure is full, or the word is divided. Each decision looks harmless on its own, but it settles
+where the next line begins, and with it every decision after that. A program can afford to look at all of the
+decisions together, and to choose the ones whose total is best, as described in~\cite{knuth} and discussed again in
+Section~\ref{sec:pages} on page~\pageref{sec:pages}.
+
+The difference shows in narrow columns. Consider a paragraph with extraordinarily troublesome words: circumstantially,
+representatives of internationalization departments characteristically overcomplicate straightforward administrative
+recommendations. Hyphenation helps, ligatures such as those in \emph{difficult}, \emph{affine}, \emph{waffle} and
+\emph{fjord} change the widths a little, and kerning in words like AVATAR or Type changes them again.%
+\footnote{Footnotes are insertions: they move to the foot of the page on which they are cited, and take their room from
+the text above them.}
+
+\begin{quote}
+  ``A quotation is indented on both sides, so its lines are shorter,'' said the first reader. ``They are; and so there
+  are fewer good places to break them,'' said the second --- after a pause.
+\end{quote}
+
+\subsection{Sizes and shapes}
+There is {\tiny tiny}, {\scriptsize scriptsize}, {\footnotesize footnotesize}, {\small small}, {\large large},
+{\Large Large}, {\LARGE LARGE}, {\huge huge} and {\Huge Huge} type; and there is \textbf{bold}, \textit{italic},
+\textsl{slanted}, \textsc{Small Capitals}, \textsf{sans serif} and \texttt{typewriter} type, and
+\textbf{\textit{bold italic}} besides. Accents are set over letters, as in na\"\i ve, caf\'e, gar\c{c}on, \v{S}koda and
+\r{A}ngstr\"om, and so are the letters of other alphabets: \ae, \oe, \o, \l, \ss.
+
+\subsection{Lists}
+\begin{enumerate}
+  \item The first item has a list of its own.
+    \begin{itemize}
+      \item An item with a bullet.
+      \item Another, which is long enough to need a second line, so that the indentation of what follows the first line
+        can be seen as well.
+        \begin{itemize}
+          \item A dash.
+          \item Another dash.
+        \end{itemize}
+    \end{itemize}
+  \item The second item\label{item:second} can be referred to as item~\ref{item:second}.
+  \item[(x)] This one has a label of its own.
+\end{enumerate}
+\begin{description}
+  \item[Glue] stretches and shrinks.
+  \item[Penalties] say how bad it is to break a line or a page at some point, and a very large one forbids it
+    altogether.
+  \item[Boxes] do neither.
+\end{description}
+
+\section{Pages}
+\label{sec:pages}
+Pages are filled one after another, because a whole book did not fit into the memory of the machines of 1978. Floats
+make that harder: Figure~\ref{fig:box} and Table~\ref{tab:units} go where there is room for them.
+
+\begin{figure}[ht]
+  \centering
+  \setlength{\unitlength}{1mm}
+  \begin{picture}(60,24)
+    \put(0,4){\line(1,0){60}}
+    \put(10,4){\framebox(12,14){box}}
+    \put(28,4){\dashbox{1}(12,10)[t]{dashed}}
+    \put(50,11){\circle{10}}
+    \put(50,11){\vector(1,1){6}}
+    \put(0,4){\oval(8,8)[tr]}
+    \multiput(2,2)(4,0){15}{\circle*{0.6}}
+  \end{picture}
+  \caption{Boxes on a baseline.}
+  \label{fig:box}
+\end{figure}
+
+\begin{table}[tb]
+  \centering
+  \begin{tabular}{|l|r|c|p{5cm}|}
+    \hline
+    Unit & Points & Used for & Remark \\
+    \hline\hline
+    pt & 1 & type & The printer's point, of which there are 72.27 to the inch. \\
+    \cline{1-2}
+    pc & 12 & measures & A pica. \\
+    in & 72.27 & \multicolumn{2}{c|}{paper} \\
+    \hline
+  \end{tabular}
+  \caption{Some units of measure.}
+  \label{tab:units}
+\end{table}
+
+A formula can stand in the text, like $e^{i\pi}+1=0$ or $\sum_{k=1}^n k = \frac{n(n+1)}{2}$, or on a line of its own:
+\begin{equation}
+  \label{eq:gauss}
+  \int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}.
+\end{equation}
+Equation~(\ref{eq:gauss}) has a number, and the next ones line up:
+\begin{eqnarray}
+  (a+b)^2 & = & (a+b)(a+b) \\
+          & = & a^2 + 2ab + b^2 \nonumber \\
+          & \leq & 2\left(a^2+b^2\right).
+\end{eqnarray}
+\marginpar{A note in the margin.}
+Text goes on after a display as if nothing had happened, if there is no blank line between them. What the reader sees
+depends on many small numbers, most of which the class sets: the leading, the space around a heading, the greatest
+part of a page that floats may take up.
+
+\begin{verbatim}
+\def\break{\penalty-10000 }   % a comment
+    #1 & #2 \\ ~^_ {}
+\end{verbatim}
+
+\subsection{Two columns inside a page}
+\noindent
+\begin{minipage}[t]{0.47\textwidth}
+  A minipage is a paragraph in a box. This one is narrow, and stands beside another one that has the same width but not
+  the same text, so that their last lines need not agree.\footnotemark
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+  \raggedright
+  The other one is set with a ragged right margin. Its lines end where the words do, and there are no divided words in
+  it unless a word is too long for a line of its own.
+\end{minipage}
+\footnotetext{The mark is in the box, and the note is not.}
+
+\bigskip
+\begin{center}
+  Centred lines\\[2pt]
+  of different lengths\\
+  end with a rule.\\
+  \rule{3cm}{0.4pt}
+\end{center}
+
+\paragraph{A paragraph with a heading} starts on the line of its heading. \hspace*{1cm} Horizontal space can be asked
+for, even at the \mbox{end of a line}, and so can a \fbox{framed box} or an \underline{underlined word}. Dots come in
+threes\ldots{} and a dash --- of which there are the hyphen in self-evident, the one in pages 3--7, and this one --- is
+as long as it has to be.
+
+\newpage
+\section*{The end}
+The last page is short. It has a list of references, in which the longest label decides on the indentation.
+\begin{thebibliography}{99}
+  \bibitem{knuth} Donald E. Knuth and Michael F. Plass, \textsl{Breaking Paragraphs into Lines},
+    Software---Practice and Experience \textbf{11} (1981), 1119--1184.
+  \bibitem[LL]{lamport} Leslie Lamport, \emph{\LaTeX: A Document Preparation System}, 1994.
+\end{thebibliography}
+\appendix
+\section{An appendix}
+Its number is a letter, and the table of contents knows about it.
+\end{document}

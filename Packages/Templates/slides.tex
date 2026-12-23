@@ -1,0 +1,130 @@
+\documentclass[aspectratio=169]{beamer}
+% To print the talk, write
+% [aspectratio=169,handout]. Then every slide is
+% there once, with all that it shows in the end.
+
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{tikz}
+
+% The look. Take the colours of your university or
+% company, or a theme that others have made in
+% place of these lines, such as \usetheme{Madrid}.
+\definecolor{main}{RGB}{18,88,112}
+\definecolor{accent}{RGB}{186,74,22}
+\setbeamercolor{structure}{fg=main}
+\setbeamercolor{alerted text}{fg=accent}
+\setbeamercolor{block title}{fg=white,bg=main}
+\setbeamercolor{block body}{bg=main!8}
+\setbeamerfont{title}{size=\huge,series=\bfseries}
+\setbeamerfont{frametitle}{series=\bfseries}
+\setbeamertemplate{footline}[frame number]
+
+\usefonttheme[onlymath]{serif}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{bibliography item}[text]
+
+\title{@title@}
+\author{@author@}
+\institute{Name of the University}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+  \tableofcontents
+\end{frame}
+
+\section{The question}
+
+% With <+->, one item appears after the other.
+% Without it, all of them are there at once.
+\begin{frame}{What is the question?}
+  \begin{itemize}[<+->]
+    \item Begin with what everybody in the room knows.
+    \item Go on with what is missing, and who needs it.
+    \item End with the question that this talk answers.
+  \end{itemize}
+\end{frame}
+
+\section{The idea}
+
+\begin{frame}{A picture is quicker than words}
+  \begin{columns}
+    \begin{column}{0.42\textwidth}
+      Say what the axes are before you say what the curve does.
+
+      \begin{itemize}
+        \item A few words are enough for each point.
+        \item What you say does not have to be on the slide.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.5\textwidth}
+      % To show a picture of your own, drop its
+      % file onto the text, or write
+      % \includegraphics[width=\textwidth]{picture}.
+      \begin{tikzpicture}[thick]
+        \draw[->] (0,0) -- (6.4,0) node[below left] {Time};
+        \draw[->] (0,0) -- (0,4) node[below right] {Size};
+        \draw[structure.fg, very thick, smooth, domain=0:6]
+          plot (\x, {0.2 + 3 / (1 + exp(6 - 2 * \x))});
+        \fill[alerted text.fg] (3,1.7) circle[radius=3pt];
+        \node[right] at (3.2,1.7) {Look here};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{The same idea in a formula}
+  \begin{block}{The mean of $n$ measurements}
+    \[
+      \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
+    \]
+  \end{block}
+
+  \bigskip
+
+  Say what every letter stands for. Leave the proof to the paper, and tell
+  people where they can read more~\cite{knuth}.
+\end{frame}
+
+\section{The result}
+
+\begin{frame}{The new way takes half the time}
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    & Mistakes & Time (s) \\
+    \midrule
+    The usual way & 42 & 3.8 \\
+    The new way   & \alert{17} & \alert{1.9} \\
+    \bottomrule
+  \end{tabular}
+
+  \bigskip
+
+  Let the title say what came of it, and show only the numbers that you
+  talk about.
+\end{frame}
+
+\section{Conclusion}
+
+\begin{frame}{Conclusion}
+  Answer the question from the beginning in one sentence. This slide stays
+  on the screen while people ask, so they will remember it best.
+
+  \bigskip
+
+  \begin{thebibliography}{9}
+    \bibitem{knuth}
+    Donald E. Knuth.
+    \newblock \emph{The Art of Computer Programming}.
+    \newblock Addison-Wesley, 1968.
+  \end{thebibliography}
+\end{frame}
+
+\end{document}

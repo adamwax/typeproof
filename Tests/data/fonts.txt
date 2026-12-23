@@ -1,0 +1,175 @@
+QTChicagoland:shaper=ot;+ss01=3	943718	QTChicagoland:shaper=ot;+ss01=3	0 424673 212336 141557 459591 943718 141557 589824	
+drmscbx9:	1630535	drmscbx9	0 815268 407634 271756 763090 1630535 271756 1270187	
+STIX Two Text	458752	STIX Two Text Regular	0 107807 53903 35935 216990 458752 35935 301400	
+Monaspace Krypton	-1000	Monaspace Krypton Regular	0 406323 203161 135441 336527 655360 135441 478413	
+drmui9	-1200	drmui9	0 488374 244187 162791 375915 786432 162791 612631	
+Alegreya Sans SC	786432	Alegreya Sans SC Regular	0 129761 64880 43253 360186 786432 43253 504103	
+Iwona Heavy:mapping=tex-text;+smcp	655360	Iwona Heavy:mapping=tex-text;+smcp	0 218235 109117 72745 294912 655360 72745 458752	
+Latin Modern Mono Prop Light	655360	Latin Modern Mono Prop Light 10 Regular	0 229376 114688 76458 282460 655360 76458 400425	
+MLModern Sans Quotation:script=latn	1414710	MLModern Sans Quotation 8 Regular:script=latn	0 589934 294967 196644 737064 1414710 196644 967662	
+TeX Gyre TermesX:shaper=ot;+ss01=3	-1200	TeXGyreTermesX Regular:shaper=ot;+ss01=3	0 197345 98672 65781 355221 789381 65781 522570	
+TeX Gyre PagellaX	655360	TeXGyrePagellaX-Regular	0 163840 81920 54613 294257 655360 54613 458752	
+NewComputerModern Mono	-1440	NewComputerModernMono10-Book	0 497310 248655 165770 408268 947257 165770 578774	
+MLModern Roman	1204090	MLModern Roman 17 Regular	0 363635 181817 121211 518963 1204090 121211 822394	
+Beuron Extended	-500	Beuron Extended Regular	0 186925 93462 62308 280809 421003 62308 280809	
+MLModern Roman Dunhill:foo	655360	MLModern Roman Dunhill 10 Regular:foo	0 218235 109117 72745 282460 655360 72745 629801	Unknown feature `foo' in font `MLModern Roman Dunhill 10 Regular'.
+TeX Gyre TermesX:mapping=tex-text;mapping=nope	-500	TeXGyreTermesX Regular:mapping=tex-text;mapping=nope	0 82227 41113 27409 148009 328909 27409 217738	Font mapping `nope.tec' for font `TeXGyreTermesX Regular' not found.
+Source Code Pro:mapping=tex-text;mapping=nope	655360	Source Code Pro:mapping=tex-text;mapping=nope	0 393216 196608 131072 318505 655360 131072 432538	Font mapping `nope.tec' for font `Source Code Pro' not found.
+Latin Modern Sans: +onum , color=12	655360	Latin Modern Sans 10 Regular: +onum , color=12	0 218235 109117 72745 290980 655360 72745 454820	Unknown feature `color=12' in font `Latin Modern Sans 10 Regular'.
+MLModern Sans Quotation: +onum , color=12	655360	MLModern Sans Quotation 8 Regular: +onum , color=12	0 273285 136642 91095 341443 655360 91095 448266	Unknown feature `color=12' in font `MLModern Sans Quotation 8 Regular'.
+MLModern Roman:extend=1.2;slant=.2;x	655360	MLModern Roman 10 Regular:extend=1.2;slant=.2;x	13107 261882 130941 87294 282460 655360 87294 447611	Unknown feature `x' in font `MLModern Roman 10 Regular'.
+TeX Gyre Bonum:extend=1.2;slant=.2;x	327680	TeX Gyre Bonum:extend=1.2;slant=.2;x	13107 125829 62914 41943 158925 327680 41943 223150	Unknown feature `x' in font `TeX Gyre Bonum'.
+drmdozsl10/S=12.5	655360	drmdozsl10	0 327680 163840 109226 524288 655360 109226 524943	
+Computer Modern Graded G19 Serif/X	655360	Computer Modern Graded G19 Serif 10 Regular	0 218235 109117 72745 282460 655360 72745 447611	
+drmbx9/S=26:vertical	655360	drmbx9:vertical	0 655360 327680 218453 306708 655360 218453 510525	
+QTDeuce/:vertical	458752	QTDeuce:vertical	0 458752 229376 152917 270664 458752 152917 339476	
+Junicode/B	786432	Junicode SmBold	0 191103 95551 63701 326369 786432 63701 521404	
+drminf17/S=14	717619	drminf17	0 358810 179405 119603 325081 717619 119603 633658	
+Computer Modern Graded G32 Sans/X	-1440	Computer Modern Graded G32 Sans 10 Regular	0 314258 157129 104752 419011 943718 104752 654940	
+Fetamont Script/I	-1200	Fetamont Script Oblique	16384 210765 105382 70255 360747 789381 70255 490206	
+Latin Modern Roman Slanted/S=40:letterspace=5	655360	Latin Modern Roman Slanted 17 Regular:letterspace=5	10923 230687 115343 76895 282460 655360 76895 447611	
+Fetamont Script/B/OT	786432	Fetamont Bold Script/OT	0 220201 110100 73400 357040 786432 73400 489947	
+Source Serif 4/B	655360	Source Serif 4 Bold	0 140247 70123 46749 316539 655360 46749 439091	
+MLModern Sans//B:mapping=tex-text;+smcp	655360	MLModern Sans 10 Bold:mapping=tex-text;+smcp	0 240517 120258 80172 300155 655360 80172 454820	
+Latin Modern Mono Prop Light/B	655360	Latin Modern Mono Prop Light 10 Bold	0 229376 114688 76458 282460 655360 76458 400425	
+TeX Gyre Heros/BI/OT	-2000	TeX Gyre Heros Bold Italic/OT	13930 365747 182873 121915 710443 1315636 121915 959099	
+MLModern Roman Demi/IB:mapping=nothing	655360	MLModern Roman Demi 10 Oblique:mapping=nothing	10923 218235 109117 72745 290980 655360 72745 449577	Font mapping `nothing.tec' for font `MLModern Roman Demi 10 Oblique' not found.
+Fetamont/S=30:mapping=tex-text;mapping=nope	1132462	Fetamont Regular:mapping=tex-text;mapping=nope	0 302367 151183 100789 509608 1132462 100789 679477	Font mapping `nope.tec' for font `Fetamont Regular' not found.
+Antykwa Poltawskiego Light/BI:mapping=tex-text;mapping=nope	-1440	Antykwa Poltawskiego Light Bold Italic:mapping=tex-text;mapping=nope	11556 242498 121249 80832 416793 947257 80832 663080	Font mapping `nope.tec' for font `Antykwa Poltawskiego Light Bold Italic' not found.
+Fetamont Script/OT: +onum , color=12	-1440	Fetamont Script/OT: +onum , color=12	0 252918 126459 84306 431002 947257 84306 575932	Unknown feature `color=12' in font `Fetamont Script'.
+Domitian/B/I:+liga;-kern;bar=2;color=FF0000	1132462	Domitian-BoldItalic:+liga;-kern;bar=2;color=FF0000	11556 283116 141558 94372 508475 1132462 94372 780266	Unknown feature `bar=2' in font `Domitian-BoldItalic'.
+TeX Gyre Cursor/BI/OT:foo	1359216	TeX Gyre Cursor Bold Italic/OT:foo	13930 815530 407765 271843 593977 1359216 271843 792423	Unknown feature `foo' in font `TeX Gyre Cursor Bold Italic'.
+NewComputerModern Mono/ICU:foo	717619	NewComputerModernMono10-Book/OT:foo	0 376750 188375 125583 309294 717619 125583 438465	Unknown feature `foo' in font `NewComputerModernMono10-Book'.
+Computer Modern Graded G10 Serif/S=13:foo	655360	Computer Modern Graded G10 Serif 10 Regular:foo	0 218235 109117 72745 282460 655360 72745 447611	Unknown feature `foo' in font `Computer Modern Graded G10 Serif 10 Regular'.
+Computer Modern Graded G44 Typewriter/GR:+liga;-kern;bar=2;color=FF0000	655360	Computer Modern Graded G44 Typewriter 10 Regular/GR:+liga;-kern;bar=2;color=FF0000	0 344064 172032 114688 282460 655360 114688 400425	Unknown feature `bar=2' in font `Computer Modern Graded G44 Typewriter 10 Regular'.
+NYC Subway Bullets Standard/I: +onum , color=12	2359296	NYC Subway Bullets Standard Regular: +onum , color=12	0 589824 294912 196608 1179648 2359296 196608 1651507	Unknown feature `color=12' in font `NYC Subway Bullets Standard Regular'.
+Piuma/GR:mapping=nothing	-1200	Piuma Regular/GR:mapping=nothing	0 198181 99090 66060 373555 786432 66060 545784	Font mapping `nothing.tec' for font `Piuma Regular' not found.
+Cooper Hewitt/I/S=9:mapping=tex-text;mapping=nope	655360	CooperHewitt-Thin:mapping=tex-text;mapping=nope	0 117965 58982 39321 347341 655360 39321 511181	Font mapping `nope.tec' for font `CooperHewitt-Thin' not found.
+drminf11/I:mapping=nothing	4718592	drminf11:mapping=nothing	0 2359296 1179648 786432 1984168 4718592 786432 3864527	Font mapping `nothing.tec' for font `drminf11' not found.
+Font Awesome 6 Free/S=12.5:foo	655360	Font Awesome 6 Free Regular:foo	0 245760 122880 81920 400640 655360 81920 538880	Unknown feature `foo' in font `Font Awesome 6 Free Regular'.
+QTAntiquePost:mapping=nothing	655360	QTAntiquePost:mapping=nothing	0 187433 93716 62477 287048 655360 62477 436470	Font mapping `nothing.tec' for font `QTAntiquePost' not found.
+Geist:mapping=nothing	655360	Geist Regular:mapping=nothing	0 163840 81920 54613 347341 655360 54613 465306	Font mapping `nothing.tec' for font `Geist Regular' not found.
+drmscbx8:mapping=nothing	-2000	drmscbx8:mapping=nothing	0 655360 327680 218453 591135 1310720 218453 984351	Font mapping `nothing.tec' for font `drmscbx8' not found.
+drmsy10:foo	655360	drmsy10:foo	0 524288 262144 174762 531497 655360 174762 531497	Unknown feature `foo' in font `drmsy10'.
+drmdozui7:mapping=tex-text;mapping=nope	655360	drmdozui7:mapping=tex-text;mapping=nope	0 327680 163840 109226 472515 655360 109226 468582	Font mapping `nope.tec' for font `drmdozui7' not found.
+Montserrat: +onum , color=12	327680	Montserrat Regular: +onum , color=12	0 85852 42926 28617 172032 327680 28617 229376	Unknown feature `color=12' in font `Montserrat Regular'.
+Montserrat Alternates:mapping=nothing	655360	Montserrat Alternates Regular:mapping=nothing	0 171704 85852 57234 344064 655360 57234 458752	Font mapping `nothing.tec' for font `Montserrat Alternates Regular' not found.
+[IBMPlexSans-Regular.otf]:script=latn	655360	[IBMPlexSans-Regular.otf]:script=latn	0 154665 77332 51555 338166 655360 51555 457441	
+[BaskervilleF-Italic.otf]:shaper=ot;+ss01=3	655360	[BaskervilleF-Italic.otf]:shaper=ot;+ss01=3	17560 162529 81264 54176 394527 655360 54176 504627	
+[Merriweather-LightItalic]:	-500	[Merriweather-LightItalic]:	8977 62259 31129 20753 181862 327680 20753 243466	
+[NYCSubwayBullets-All]:script=latn;language=dflt;mapping=tex-text;	786432	[NYCSubwayBullets-All]:script=latn;language=dflt;mapping=tex-text;	0 196608 98304 65536 393216 786432 65536 550502	
+[drmsl11.otf]	655360	[drmsl11.otf]	0 439091 219545 146363 322437 655360 146363 536740	
+[ComputerModernGradedG0Sans10Slanted]:	655360	[ComputerModernGradedG0Sans10Slanted]:	13930 218235 109117 72745 290980 655360 72745 454820	
+[MontserratAlternates-BoldItalic]	786432	[MontserratAlternates-BoldItalic]	13095 222560 111280 74186 423100 786432 74186 550502	
+[NewCMSans10-Bold]	655360	[NewCMSans10-Bold]	0 240517 120258 80172 300155 655360 80172 454820	
+[texgyreschola-bold]	458752	[texgyreschola-bold]	0 131662 65831 43887 216990 458752 43887 331219	
+[antpoltltexpd-regular]	2359296	[antpoltltexpd-regular]	0 839909 419954 279969 1085276 2359296 279969 1651507	
+[ffmr9]	943718	[ffmr9]	0 270847 135423 90282 424673 943718 90282 566231	
+[antpoltltsemiexpd-regular.otf]	-1440	[antpoltltsemiexpd-regular.otf]	0 245529 122764 81843 341012 757805 81843 530464	
+[texgyrechorus-mediumitalic.otf]	1859148	[texgyrechorus-mediumitalic.otf]	16340 409013 204506 136337 743659 1859148 136337 1065292	
+[ffmwo10.otf]	-500	[ffmwo10.otf]	16384 87819 43909 29273 150311 328909 29273 204253	
+[mlmroman10-italic]:+liga;-kern;bar=2;color=FF0000	1630535	[mlmroman10-italic]:+liga;-kern;bar=2;color=FF0000	16384 583732 291866 194577 702761 1630535 194577 1113655	Unknown feature `bar=2' in font `[mlmroman10-italic]:+liga;-kern;bar=2;color=FF0000'.
+[ffmo8]:mapping=tex-text;mapping=nope	655360	[ffmo8]:mapping=tex-text;mapping=nope	16384 211681 105840 70560 294912 655360 70560 393216	Font mapping `nope.tec' for font `[ffmo8]:mapping=tex-text;mapping=nope' not found.
+[antpoltlt-regular]:foo	524288	[antpoltlt-regular]:foo	0 148898 74449 49632 230687 524288 49632 367002	Unknown feature `foo' in font `[antpoltlt-regular]:foo'.
+[SourceSans3-Regular.otf]:foo	655360	[SourceSans3-Regular.otf]:foo	0 131072 65536 43690 318505 655360 43690 432538	Unknown feature `foo' in font `[SourceSans3-Regular.otf]:foo'.
+[mlmroman8-regular]:foo	655360	[mlmroman8-regular]:foo	0 231997 115998 77332 282460 655360 77332 447611	Unknown feature `foo' in font `[mlmroman8-regular]:foo'.
+[mlmmono10-italic]: +onum , color=12	655360	[mlmmono10-italic]: +onum , color=12	16384 344064 172032 114688 282460 655360 114688 400425	Unknown feature `color=12' in font `[mlmmono10-italic]: +onum , color=12'.
+[lmroman12-italic]:extend=1.2;slant=.2;x	655360	[lmroman12-italic]:extend=1.2;slant=.2;x	32768 275251 137625 91750 282460 655360 91750 447611	Unknown feature `x' in font `[lmroman12-italic]:extend=1.2;slant=.2;x'.
+[PennstanderMath-Thin.otf]/B/OT	655360	[PennstanderMath-Thin.otf]/B/OT	0 201523 100761 67174 348324 655360 67174 423035	
+[VenturisADFNo2Cd-Bold:0]/B	2087500	[VenturisADFNo2Cd-Bold:0]/B	0 576150 288075 192050 764025 2087500 192050 1340175	
+[CrimsonPro-Italic]/BI:	717619	[CrimsonPro-Italic]/BI:	13930 134554 67277 44851 300643 717619 44851 411370	
+[FreeSerifbItalic.otf]/B/I	655360	[FreeSerifbItalic.otf]/B/I	18175 163840 81920 54613 283116 655360 54613 427950	
+[RIT-Ezhuthu-Regular]/BI/OT	655360	[RIT-Ezhuthu-Regular]/BI/OT	0 224960 112480 74986 304000 655360 74986 452160	
+[drmui6]/I/S=9:letterspace=5	1630535	[drmui6]/I/S=9:letterspace=5	0 1092458 546229 364152 761460 1630535 364152 1089198	
+[VenturisADFNo2Med-Italic]/ICU	943718	[VenturisADFNo2Med-Italic]/ICU	13930 279341 139670 93113 366163 943718 93113 611529	
+[antpoltltsemiexpd-bolditalic]/IB	655360	[antpoltltsemiexpd-bolditalic]/IB	11556 187433 93716 62477 294912 655360 62477 458752	
+[texgyrebonum-bold]/S=12.5	655360	[texgyrebonum-bold]/S=12.5	0 222822 111411 74274 328991 655360 74274 446300	
+[SourceCodePro-ExtraLight.otf]/I	655360	[SourceCodePro-ExtraLight.otf]/I	0 393216 196608 131072 313262 655360 131072 432538	
+[texgyrebonum-regular.otf]/OT	655360	[texgyrebonum-regular.otf]/OT	0 209715 104857 69905 317850 655360 69905 446300	
+[mlmsansquot8-regular]/S=12.5	943718	[mlmsansquot8-regular]/S=12.5	0 393530 196765 131176 491677 943718 131176 645503	
+[MnSymbol-Bold8]/BI:shaper=ot;+ss01=3	655360	[MnSymbol-Bold8]/BI:shaper=ot;+ss01=3	0 327680 163840 109226 287048 655360 109226 426639	
+[lmroman12-bold]/GR	-1440	[lmroman12-bold]/GR	0 426266 213133 142088 504698 1136708 142088 779782	
+[antpoltltsemiexpd-regular.otf]/BI/OT: +onum , color=12	943718	[antpoltltsemiexpd-regular.otf]/BI/OT: +onum , color=12	0 305765 152882 101921 424673 943718 101921 660603	Unknown feature `color=12' in font `[antpoltltsemiexpd-regular.otf]/BI/OT: +onum , color=12'.
+[antpoltltexpd-regular]/I:foo	655360	[antpoltltexpd-regular]/I:foo	0 233308 116654 77769 301466 655360 77769 458752	Unknown feature `foo' in font `[antpoltltexpd-regular]/I:foo'.
+[lmroman7-bold]//B:extend=1.2;slant=.2;x	655360	[lmroman7-bold]//B:extend=1.2;slant=.2;x	13107 341312 170656 113770 290980 655360 113770 449577	Unknown feature `x' in font `[lmroman7-bold]//B:extend=1.2;slant=.2;x'.
+[ocrb5]/S=12.5: +onum , color=12	655360	[ocrb5]/S=12.5: +onum , color=12	0 473825 236912 157941 340787 655360 157941 457441	Unknown feature `color=12' in font `[ocrb5]/S=12.5: +onum , color=12'.
+[MnSymbol9.otf]/B:+liga;-kern;bar=2;color=FF0000	720896	[MnSymbol9.otf]/B:+liga;-kern;bar=2;color=FF0000	0 360448 180224 120149 315752 720896 120149 469303	Unknown feature `bar=2' in font `[MnSymbol9.otf]/B:+liga;-kern;bar=2;color=FF0000'.
+[miama.otf:0]/ICU:extend=1.2;slant=.2;x	589824	[miama.otf:0]/ICU:extend=1.2;slant=.2;x	54922 297271 148635 99090 299041 589824 99090 533791	Unknown feature `x' in font `[miama.otf:0]/ICU:extend=1.2;slant=.2;x'.
+[SourceCodePro-Black.otf]/BI:mapping=nothing	655360	[SourceCodePro-Black.otf]/BI:mapping=nothing	0 393216 196608 131072 327680 655360 131072 432538	Font mapping `nothing.tec' for font `[SourceCodePro-Black.otf]/BI:mapping=nothing' not found.
+[QTWestEnd.otf]/IB:mapping=tex-text;mapping=nope	786432	[QTWestEnd.otf]/IB:mapping=tex-text;mapping=nope	0 248513 124256 82837 364118 786432 82837 562299	Font mapping `nope.tec' for font `[QTWestEnd.otf]/IB:mapping=tex-text;mapping=nope' not found.
+[XITS-Bold]/S=12.5:foo	327680	[XITS-Bold]/S=12.5:foo	0 81920 40960 27306 151060 327680 27306 221512	Unknown feature `foo' in font `[XITS-Bold]/S=12.5:foo'.
+[FiraSans-Book]/IB:+liga;-kern;bar=2;color=FF0000	1231606	[FiraSans-Book]/IB:+liga;-kern;bar=2;color=FF0000	0 330070 165035 110023 647825 1231606 110023 847345	Unknown feature `bar=2' in font `[FiraSans-Book]/IB:+liga;-kern;bar=2;color=FF0000'.
+[Loma-Oblique.otf]/ICU:+liga;-kern;bar=2;color=FF0000	655360	[Loma-Oblique.otf]/ICU:+liga;-kern;bar=2;color=FF0000	13930 220800 110400 73600 339840 655360 73600 464000	Unknown feature `bar=2' in font `[Loma-Oblique.otf]/ICU:+liga;-kern;bar=2;color=FF0000'.
+[VenturisADFCd-Bold:0]/I/S=9:foo	655360	[VenturisADFCd-Bold:0]/I/S=9:foo	0 186778 93389 62259 282460 655360 62259 420741	Unknown feature `foo' in font `[VenturisADFCd-Bold:0]/I/S=9:foo'.
+[IMFeENrm28P.otf]/X:mapping=nothing	1630535	[IMFeENrm28P.otf]/X:mapping=nothing	0 355883 177941 118627 749186 1630535 118627 1109847	Font mapping `nothing.tec' for font `[IMFeENrm28P.otf]/X:mapping=nothing' not found.
+[NotoSans-SemiBold]//B:foo	4718592	[NotoSans-SemiBold]//B:foo	0 1226834 613417 408944 2557477 4718592 408944 3369075	Unknown feature `foo' in font `[NotoSans-SemiBold]//B:foo'.
+[CooperHewitt-LightItalic.otf]:extend=1.2;slant=.2;x	4718592	[CooperHewitt-LightItalic.otf]:extend=1.2;slant=.2;x	13107 1132462 566231 377487 2500854 4718592 377487 3680502	Unknown feature `x' in font `[CooperHewitt-LightItalic.otf]:extend=1.2;slant=.2;x'.
+[Lato-Thin]:extend=1.2;slant=.2;x	655360	[Lato-Thin]:extend=1.2;slant=.2;x	13107 219808 109904 73269 323092 655360 73269 460718	Unknown feature `x' in font `[Lato-Thin]:extend=1.2;slant=.2;x'.
+[drmdozsc10]:foo	458752	[drmdozsc10]:foo	0 229376 114688 76458 189694 458752 76458 367460	Unknown feature `foo' in font `[drmdozsc10]:foo'.
+[drml8.otf]:mapping=tex-text;mapping=nope	-1000	[drml8.otf]:mapping=tex-text;mapping=nope	0 386007 193003 128669 295567 655360 128669 492175	Font mapping `nope.tec' for font `[drml8.otf]:mapping=tex-text;mapping=nope' not found.
+[CooperHewitt-BoldItalic.otf]:+liga;-kern;bar=2;color=FF0000	717619	[CooperHewitt-BoldItalic.otf]:+liga;-kern;bar=2;color=FF0000	0 143524 71762 47841 380338 717619 47841 559743	Unknown feature `bar=2' in font `[CooperHewitt-BoldItalic.otf]:+liga;-kern;bar=2;color=FF0000'.
+[GilliusADFNo2-BoldItalic.otf]:+liga;-kern;bar=2;color=FF0000	655360	[GilliusADFNo2-BoldItalic.otf]:+liga;-kern;bar=2;color=FF0000	11556 196608 98304 65536 295567 655360 65536 453509	Unknown feature `bar=2' in font `[GilliusADFNo2-BoldItalic.otf]:+liga;-kern;bar=2;color=FF0000'.
+[VenturisSansADFNo2Cd-Regular:0]:mapping=nothing	655360	[VenturisSansADFNo2Cd-Regular:0]:mapping=nothing	0 180224 90112 60074 225444 655360 60074 421396	Font mapping `nothing.tec' for font `[VenturisSansADFNo2Cd-Regular:0]:mapping=nothing' not found.
+roboto/BI/OT	589824	nullfont	0 0 0 0 0 0 0 0	
+computer modern graded g19 serif/X:mapping=tex-text;mapping=nope	1359216	nullfont	0 0 0 0 0 0 0 0	
+Montserrat Alternates Regularx/GR: +onum , color=12	655360	nullfont	0 0 0 0 0 0 0 0	
+Phosphor-Bold Regular/S=34	655360	nullfont	0 0 0 0 0 0 0 0	
+ztm Medium Obliquex:letterspace=5	393216	nullfont	0 0 0 0 0 0 0 0	
+Computer Modern Graded G19 Serif 10 Bold Slanted/BI	393216	nullfont	0 0 0 0 0 0 0 0	
+drmuibx8 Regular/IB:mapping=nothing	1128746	nullfont	0 0 0 0 0 0 0 0	
+Arsenal-Bold:vertical	655360	Arsenal Bold:vertical	0 821821 410910 273940 327680 655360 273940 425984	
+Geist-ExtraLightItalic	655360	Geist ExtraLight Italic	13930 163840 81920 54613 347341 655360 54613 465306	
+FolArrowU TGD-Regular:shaper=ot;+ss01=3	327680	FolArrowU-TGD:shaper=ot;+ss01=3	0 81920 40960 27306 147947 327680 27306 295895	
+FolArrowU-NSM	720896	FolArrowU-NSM	0 180224 90112 60074 333775 720896 60074 667550	
+FolArrowU-NSM	655360	FolArrowU-NSM	0 163840 81920 54613 303431 655360 54613 606863	
+CMGradedG0Typewriter9Regular	655360	Computer Modern Graded G0 Typewriter 9 Regular	0 344064 172032 114688 282460 655360 114688 400425	
+GFSNeohellenic-Regular	1630535	GFS Neohellenic Regular	0 648953 324476 216317 631017 1630535 216317 1030498	
+TeXGyreScholaX Slanted:script=latn;language=dflt;mapping=tex-text;	655360	TeXGyreScholaX Slanted:script=latn;language=dflt;mapping=tex-text;	17560 182190 91095 60730 305398 655360 60730 473170	
+SourceCodePro-ExtraLightIt	-1440	Source Code Pro ExtraLight Italic	12739 568354 284177 189451 452789 947257 189451 625190	
+NewComputerModern08-Italic	-1000	NewComputerModern08-Italic	0 186294 93147 62098 232604 526254 62098 359432	
+Fetamont-Script	655360	Fetamont Script	0 174981 87490 58327 298189 655360 58327 398459	
+AeSchola-BoldItalic	1630535	AeSchola-BoldItalic	17560 467964 233982 155988 781026 1630535 155988 1177246	
+MLModern Mono Prop 10 Oblique	1630535	MLModern Mono Prop 10 Oblique	10923 570687 285343 190229 702761 1630535 190229 996257	
+MLMRomanSlant17-Regular	655360	MLModern Roman Slanted 10 Regular	10923 218235 109117 72745 282460 655360 72745 447611	
+NewCMSans08-Regular:foo	655360	NewComputerModernSans10-Regular:foo	0 218235 109117 72745 290980 655360 72745 454820	Unknown feature `foo' in font `NewComputerModernSans10-Regular'.
+NewCMUncial08-Regular:foo	4718592	NewCMUncial08-Regular:foo	0 1571291 785645 523763 2028995 4718592 523763 3194487	Unknown feature `foo' in font `NewCMUncial08-Regular'.
+Fetamont-Bold9:+liga;-kern;bar=2;color=FF0000	655360	Fetamont Bold:+liga;-kern;bar=2;color=FF0000	0 183501 91750 61167 294912 655360 61167 393216	Unknown feature `bar=2' in font `Fetamont Bold'.
+TeX Gyre Bonum Bold: +onum , color=12	4718592	TeX Gyre Bonum Bold: +onum , color=12	0 1604321 802160 534773 2368733 4718592 534773 3213361	Unknown feature `color=12' in font `TeX Gyre Bonum Bold'.
+NewComputerModernSans10-BookOblique:extend=1.2;slant=.2;x	655360	NewComputerModernSans10-BookOblique:extend=1.2;slant=.2;x	29823 261882 130941 87294 290980 655360 87294 454820	Unknown feature `x' in font `NewComputerModernSans10-BookOblique'.
+TeXGyreScholaX-Italic:extend=1.2;slant=.2;x	-2000	TeXGyreScholaX-Italic:extend=1.2;slant=.2;x	34179 438896 219448 146298 618349 1315636 146298 949889	Unknown feature `x' in font `TeXGyreScholaX-Italic'.
+Coelacanth-Regular:extend=1.2;slant=.2;x	655360	Coelacanth  :extend=1.2;slant=.2;x	13107 161219 80609 53739 279183 655360 53739 466616	Unknown feature `x' in font `Coelacanth  '.
+Piuma-ThinItalic//B	4718592	Piuma Medium Italic	13930 1288176 644088 429392 2264924 4718592 429392 3303015	
+PennstanderMathVariable-Variable/S=24	655360	PennstanderMath-Variable	0 201523 100761 67174 348324 655360 67174 423035	
+Junicode Medium Italic/I/S=9	1630535	Junicode Medium	0 396220 198110 132073 676672 1630535 132073 1081045	
+Computer Modern Graded G72 Sans-8 Slanted/I/S=9:script=latn	-500	Computer Modern Graded G72 Sans 10 Regular:script=latn	0 109117 54558 36372 145490 327680 36372 227410	
+DejaVuSansCondensed-Oblique/BI/OT:	2359296	DejaVu Sans Condensed Bold/OT	0 738432 369216 246144 1290240 2359296 246144 1719936	
+IBM Plex Sans Cond Light/I/S=9:	655360	IBM Plex Sans Cond Light Italic	13107 138936 69468 46312 335544 655360 46312 457441	
+drmdozitsc14-Regular/BI/OT	680978	drmdozitsc14/OT	0 340489 170244 113496 299630 680978 113496 584279	
+MnSymbol-Bold7/OT	655360	MnSymbol Bold 10/OT	0 327680 163840 109226 287048 655360 109226 426639	
+Antykwa Poltawskiego-Expd Bold Italic/S0	4718592	Antykwa Poltawskiego Expd Bold Italic	11556 1340080 670040 446693 2170552 4718592 446693 3303015	
+MLMRomanSlant12-Regular/OT	720896	MLModern Roman Slanted 10 Regular/OT	10923 240058 120029 80019 310706 720896 80019 492372	
+Latin Modern Roman Slanted 9 Regular/GR	-1000	Latin Modern Roman Slanted 9 Regular/GR	10923 203068 101534 67689 255168 592036 67689 404361	
+Source Serif 4 Bold Italic/S=12.5	4718592	Source Serif 4 Bold Italic	13930 1023934 511967 341311 2283799 4718592 341311 3161457	
+NewComputerModernSans10-BoldOblique/I/S=9:script=latn	-1200	NewComputerModernSans08-BookOblique:script=latn	0 210291 105145 70097 280388 631504 70097 438264	
+BeuronCondensed-Regular//B	655360	Beuron Condensed Regular	0 233308 116654 77769 437125 655360 77769 437125	
+TeXGyreCursor-Bold/I/S=9:extend=1.2;slant=.2;x	-1200	TeX Gyre Cursor Bold Italic:extend=1.2;slant=.2;x	29823 568354 284177 189451 344960 789381 189451 460209	Unknown feature `x' in font `TeX Gyre Cursor Bold Italic'.
+MLModern Sans Quotation 8 Bold/B:extend=1.2;slant=.2;x	589824	MLModern Sans Quotation 8 Bold:extend=1.2;slant=.2;x	13107 324167 162083 108055 317325 589824 108055 403440	Unknown feature `x' in font `MLModern Sans Quotation 8 Bold'.
+NewComputerModernSans10-Bold/BI:mapping=tex-text;mapping=nope	655360	NewComputerModernSans10-BookOblique:mapping=tex-text;mapping=nope	13930 218235 109117 72745 290980 655360 72745 454820	Font mapping `nope.tec' for font `NewComputerModernSans10-BookOblique' not found.
+Domitian-Roman/X: +onum , color=12	720896	Domitian-Roman: +onum , color=12	0 180224 90112 60074 323682 720896 60074 496697	Unknown feature `color=12' in font `Domitian-Roman'.
+LMMonoLt10-Regular/OT:+liga;-kern;bar=2;color=FF0000	-500	Latin Modern Mono Light 10 Regular/OT:+liga;-kern;bar=2;color=FF0000	0 172677 86338 57559 141760 328909 57559 200963	Unknown feature `bar=2' in font `Latin Modern Mono Light 10 Regular'.
+Latin Modern Mono Prop Light 10 BoldOblique/:foo	655360	Latin Modern Mono Prop Light 10 BoldOblique:foo	10923 229376 114688 76458 282460 655360 76458 400425	Unknown feature `foo' in font `Latin Modern Mono Prop Light 10 BoldOblique'.
+Fetamont Script-BoldScript/I:extend=1.2;slant=.2;x	655360	Fetamont Bold Script Oblique:extend=1.2;slant=.2;x	32768 220201 110100 73400 301466 655360 73400 397804	Unknown feature `x' in font `Fetamont Bold Script Oblique'.
+AntykwaTorunskaCond-Bold/I: +onum , color=12	-2000	Antykwa Torunska Condensed Bold Italic: +onum , color=12	10967 436470 218235 145490 616038 1310720 145490 917504	Unknown feature `color=12' in font `Antykwa Torunska Condensed Bold Italic'.
+Montserrat Alternates ExtraBold Italic/GR:mapping=nothing	655360	Montserrat Alternates ExtraBold Italic/GR:mapping=nothing	13095 190710 95355 63570 355205 655360 63570 458752	Font mapping `nothing.tec' for font `Montserrat Alternates ExtraBold Italic' not found.
+QTKorrin-Medium/X: +onum , color=12	655360	QTKorrin: +onum , color=12	0 184156 92078 61385 291635 655360 61385 437125	Unknown feature `color=12' in font `QTKorrin'.
+CooperHewitt-Bold/B: +onum , color=12	717619	CooperHewitt-HeavyItalic: +onum , color=12	0 143524 71762 47841 380338 717619 47841 559743	Unknown feature `color=12' in font `CooperHewitt-HeavyItalic'.
+Junicode-MediumItalic//B:+liga;-kern;bar=2;color=FF0000	-1000	Junicode Bold Italic:+liga;-kern;bar=2;color=FF0000	12739 178258 89129 59419 272630 655360 59419 436470	Unknown feature `bar=2' in font `Junicode Bold Italic'.
+Computer Modern Graded G19 Sans 8 Regular/ICU:extend=1.2;slant=.2;x	655360	Computer Modern Graded G19 Sans 8 Regular/OT:extend=1.2;slant=.2;x	13107 278397 139198 92799 290980 655360 92799 454820	Unknown feature `x' in font `Computer Modern Graded G19 Sans 8 Regular'.
+Noto Emoji-Regular/BI/OT: +onum , color=12	943718	Noto Emoji/OT: +onum , color=12	0 1198080 599040 399360 697651 943718 399360 996710	Unknown feature `color=12' in font `Noto Emoji'.
+LexendZetta-Regular:+liga;-kern;bar=2;color=FF0000	524288	Lexend Zetta Regular:+liga;-kern;bar=2;color=FF0000	0 254280 127140 84760 275251 524288 84760 367002	Unknown feature `bar=2' in font `Lexend Zetta Regular'.
+Computer Modern Graded G72 Serif 9 Italic:foo	-1200	Computer Modern Graded G72 Serif 9 Italic:foo	16384 288621 144310 96207 338952 786432 96207 537133	Unknown feature `foo' in font `Computer Modern Graded G72 Serif 9 Italic'.
+Monaspace Xenon Light Italic:mapping=nothing	2359296	Monaspace Xenon Light Italic:mapping=nothing	12739 1462764 731382 487588 1199702 2359296 487588 1722286	Font mapping `nothing.tec' for font `Monaspace Xenon Light Italic' not found.
+MargazhiColor-Bold:+liga;-kern;bar=2;color=FF0000	655360	Margazhi Color Bold:+liga;-kern;bar=2;color=FF0000	0 262144 131072 87381 668467 655360 87381 668467	Unknown feature `bar=2' in font `Margazhi Color Bold'.
+Kurier Heavy Italic:+liga;-kern;bar=2;color=FF0000	655360	Kurier Heavy Italic:+liga;-kern;bar=2;color=FF0000	13930 218235 109117 72745 294912 655360 72745 458752	Unknown feature `bar=2' in font `Kurier Heavy Italic'.
+RosmarynEsoteric-Regular: +onum , color=12	1630535	Rosmaryn Esoteric Regular: +onum , color=12	0 733741 366870 244580 652214 1630535 244580 1304428	Unknown feature `color=12' in font `Rosmaryn Esoteric Regular'.
+IBM Plex Sans-Light: +onum , color=12	-2000	IBM Plex Sans Light: +onum , color=12	0 309330 154665 103110 671089 1310720 103110 914883	Unknown feature `color=12' in font `IBM Plex Sans Light'.

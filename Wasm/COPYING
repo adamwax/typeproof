@@ -1,0 +1,32 @@
+Emscripten 7.0.5 links parts of the following into the client for the browser. None of it is in this repository. The MIT licence and the
+exception for LLVM are in `Main/COPYING`.
+
+
+musl (https://musl.libc.org), the C library, is under the MIT licence:
+
+  Copyright © 2005-2020 Rich Felker, et al.
+  Copyright (c) 2018, Arm Limited.
+
+Its trigonometric functions and decimal logarithms have this notice:
+
+  Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+
+  Developed at SunSoft, a Sun Microsystems, Inc. business.
+  Permission to use, copy, modify, and distribute this
+  software is freely granted, provided that this notice
+  is preserved.
+
+
+Emscripten (https://emscripten.org) itself is under the MIT licence:
+
+  Copyright (c) 2010-2014 Emscripten authors, see AUTHORS file.
+
+
+libc++, libc++abi and compiler-rt (https://llvm.org) are under the Apache License, Version 2.0, which is in `LICENSE`, with the exception for
+LLVM. Older parts of them are under the MIT licence:
+
+  Copyright (c) 2009-2014 by the contributors listed in CREDITS.TXT
+  Copyright (c) 2009-2015 by the contributors listed in CREDITS.TXT
+
+
+dlmalloc, by Doug Lea, is in the public domain.

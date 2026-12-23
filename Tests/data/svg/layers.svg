@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<rect x="0" y="100" width="320" height="20" fill="#888"/>
+<g opacity=".5"><rect x="10" y="10" width="50" height="50" fill="red"/><rect x="30" y="30" width="50" height="50" fill="blue"/></g>
+<g fill-opacity=".5"><rect x="100" y="10" width="50" height="50" fill="red"/><rect x="120" y="30" width="50" height="50" fill="blue"/></g>
+<g opacity=".7"><g opacity=".5"><circle cx="220" cy="45" r="30" fill="green" stroke="black" stroke-width="8"/></g></g>
+<circle cx="280" cy="45" r="25" fill="green" stroke="black" stroke-width="8" opacity=".3"/>
+<rect x="10" y="90" width="40" height="40" fill="#fc0" style="mix-blend-mode:multiply"/>
+<rect x="60" y="90" width="40" height="40" fill="#0cf" style="mix-blend-mode:screen"/>
+<rect x="110" y="90" width="40" height="40" fill="#c0f" style="mix-blend-mode:darken"/>
+<rect x="160" y="90" width="40" height="40" fill="#3c3" style="mix-blend-mode:difference"/>
+<g style="isolation:isolate"><rect x="210" y="90" width="40" height="40" fill="#fc0"/><rect x="220" y="100" width="40" height="40" fill="#0cf" style="mix-blend-mode:multiply"/></g>
+<g style="mix-blend-mode:hard-light" opacity=".8"><rect x="270" y="90" width="20" height="40" fill="#963"/><rect x="280" y="95" width="30" height="30" fill="#369"/></g>
+<g opacity="0"><rect x="10" y="150" width="50" height="50"/></g>
+<pattern id="wide" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="10" height="20" fill="#c33"/></pattern>
+<rect x="240" y="150" width="60" height="60" fill="url(#wide)" fill-opacity=".5"/>
+<text x="20" y="200" font-family="DejaVu Sans" font-size="50" fill="#444" stroke="orange" stroke-width="4" opacity=".6">Layers</text>
+</svg>

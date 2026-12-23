@@ -1,0 +1,629 @@
+PsqlRegexLexer 0 5364
+ABAPLexer 5366 6406 abap : text/x-abap
+AMDGPULexer 11774 656 amdgpu
+APLLexer 12432 839 apl
+AbnfLexer 13273 538 abnf : text/x-abnf
+ActionScript3Lexer 13813 2124 actionscript3 as3 : application/x-actionscript3 text/x-actionscript3 text/actionscript3
+ActionScriptLexer 15939 3475 actionscript as : application/x-actionscript text/x-actionscript text/actionscript
+AdaLexer 19416 3136 ada ada95 ada2005 : text/x-ada
+AdlLexer 22554 3291 adl
+AgdaLexer 25847 1945 agda : text/x-agda
+AheuiLexer 27794 775 aheui
+AlloyLexer 28571 1234 alloy : text/x-alloy
+AmbientTalkLexer 29807 1095 ambienttalk ambienttalk/2 at : text/x-ambienttalk
+AmplLexer 30904 2245 ampl
+Angular2HtmlLexer 33151 38 html+ng2
+Angular2Lexer 33191 955 ng2
+AntlrActionScriptLexer 34148 43 antlr-actionscript antlr-as
+AntlrCSharpLexer 34193 37 antlr-csharp antlr-c#
+AntlrCppLexer 34232 34 antlr-cpp
+AntlrJavaLexer 34268 35 antlr-java
+AntlrLexer 34305 2941 antlr
+AntlrObjectiveCLexer 37248 41 antlr-objc
+AntlrPerlLexer 37291 35 antlr-perl
+AntlrPythonLexer 37328 37 antlr-python
+AntlrRubyLexer 37367 35 antlr-ruby antlr-rb
+ApacheConfLexer 37404 652 apacheconf aconf apache : text/x-apacheconf
+AppleScriptLexer 38058 11111 applescript
+ArduinoLexer 49171 12243 arduino : text/x-arduino
+ArrowLexer 61416 1770 arrow
+ArturoLexer 63188 4868 arturo art
+AscLexer 68058 271 asc pem : application/pgp-keys application/pgp-encrypted application/pgp-signature application/pem-certificate-chain
+Asn1Lexer 68331 1701 asn1
+AspectJLexer 70034 2820 aspectj : text/x-aspectj
+AsymptoteLexer 72856 17858 asymptote asy : text/x-asymptote
+AugeasLexer 90716 942 augeas
+AutoItLexer 91660 7721 autoit : text/x-autoit
+AutohotkeyLexer 99383 6740 autohotkey ahk : text/x-autohotkey
+AwkLexer 106125 1193 awk gawk mawk nawk : application/x-awk
+BBCBasicLexer 107320 2067 bbcbasic
+BBCodeLexer 109389 202 bbcode : text/x-bbcode
+BCLexer 109593 428 bc
+BQNLexer 110023 938 bqn
+BSTLexer 110963 569 bst bst-pybtex
+BareLexer 111534 1377 bare
+BaseMakefileLexer 112913 824 basemake
+BashLexer 113739 1832 bash sh ksh zsh shell openrc : application/x-sh application/x-shellscript text/x-shellscript
+BashSessionLexer 115573 0 console shell-session : application/x-shell-session application/x-sh-session
+BatchLexer 115575 18724 batch bat dosbatch winbatch : application/x-dos-batch
+BddLexer 134301 452 bdd : text/x-bdd
+BefungeLexer 134755 268 befunge : application/x-befunge
+BerryLexer 135025 1444 berry be : text/x-berry application/x-berry
+BibTeXLexer 136471 1177 bibtex bib : text/x-bibtex
+BlitzBasicLexer 137650 1864 blitzbasic b3d bplus : text/x-bb
+BlitzMaxLexer 139516 2374 blitzmax bmax : text/x-bmx
+BlueprintLexer 141892 3105 blueprint : text/x-blueprint
+BnfLexer 144999 107 bnf : text/x-bnf
+BoaLexer 145108 1670 boa
+BooLexer 146780 1718 boo : text/x-boo
+BoogieLexer 148500 606 boogie
+BrainfuckLexer 149108 208 brainfuck bf : application/x-brainfuck
+BugsLexer 149318 972 bugs winbugs openbugs
+CAmkESLexer 150292 1161 camkes idl4
+CLexer 151455 6503 c : text/x-chdr text/x-csrc image/x-xbitmap image/x-xpixmap
+CMakeLexer 157960 735 cmake : text/x-cmake
+CObjdumpLexer 158697 34 c-objdump : text/x-c-objdump
+CPSALexer 158733 793 cpsa
+CSSUL4Lexer 159528 32 css+ul4
+CSharpAspxLexer 159562 43 aspx-cs
+CSharpLexer 159607 27 csharp c# cs : text/x-csharp
+CSharpLexer/none 159636 2634
+CSharpLexer/basic 162272 3164
+CSharpLexer/full 165438 4569
+Ca65Lexer 170009 525 ca65
+CadlLexer 170536 3299 cadl
+CapDLLexer 173837 774 capdl
+CapnProtoLexer 174613 784 capnp
+CarbonLexer 175399 1093 carbon : text/x-carbon
+CbmBasicV2Lexer 176494 553 cbmbas
+CddlLexer 177049 2136 cddl : text/x-cddl
+CeylonLexer 179187 1865 ceylon : text/x-ceylon
+Cfengine3Lexer 181054 1237 cfengine3 cf3
+ChaiscriptLexer 182293 1214 chaiscript chai : text/x-chaiscript application/x-chaiscript
+ChapelLexer 183509 2224 chapel chpl
+CharmciLexer 185735 8106 charmci
+CheetahHtmlLexer 193843 37 html+cheetah html+spitfire htmlcheetah : text/html+cheetah text/html+spitfire
+CheetahJavascriptLexer 193882 43 javascript+cheetah js+cheetah javascript+spitfire js+spitfire : application/x-javascript+cheetah text/x-javascript+cheetah text/javascript+cheetah application/x-javascript+spitfire text/x-javascript+spitfire text/javascript+spitfire
+CheetahLexer 193927 408 cheetah spitfire : application/x-cheetah application/x-spitfire
+CheetahXmlLexer 194337 36 xml+cheetah xml+spitfire : application/xml+cheetah application/xml+spitfire
+CirruLexer 194375 542 cirru : text/x-cirru
+ClayLexer 194919 894 clay : text/x-clay
+CleanLexer 195815 3277 clean
+ClojureLexer 199094 3135 clojure clj : text/x-clojure application/x-clojure
+ClojureScriptLexer 202231 3135 clojurescript cljs : text/x-clojurescript application/x-clojurescript
+CobolFreeformatLexer 205368 6020 cobolfree
+CobolLexer 211390 6030 cobol : text/x-cobol
+CodeQLLexer 217422 808 codeql ql
+CoffeeScriptLexer 218232 2392 coffeescript coffee-script coffee : text/coffeescript
+ColdfusionCFCLexer 220626 50 cfc
+ColdfusionHtmlLexer 220678 46 cfm : application/x-coldfusion
+ColdfusionLexer 220726 908 cfs
+Comal80Lexer 221636 1377 comal comal80
+CommonLispLexer 223015 12573 common-lisp cl lisp : text/x-common-lisp
+ComponentPascalLexer 235590 1289 componentpascal cp : text/x-component-pascal
+CoqLexer 236881 3670 coq : text/x-coq
+CplintLexer 240553 1583 cplint : text/x-cplint
+CppLexer 242138 7676 cpp c++ : text/x-c++hdr text/x-c++src
+CppObjdumpLexer 249816 36 cpp-objdump c++-objdumb cxx-objdump : text/x-cpp-objdump
+CrmshLexer 249854 1082 crmsh pcmk
+CrocLexer 250938 1150 croc : text/x-crocsrc
+CryptolLexer 252090 2501 cryptol cry : text/x-cryptol
+CrystalLexer 254593 9131 cr crystal : text/x-crystal
+CsoundDocumentLexer 263726 780 csound-document csound-csd
+CsoundOrchestraLexer 264508 21249 csound csound-orc
+CsoundScoreLexer 285759 3063 csound-score csound-sco
+CssDjangoLexer 288824 35 css+django css+jinja : text/css+django text/css+jinja
+CssErbLexer 288861 32 css+ruby css+erb : text/css+ruby
+CssGenshiLexer 288895 39 css+genshitext css+genshi : text/css+genshi
+CssLexer 288936 27612 css : text/css
+CssPhpLexer 316550 32 css+php : text/css+php
+CssSmartyLexer 316584 35 css+smarty : text/css+smarty
+CudaLexer 316621 7274 cuda cu : text/x-cuda
+CypherLexer 323897 1981 cypher
+CythonLexer 325880 4775 cython pyx pyrex : text/x-cython application/x-cython
+DLexer 330657 3735 d : text/x-dsrc
+DObjdumpLexer 334394 34 d-objdump : text/x-d-objdump
+DarcsPatchLexer 334430 887 dpatch
+DartLexer 335319 2356 dart : text/x-dart
+Dasm16Lexer 337677 1161 dasm16 : text/x-dasm16
+DaxLexer 338840 3989 dax
+DebianControlLexer 342831 1380 debcontrol control
+DebianSourcesLexer 344213 249 debian.sources
+DelphiLexer 344464 10423 delphi pas pascal objectpascal : text/x-pascal
+DesktopLexer 354889 309 desktop : application/x-desktop
+DevicetreeLexer 355200 1880 devicetree dts : text/x-c
+DgLexer 357082 2547 dg : text/x-dg
+DiffLexer 359631 436 diff udiff : text/x-diff text/x-patch
+DjangoLexer 360069 1395 django jinja : application/x-django-templating application/x-jinja
+DnsZoneLexer 361466 1830 zone : text/dns
+DockerLexer 363298 752 docker dockerfile : text/x-dockerfile-config
+DtdLexer 364052 1165 dtd : application/xml-dtd
+DuelLexer 365219 325 duel jbst jsonml+bst : text/x-duel text/x-jbst
+DylanConsoleLexer 365546 0 dylan-console dylan-repl : text/x-dylan-console
+DylanLexer 365548 3820 dylan : text/x-dylan
+DylanLidLexer 369370 175 dylan-lid lid : text/x-dylan-lid
+ECLLexer 369547 3045 ecl : application/x-ecl
+ECLexer 372594 7102 ec : text/x-echdr text/x-ecsrc
+EarlGreyLexer 379698 4672 earl-grey earlgrey eg : text/x-earl-grey
+EasytrieveLexer 384372 2283 easytrieve : text/x-easytrieve
+EbnfLexer 386657 568 ebnf : text/x-ebnf
+EiffelLexer 387227 1265 eiffel : text/x-eiffel
+ElixirConsoleLexer 388494 0 iex : text/x-elixir-shellsession
+ElixirLexer 388496 7488 elixir ex exs : text/x-elixir
+ElmLexer 395986 1235 elm : text/x-elm
+ElpiLexer 397223 10968 elpi : text/x-elpi
+EmacsLispLexer 408193 26241 emacs-lisp elisp emacs : text/x-elisp application/x-elisp
+EmailLexer 434436 43 email eml : message/rfc822
+ErbLexer 434481 398 erb : application/x-ruby-templating
+ErlangLexer 434881 3147 erlang : text/x-erlang
+ErlangShellLexer 438030 0 erl : text/x-erl-shellsession
+EvoqueHtmlLexer 438032 36 html+evoque : text/html+evoque
+EvoqueLexer 438070 725 evoque : application/x-evoque
+EvoqueXmlLexer 438797 35 xml+evoque : application/xml+evoque
+ExeclineLexer 438834 916 execline
+EzhilLexer 439752 1279 ezhil : text/x-ezhil
+FSharpLexer 441033 3082 fsharp f# : text/x-fsharp
+FStarLexer 444117 1899 fstar : text/x-fstar
+FactorLexer 446018 11786 factor : text/x-factor
+FancyLexer 457806 2205 fancy fy : text/x-fancysrc
+FantomLexer 460013 4668 fan : application/x-fantom
+FelixLexer 464683 4898 felix flx : text/x-felix
+FennelLexer 469583 1250 fennel fnl
+FiftLexer 470835 551 fift fif
+FishShellLexer 471388 1488 fish fishshell : application/x-fish
+FlatlineLexer 472878 1556 flatline : text/x-flatline
+FloScriptLexer 474436 961 floscript flo
+ForthLexer 475399 3336 forth : application/x-forth
+FortranFixedLexer 478737 315 fortranfixed
+FortranLexer 479054 4496 fortran f90 : text/x-fortran
+FoxProLexer 483552 18717 foxpro vfp clipper xbase
+FreeFemLexer 502271 17128 freefem : text/x-freefem
+FuncLexer 519401 1470 func fc
+FutharkLexer 520873 1884 futhark : text/x-futhark
+GAPConsoleLexer 522759 0 gap-console gap-repl
+GAPLexer 522761 604 gap
+GDScriptLexer 523367 3889 gdscript gd : text/x-gdscript application/x-gdscript
+GLShaderLexer 527258 2107 glsl : text/x-glslsrc
+GSQLLexer 529367 1823 gsql
+GasLexer 531192 1634 gas asm : text/x-gas
+GcodeLexer 532828 143 gcode
+GenshiLexer 532973 41 genshi kid xml+genshi xml+kid : application/x-genshi application/x-kid
+GenshiTextLexer 533016 481 genshitext : application/x-genshi-text text/x-genshi
+GettextLexer 533499 397 pot po : application/x-gettext text/x-gettext text/gettext
+GherkinLexer 533898 11774 gherkin cucumber : text/x-gherkin
+GleamLexer 545674 1059 gleam : text/x-gleam
+GnuplotLexer 546735 8776 gnuplot : text/x-gnuplot
+GoLexer 555513 1568 go golang : text/x-gosrc
+GoloLexer 557083 2308 golo
+GoodDataCLLexer 559393 402 gooddata-cl : text/x-gooddata-cl
+GoogleSqlLexer 559797 10340 googlesql zetasql : text/x-google-sql text/x-google-sql-aux
+GosuLexer 570139 1814 gosu : text/x-gosu
+GosuTemplateLexer 571955 45 gst : text/x-gosu-template
+GraphQLLexer 572002 2523 graphql
+GraphvizLexer 574527 703 graphviz dot : text/x-graphviz text/vnd.graphviz
+GroffLexer 575232 459 groff nroff man : application/x-troff text/troff
+GroovyLexer 575693 1580 groovy : text/x-groovy
+HLSLShaderLexer 577275 4684 hlsl : text/x-hlsl
+HTMLUL4Lexer 581961 33 html+ul4
+HamlLexer 581996 1817 haml : text/x-haml
+HandlebarsHtmlLexer 583815 40 html+handlebars : text/html+handlebars text/x-handlebars-template
+HandlebarsLexer 583857 1055 handlebars
+HareLexer 584914 1208 hare : text/x-hare
+HaskellLexer 586124 2923 haskell hs : text/x-haskell
+HaxeLexer 589049 17275 haxe hxsl hx : text/haxe text/x-haxe text/x-hx
+HexdumpLexer 606326 1617 hexdump
+HsailLexer 607945 3327 hsail hsa : text/x-hsail
+HspecLexer 611274 3117 hspec
+HtmlDjangoLexer 614393 36 html+django html+jinja htmldjango : text/html+django text/html+jinja
+HtmlGenshiLexer 614431 42 html+genshi html+kid : text/html+genshi
+HtmlLexer 614475 1112 html : text/html application/xhtml+xml
+HtmlPhpLexer 615589 33 html+php : application/x-php application/x-httpd-php application/x-httpd-php3 application/x-httpd-php4 application/x-httpd-php5
+HtmlSmartyLexer 615624 36 html+smarty : text/html+smarty
+HttpLexer 615662 540 http
+HxmlLexer 616204 801 haxeml hxml
+HyLexer 617007 3135 hylang hy : text/x-hy application/x-hy
+HybrisLexer 620144 2403 hybris : text/x-hybris application/x-hybris
+IDLLexer 622549 8458 idl : text/idl
+IconLexer 631009 3800 icon
+IdrisLexer 634811 2359 idris idr : text/x-idris
+IgorLexer 637172 17343 igor igorpro : text/ipf
+Inform6Lexer 654517 10339 inform6 i6
+Inform6TemplateLexer 664858 28 i6t
+Inform6TemplateLexer/+i6t-not-inline 664888 15427
+Inform6TemplateLexer/+i6t-inline 680317 15271
+Inform6TemplateLexer/+i6t-use-option 695590 15427
+Inform7Lexer 711019 28 inform7 i7
+Inform7Lexer/+i6t-not-inline 711049 15427
+Inform7Lexer/+i6t-inline 726478 15271
+Inform7Lexer/+i6t-use-option 741751 15427
+IniLexer 757180 792 ini cfg dosini : text/x-ini text/inf
+IoLexer 757974 696 io : text/x-iosrc
+IokeLexer 758672 4124 ioke ik : text/x-iokesrc
+IrcLogsLexer 762798 1033 irc : text/x-irclog
+IsabelleLexer 763833 5073 isabelle : text/x-isabelle
+JLexer 768908 2181 j : text/x-j
+JMESPathLexer 771091 826 jmespath jp
+JSLTLexer 771919 2290 jslt : text/x-jslt
+JagsLexer 774211 1076 jags
+JanetLexer 775289 6530 janet : text/x-janet application/x-janet
+JasminLexer 781821 7016 jasmin jasminxt
+JavaLexer 788839 2222 java : text/x-java
+JavascriptDjangoLexer 791063 42 javascript+django js+django javascript+jinja js+jinja : application/x-javascript+django application/x-javascript+jinja text/x-javascript+django text/x-javascript+jinja text/javascript+django text/javascript+jinja
+JavascriptErbLexer 791107 39 javascript+ruby js+ruby javascript+erb js+erb : application/x-javascript+ruby text/x-javascript+ruby text/javascript+ruby
+JavascriptGenshiLexer 791148 46 js+genshitext js+genshi javascript+genshitext javascript+genshi : application/x-javascript+genshi text/x-javascript+genshi text/javascript+genshi
+JavascriptLexer 791196 2673 javascript js : application/javascript application/x-javascript text/x-javascript text/javascript
+JavascriptPhpLexer 793871 39 javascript+php js+php : application/x-javascript+php text/x-javascript+php text/javascript+php
+JavascriptSmartyLexer 793912 42 javascript+smarty js+smarty : application/x-javascript+smarty text/x-javascript+smarty text/javascript+smarty
+JavascriptUL4Lexer 793956 39 js+ul4
+JclLexer 793997 1060 jcl : text/x-jcl
+JsgfLexer 795059 1409 jsgf : application/jsgf application/x-jsgf text/jsgf
+Json5Lexer 796470 1114 json5
+JsonLdLexer 797586 823 jsonld json-ld : application/ld+json
+JsonLexer 798411 561 json json-object : application/json application/json-object application/x-ndjson application/jsonl application/json-seq
+JsonnetLexer 798974 2603 jsonnet
+JspLexer 801579 36 jsp : application/x-jsp
+JsxLexer 801617 3304 jsx react : text/jsx text/typescript-jsx
+JuliaConsoleLexer 804923 0 jlcon julia-repl
+JuliaLexer 804925 14121 julia jl : text/x-julia application/x-julia
+JuttleLexer 819048 1781 juttle : application/juttle application/x-juttle text/x-juttle text/juttle
+KLexer 820831 2264 k
+KalLexer 823097 3007 kal : text/kal application/kal
+KconfigLexer 826106 1462 kconfig menuconfig linux-config kernel-config : text/x-kconfig
+KernelLogLexer 827570 605 kmsg dmesg
+KokaLexer 828177 3637 koka : text/x-koka
+KotlinLexer 831816 5989 kotlin : text/x-kotlin
+KuinLexer 837807 5689 kuin
+KustoLexer 843498 1375 kql kusto
+LSLLexer 844875 12657 lsl : text/x-lsl
+LassoCssLexer 857534 80 css+lasso : text/css+lasso
+LassoHtmlLexer 857616 35 html+lasso : text/html+lasso application/x-httpd-lasso application/x-httpd-lasso[89]
+LassoJavascriptLexer 857653 87 javascript+lasso js+lasso : application/x-javascript+lasso text/x-javascript+lasso text/javascript+lasso
+LassoLexer 857742 97255 lasso lassoscript : text/x-lasso
+LassoXmlLexer 954999 34 xml+lasso : application/xml+lasso
+LdaprcLexer 955035 1398 ldapconf ldaprc : text/x-ldapconf
+LdifLexer 956435 2148 ldif : text/x-ldif
+Lean3Lexer 958585 2331 lean lean3 : text/x-lean text/x-lean3
+Lean4Lexer 960918 2118 lean4 : text/x-lean4
+LessCssLexer 963038 27674 less : text/x-less-css
+LighttpdConfLexer 990714 277 lighttpd lighty : text/x-lighttpd-conf
+LilyPondLexer 990993 105613 lilypond
+LimboLexer 1096608 1162 limbo : text/limbo
+LiquidLexer 1097772 3336 liquid
+LiterateAgdaLexer 1101110 0 literate-agda lagda : text/x-literate-agda
+LiterateCryptolLexer 1101112 0 literate-cryptol lcryptol lcry : text/x-literate-cryptol
+LiterateHaskellLexer 1101114 0 literate-haskell lhaskell lhs : text/x-literate-haskell
+LiterateIdrisLexer 1101116 0 literate-idris lidris lidr : text/x-literate-idris
+LiveScriptLexer 1101118 2500 livescript live-script : text/livescript
+LlvmLexer 1103620 4190 llvm : text/x-llvm
+LlvmMirBodyLexer 1107812 3177 llvm-mir-body
+LlvmMirLexer 1110991 780 llvm-mir
+LogosLexer 1111773 101809 logos : text/x-logos
+LogtalkLexer 1213584 4646 logtalk : text/x-logtalk
+LuaLexer 1218232 5331 lua : text/x-lua application/x-lua
+LuauLexer 1223565 4915 luau
+MCFunctionLexer 1228482 2810 mcfunction mcf : text/mcfunction
+MCSchemaLexer 1231294 1476 mcschema : text/mcschema
+MIMELexer 1232772 514 mime : multipart/mixed multipart/related multipart/alternative
+MIPSLexer 1233288 1671 mips
+MOOCodeLexer 1234961 462 moocode moo : text/x-moocode
+MSDOSSessionLexer 1235425 0 doscon
+Macaulay2Lexer 1235427 18652 macaulay2
+MakefileLexer 1254081 0 make makefile mf bsdmake : text/x-makefile
+MakoCssLexer 1254083 33 css+mako : text/css+mako
+MakoHtmlLexer 1254118 34 html+mako : text/html+mako
+MakoJavascriptLexer 1254154 40 javascript+mako js+mako : application/x-javascript+mako text/x-javascript+mako text/javascript+mako
+MakoLexer 1254196 986 mako : application/x-mako
+MakoXmlLexer 1255184 33 xml+mako : application/xml+mako
+MapleLexer 1255219 2271 maple : text/x-maple
+MaqlLexer 1257492 989 maql : text/x-gooddata-maql application/x-gooddata-maql
+MarkdownLexer 1258483 1330 markdown md : text/x-markdown
+MaskLexer 1259815 2208 mask : text/x-mask
+MasonLexer 1262025 661 mason : application/x-mason
+MathematicaLexer 1262688 449 mathematica mma nb : application/mathematica application/vnd.wolfram.mathematica application/vnd.wolfram.mathematica.package application/vnd.wolfram.cdf
+MatlabLexer 1263139 26247 matlab : text/matlab
+MatlabSessionLexer 1289388 0 matlabsession
+MaximaLexer 1289390 842 maxima macsyma
+MesonLexer 1290234 1362 meson meson.build : text/x-meson
+MiniDLexer 1291598 1150 minid : text/x-minidsrc
+MiniScriptLexer 1292750 936 miniscript ms : text/x-minicript application/x-miniscript
+ModelicaLexer 1293688 2009 modelica : text/x-modelica
+Modula2Lexer 1295699 1944 modula2 m2 : text/x-modula2
+Modula2Lexer/unknown 1297645 2164
+Modula2Lexer/m2pim 1299811 1459
+Modula2Lexer/m2iso 1301272 1514
+Modula2Lexer/m2r10 1302788 2827
+Modula2Lexer/objm2 1305617 2524
+Modula2Lexer/m2iso+aglet 1308143 1601
+Modula2Lexer/m2pim+gm2 1309746 1750
+Modula2Lexer/m2iso+p1 1311498 1518
+Modula2Lexer/m2iso+xds 1313018 2164
+MoinWikiLexer 1315184 566 trac-wiki moin : text/x-trac-wiki
+MojoLexer 1315752 9511 mojo 🔥 : text/x-mojo application/x-mojo
+MonkeyLexer 1325265 2407 monkey : text/x-monkey
+MonteLexer 1327674 2569 monte
+MoonScriptLexer 1330245 3316 moonscript moon : text/x-moonscript application/x-moonscript
+MoselLexer 1333563 4361 mosel
+MozPreprocCssLexer 1337926 46 css+mozpreproc
+MozPreprocHashLexer 1337974 494 mozhashpreproc
+MozPreprocJavascriptLexer 1338470 50 javascript+mozpreproc
+MozPreprocPercentLexer 1338522 494 mozpercentpreproc
+MozPreprocXulLexer 1339018 43 xul+mozpreproc
+MqlLexer 1339063 19306 mql mq4 mq5 mql4 mql5 : text/x-mql
+MscgenLexer 1358371 712 mscgen msc
+MuPADLexer 1359085 1401 mupad
+MxmlLexer 1360488 509 mxml
+MySqlLexer 1360999 13344 mysql : text/x-mysql
+MyghtyCssLexer 1374345 35 css+myghty : text/css+myghty
+MyghtyHtmlLexer 1374382 36 html+myghty : text/html+myghty
+MyghtyJavascriptLexer 1374420 42 javascript+myghty js+myghty : application/x-javascript+myghty text/x-javascript+myghty text/javascript+mygthy
+MyghtyLexer 1374464 590 myghty : application/x-myghty
+MyghtyXmlLexer 1375056 35 xml+myghty : application/xml+myghty
+NCLLexer 1375093 29519 ncl : text/ncl
+NSISLexer 1404614 4365 nsis nsi nsh : text/x-nsis
+NasmLexer 1408981 1399 nasm : text/x-nasm
+NasmObjdumpLexer 1410382 1317 objdump-nasm : text/x-nasm-objdump
+NemerleLexer 1411701 27 nemerle : text/x-nemerle
+NemerleLexer/none 1411730 2780
+NemerleLexer/basic 1414512 3946
+NemerleLexer/full 1418460 7037
+NesCLexer 1425499 6809 nesc : text/x-nescsrc
+NestedTextLexer 1432310 1283 nestedtext nt
+NewLispLexer 1433595 3255 newlisp : text/x-newlisp application/x-newlisp
+NewspeakLexer 1436852 956 newspeak : text/x-newspeak
+NginxConfLexer 1437810 626 nginx : text/x-nginx-conf
+NimrodLexer 1438438 3624 nimrod nim : text/x-nim
+NitLexer 1442064 1325 nit
+NixLexer 1443391 1642 nixos nix : text/x-nix
+NodeConsoleLexer 1445035 0 nodejsrepl : text/x-nodejsrepl
+NotmuchLexer 1445037 1073 notmuch
+NuSMVLexer 1446112 1090 nusmv
+NumPyLexer 1447204 13140 numpy
+NumbaIRLexer 1460346 476 numba_ir numbair : text/x-numba_ir text/x-numbair
+ObjdumpLexer 1460824 1315 objdump : text/x-objdump
+ObjectiveCLexer 1462141 99596 objective-c objectivec obj-c objc : text/x-objective-c
+ObjectiveCppLexer 1561739 100769 objective-c++ objectivec++ obj-c++ objc++ : text/x-objective-c++
+ObjectiveJLexer 1662510 5274 objective-j objectivej obj-j objj : text/x-objective-j
+OcamlLexer 1667786 1641 ocaml : text/x-ocaml
+OctaveLexer 1669429 10373 octave : text/octave
+OdinLexer 1679804 2677 odin : text/odin
+OmgIdlLexer 1682483 7400 omg-idl
+OocLexer 1689885 1272 ooc : text/x-ooc
+OpaLexer 1691159 3508 opa : text/x-opa
+OpenEdgeLexer 1694669 25929 openedge abl progress : text/x-openedge application/x-openedge
+OpenScadLexer 1720600 1661 openscad : application/x-openscad
+OrgLexer 1722263 2184 org orgmode org-mode : text/org
+OutputLexer 1724449 36 output
+PacmanConfLexer 1724487 296 pacmanconf
+PanLexer 1724785 1285 pan
+ParaSailLexer 1726072 1151 parasail : text/x-parasail
+PawnLexer 1727225 1340 pawn : text/x-pawn
+PddlLexer 1728567 1266 pddl
+PegLexer 1729835 344 peg : text/x-peg
+Perl6Lexer 1730181 13875 perl6 pl6 raku : text/x-perl6 application/x-perl6
+PerlLexer 1744058 6067 perl pl : text/x-perl application/x-perl
+PhixLexer 1750127 12304 phix : text/x-phix
+PhpLexer 1762433 56585 php php3 php4 php5 : text/x-php
+PigLexer 1819020 1408 pig : text/x-pig
+PikeLexer 1820430 8348 pike : text/x-pike
+PkgConfigLexer 1828780 423 pkgconfig
+PlPgsqlLexer 1829205 5356 plpgsql : text/x-plpgsql
+PointlessLexer 1834563 746 pointless
+PonyLexer 1835311 1476 pony
+PortugolLexer 1836789 909 portugol
+PostScriptLexer 1837700 1849 postscript postscr : application/postscript
+PostgresConsoleLexer 1839551 0 psql postgresql-console postgres-console : text/x-postgresql-psql
+PostgresExplainLexer 1839553 4448 postgres-explain : text/x-postgresql-explain
+PostgresLexer 1844003 5118 postgresql postgres : text/x-postgresql
+PovrayLexer 1849123 3620 pov : text/x-povray
+PowerShellLexer 1852745 3547 powershell pwsh posh ps1 psm1 : text/x-powershell
+PowerShellSessionLexer 1856294 0 pwsh-session ps1con
+PraatLexer 1856296 8750 praat
+ProcfileLexer 1865048 258 procfile
+PrologLexer 1865308 1310 prolog : text/x-prolog
+PromQLLexer 1866620 1492 promql
+PromelaLexer 1868114 6332 promela : text/x-promela
+PropertiesLexer 1874448 470 properties jproperties : text/x-java-properties
+ProtoBufLexer 1874920 1210 protobuf proto
+PrqlLexer 1876132 5360 prql : application/prql application/x-prql
+PsyshConsoleLexer 1881494 0 psysh
+PtxLexer 1881496 1873 ptx : text/x-ptx
+PugLexer 1883371 1598 pug jade : text/x-pug text/x-jade
+PuppetLexer 1884971 1788 puppet
+PyPyLogLexer 1886761 1852 pypylog pypy : application/x-pypylog
+Python2Lexer 1888615 5734 python2 py2 : text/x-python2 application/x-python2
+Python2TracebackLexer 1894351 660 py2tb : text/x-python2-traceback
+PythonConsoleLexer 1895013 63 pycon python-console : text/x-python-doctest
+PythonLexer 1895078 9900 python py sage python3 py3 bazel starlark pyi : text/x-python application/x-python text/x-python3 application/x-python3
+PythonTracebackLexer 1904980 947 pytb py3tb : text/x-python-traceback text/x-python3-traceback
+PythonUL4Lexer 1905929 35 py+ul4
+QBasicLexer 1905966 3200 qbasic basic : text/basic
+QLexer 1909168 3089 q
+QVToLexer 1912259 2507 qvto qvt
+QlikLexer 1914768 6045 qlik qlikview qliksense qlikscript
+QmlLexer 1920815 1639 qml qbs : application/x-qml application/x-qt.qbs+qml
+RConsoleLexer 1922456 0 rconsole rout
+RNCCompactLexer 1922458 570 rng-compact rnc
+RPMSpecLexer 1923030 1613 spec : text/x-rpm-spec
+RacketLexer 1924645 32518 racket rkt : text/x-racket application/x-racket
+RagelCLexer 1957165 40 ragel-c
+RagelCppLexer 1957207 42 ragel-cpp
+RagelDLexer 1957251 40 ragel-d
+RagelEmbeddedLexer 1957293 561 ragel-em
+RagelJavaLexer 1957856 43 ragel-java
+RagelLexer 1957901 1340 ragel
+RagelObjectiveCLexer 1959243 49 ragel-objc
+RagelRubyLexer 1959294 43 ragel-ruby ragel-rb
+RawTokenLexer 1959339 0 : application/x-pygments-tokens
+RdLexer 1959341 211 rd : text/x-r-doc
+ReasonLexer 1959554 1730 reasonml reason : text/x-reasonml
+RebolLexer 1961286 5747 rebol : text/x-rebol
+RedLexer 1967035 4315 red red/system : text/x-red text/x-red-system
+RedcodeLexer 1971352 284 redcode
+RegeditLexer 1971638 514 registry : text/x-windows-registry
+RegoLexer 1972154 423 rego : text/x-rego
+ResourceLexer 1972579 1460 resourcebundle resource
+RexxLexer 1974041 1626 rexx arexx : text/x-rexx
+RhtmlLexer 1975669 33 rhtml html+erb html+ruby : text/html+ruby
+RideLexer 1975704 2452 ride : text/x-ride
+RitaLexer 1978158 274 rita : text/rita
+RoboconfGraphLexer 1978434 178 roboconf-graph
+RoboconfInstancesLexer 1978614 146 roboconf-instances
+RobotFrameworkLexer 1978762 0 robotframework : text/x-robotframework
+RqlLexer 1978764 407 rql : text/x-rql
+RslLexer 1979173 1220 rsl : text/rsl
+RstLexer 1980395 2161 restructuredtext rst rest : text/x-rst text/prs.fallenstein.rst
+RtsLexer 1982558 536 trafficscript rts
+RubyConsoleLexer 1983096 0 rbcon irb : text/x-ruby-shellsession
+RubyLexer 1983098 9015 ruby rb duby : text/x-ruby application/x-ruby
+RustLexer 1992115 4114 rust rs : text/rust text/x-rust
+SASLexer 1996231 4442 sas : text/x-sas text/sas application/x-sas
+SLexer 2000675 1248 splus s r : text/S-plus text/S text/x-r-source text/x-r text/x-R text/x-r-history text/x-r-profile
+SMLLexer 2001925 5080 sml : text/x-standardml application/x-standardml
+SNBTLexer 2007007 925 snbt : text/snbt
+SarlLexer 2007934 1368 sarl : text/x-sarl
+SassLexer 2009304 12050 sass : text/x-sass
+SaviLexer 2021356 1658 savi
+ScalaLexer 2023016 8112 scala : text/x-scala
+ScamlLexer 2031130 1599 scaml : text/x-scaml
+ScdocLexer 2032731 518 scdoc scd
+SchemeLexer 2033251 23820 scheme scm : text/x-scheme application/x-scheme
+ScilabLexer 2057073 22954 scilab : text/scilab
+ScssLexer 2080029 11418 scss : text/x-scss
+SedLexer 2091449 949 sed gsed ssed : text/x-sed
+ShExCLexer 2092400 2582 shexc shex : text/shex
+ShenLexer 2094984 2112 shen : text/x-shen application/x-shen
+SieveLexer 2097098 862 sieve
+SilverLexer 2097962 891 silver
+SingularityLexer 2098855 513 singularity
+SlashLexer 2099370 43 slash
+SlimLexer 2099415 956 slim : text/x-slim
+SlurmBashLexer 2100373 1867 slurm sbatch
+SmaliLexer 2102242 1629 smali : text/smali
+SmalltalkLexer 2103873 2585 smalltalk squeak st : text/x-smalltalk
+SmartGameFormatLexer 2106460 752 sgf
+SmartyLexer 2107214 684 smarty : application/x-smarty
+SmithyLexer 2107900 1093 smithy
+SnobolLexer 2108995 851 snobol : text/x-snobol
+SnowballLexer 2109848 1128 snowball
+SolidityLexer 2110978 1685 solidity
+SoongLexer 2112665 798 androidbp bp soong
+SophiaLexer 2113465 1518 sophia
+SourcePawnLexer 2114985 19274 sp : text/x-sourcepawn
+SourcesListLexer 2134261 518 debsources sourceslist sources.list
+SparqlLexer 2134781 3398 sparql : application/sparql-query
+SpiceLexer 2138181 1226 spice spicelang : text/x-spice
+SqlJinjaLexer 2139409 35 sql+jinja
+SqlLexer 2139446 4739 sql : text/x-sql
+SqliteConsoleLexer 2144187 0 sqlite3 : text/x-sqlite3-console
+SquidConfLexer 2144189 3634 squidconf squid.conf squid : text/x-squidconf
+SrcinfoLexer 2147825 485 srcinfo
+SspLexer 2148312 36 ssp : application/x-ssp
+StanLexer 2148350 9886 stan
+StataLexer 2158238 18820 stata do : text/x-stata text/stata application/x-stata
+SuperColliderLexer 2177060 1559 supercollider sc : application/supercollider text/supercollider
+SwiftLexer 2178621 96737 swift : text/x-swift
+SwigLexer 2275360 7776 swig : text/swig
+SystemVerilogLexer 2283138 5711 systemverilog sv : text/x-systemverilog
+SystemdLexer 2288851 620 systemd
+TAPLexer 2289473 563 tap
+TNTLexer 2290038 0 tnt
+TOMLLexer 2290040 1945 toml : application/toml
+TableGenLexer 2291987 1261 tablegen td
+TactLexer 2293250 6090 tact
+Tads3Lexer 2299342 24629 tads3
+TalLexer 2323973 850 tal uxntal : text/x-uxntal
+TasmLexer 2324825 1539 tasm : text/x-tasm
+TclLexer 2326366 4961 tcl : text/x-tcl text/x-script.tcl application/x-tcl
+TcshLexer 2331329 1347 tcsh csh : application/x-csh
+TcshSessionLexer 2332678 0 tcshcon
+TeaTemplateLexer 2332680 44 tea : text/x-tea
+TealLexer 2332726 1500 teal
+TeraTermLexer 2334228 3221 teratermmacro teraterm ttl : text/x-teratermmacro
+TermcapLexer 2337451 409 termcap
+TerminfoLexer 2337862 477 terminfo
+TerraformLexer 2338341 2373 terraform tf hcl : application/x-tf application/x-terraform
+TexLexer 2340716 688 tex latex : text/x-tex text/x-latex
+TextLexer 2341406 26 text : text/plain
+ThingsDBLexer 2341434 3593 ti thingsdb
+ThriftLexer 2345029 2464 thrift : application/x-thrift
+TiddlyWiki5Lexer 2347495 1398 tid : text/vnd.tiddlywiki
+TlbLexer 2348895 422 tlb
+TlsLexer 2349319 342 tls
+TodotxtLexer 2349663 645 todotxt : text/x-todo
+TransactSqlLexer 2350310 7138 tsql t-sql : text/x-tsql
+TreetopLexer 2357450 41 treetop
+TsxLexer 2357493 3961 tsx : text/typescript-tsx
+TurtleLexer 2361456 2599 turtle : text/turtle application/x-turtle
+TwigHtmlLexer 2364057 34 html+twig : text/html+twig
+TwigLexer 2364093 1656 twig : application/x-twig
+TypeScriptLexer 2365751 3330 typescript ts : application/x-typescript text/x-typescript
+TypoScriptCssDataLexer 2369083 539 typoscriptcssdata
+TypoScriptHtmlDataLexer 2369624 503 typoscripthtmldata
+TypoScriptLexer 2370129 2811 typoscript : text/x-typoscript
+TypstLexer 2372942 3089 typst : text/x-typst
+UL4Lexer 2376033 2715 ul4
+UcodeLexer 2378750 1093 ucode
+UniconLexer 2379845 4179 unicon : text/unicon
+UnixConfigLexer 2384026 149 unixconfig linuxconfig
+UrbiscriptLexer 2384177 2310 urbiscript : application/x-urbiscript
+UrlEncodedLexer 2386489 89 urlencoded : application/x-www-form-urlencoded
+UsdLexer 2386580 3319 usd usda
+VBScriptLexer 2389901 3486 vbscript
+VCLLexer 2393389 2913 vcl : text/x-vclsrc
+VCLSnippetLexer 2396304 3129 vclsnippets vclsnippet : text/x-vclsnippet
+VCTreeStatusLexer 2399435 222 vctreestatus
+VGLLexer 2399659 597 vgl
+ValaLexer 2400258 2172 vala vapi : text/x-vala
+VbNetAspxLexer 2402432 42 aspx-vb
+VbNetLexer 2402476 3118 vb.net vbnet lobas oobas sobas visual-basic visualbasic : text/x-vbnet text/x-vba
+VelocityHtmlLexer 2405596 38 html+velocity : text/html+velocity
+VelocityLexer 2405636 1120 velocity
+VelocityXmlLexer 2406758 37 xml+velocity : application/xml+velocity
+VerifpalLexer 2406797 1291 verifpal : text/x-verifpal
+VerilogLexer 2408090 3217 verilog v : text/x-verilog
+VhdlLexer 2411309 2333 vhdl : text/x-vhdl
+VimLexer 2413644 21463 vim : text/x-vim
+VisualPrologGrammarLexer 2435109 1455 visualprologgrammar
+VisualPrologLexer 2436566 1890 visualprolog
+VueLexer 2438458 1527 vue
+VyperLexer 2439987 2309 vyper
+WDiffLexer 2442298 442 wdiff
+WatLexer 2442742 2863 wast wat
+WebIDLLexer 2445607 5428 webidl
+WgslLexer 2451037 3877 wgsl : text/wgsl
+WhileyLexer 2454916 1532 whiley : text/x-whiley
+WikitextLexer 2456450 18187 wikitext mediawiki : text/x-wiki
+WoWTocLexer 2474639 992 wowtoc
+WrenLexer 2475633 1125 wren
+X10Lexer 2476760 676 x10 xten : text/x-x10
+XMLUL4Lexer 2477438 32 xml+ul4
+XQueryLexer 2477472 18327 xquery xqy xq xql xqm : text/xquery application/xquery
+XmlDjangoLexer 2495801 35 xml+django xml+jinja : application/xml+django application/xml+jinja
+XmlErbLexer 2495838 32 xml+ruby xml+erb : application/xml+ruby
+XmlLexer 2495872 447 xml : text/xml application/xml image/svg+xml application/rss+xml application/atom+xml
+XmlPhpLexer 2496321 32 xml+php : application/xml+php
+XmlSmartyLexer 2496355 35 xml+smarty : application/xml+smarty
+XorgLexer 2496392 218 xorg.conf
+XppLexer 2496612 7754 xpp x++
+XsltLexer 2504368 1570 xslt : application/xsl+xml application/xslt+xml
+XtendLexer 2505940 1449 xtend : text/x-xtend
+XtlangLexer 2507391 4014 extempore
+YamlJinjaLexer 2511407 36 yaml+jinja salt sls : text/x-yaml+jinja text/x-sls
+YamlLexer 2511445 3967 yaml : text/x-yaml
+YangLexer 2515414 1695 yang : application/yang
+YaraLexer 2517111 964 yara yar : text/x-yara
+ZeekLexer 2518077 3019 zeek bro
+ZephirLexer 2521098 1501 zephir
+ZigLexer 2522601 1642 zig : text/zig
+apdlexer 2524245 13099 ansys apdl
+GenericAspxLexer 2537346 156
+ColdfusionMarkupLexer 2537504 804
+EmailHeaderLexer 2538310 2094
+GenshiMarkupLexer 2540406 1020
+JspRootLexer 2541428 187
+_ReplaceInnerCode 2541617 55
+SlashLanguageLexer 2541674 3403
+TeaTemplateRootLexer 2545079 114
+TreetopBaseLexer 2545195 1102
+_PythonConsoleLexerBase 2546299 489
+TeaLangLexer 2546790 984

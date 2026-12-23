@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+
+\newcommand{\course}{Name of the Course}
+\newcommand{\sheet}{@title@}
+\newcommand{\student}{@author@}
+
+\pagestyle{fancy}
+\fancyhead[L]{\course}
+\fancyhead[C]{\sheet}
+\fancyhead[R]{\student}
+
+\theoremstyle{definition}
+\newtheorem{problem}{Problem}
+\newenvironment{solution}{\begin{proof}[Solution]}{\end{proof}}
+
+% \N, \Z, \Q, \R and \C are the usual sets of numbers.
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+
+\begin{document}
+
+\begin{problem}
+  Show that $1 + 2 + \dots + n = \frac{n (n + 1)}{2}$ for every $n \in \N$.
+\end{problem}
+
+\begin{solution}
+  By induction. For $n = 1$, both sides are $1$. If the claim holds for $n$,
+  then
+  \begin{align*}
+    1 + 2 + \dots + n + (n + 1)
+      &= \frac{n (n + 1)}{2} + (n + 1) \\
+      &= \frac{(n + 1) (n + 2)}{2} ,
+  \end{align*}
+  so it holds for $n + 1$, too.
+\end{solution}
+
+\begin{problem}
+  Let $f \colon \R \to \R$ be given by $f(x) = x^2 - 2x$.
+  \begin{enumerate}[label=(\alph*)]
+    \item Where is $f'(x) = 0$?
+    \item What is the least value of $f$?
+  \end{enumerate}
+\end{problem}
+
+\begin{solution}
+  \leavevmode
+  \begin{enumerate}[label=(\alph*)]
+    \item We have $f'(x) = 2x - 2$, which is $0$ only for $x = 1$.
+    \item Since $f(x) = (x - 1)^2 - 1 \geq -1$, it is $f(1) = -1$. \qedhere
+  \end{enumerate}
+\end{solution}
+
+\end{document}

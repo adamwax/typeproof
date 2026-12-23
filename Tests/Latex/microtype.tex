@@ -1,0 +1,39 @@
+\documentclass[11pt,twocolumn]{article}
+\usepackage[T1]{fontenc}
+\usepackage[tracking=smallcaps,letterspace=70]{microtype}
+\title{\textls[120]{THE MARGINS OF A COLUMN}}
+\author{A. Compositor}
+\date{4 July 1776}
+\begin{document}
+\maketitle
+\section{In the margin}
+A column looks straighter when its smallest marks hang a little outside it: hyphens, commas, full stops, and the
+quotation marks at the ends of ``a line,'' for example. The words that characterise administrative prose, such as
+internationalisation, representativeness and institutionalisation, are divided wherever the patterns allow it, so
+hyphens end many of these lines. Dashes---long ones---and pairs of numbers, 10--20 or 1914--1918, do the same.
+
+\begin{itemize}
+  \item A wide letter can be made a little narrower, and a narrow one wider, before anybody notices.
+  \item So a line that is almost full does not have to give up its last word, and the spaces between the words stay
+    more even than they would in a column that is as narrow as this one.
+\end{itemize}
+
+{\microtypesetup{protrusion=false,expansion=false}%
+This paragraph does without either of them, and is set as it would have been before. Its spaces are therefore wider in
+some of its lines than in others, which nobody would mind in a wider column, but which everybody can see here.\par}
+
+\section{Between the letters}
+\textsc{Small Capitals} are easier to read with some space between their letters, and so are \textls{capitals} like
+those of \textls*{NATO} and \textls[200]{UNESCO}. Ligatures would hold their letters together in \textls{difficult
+waffles}, but not in difficult waffles. {\bfseries\lsstyle A bold phrase, too, may be set wide}, or
+\textls[-40]{a little too tightly}.
+
+\begin{center}
+  \lsstyle\itshape A line in the middle, \textsc{and more} of it.
+\end{center}
+
+{\small\begin{thebibliography}{9}
+  \bibitem{thanh} H\`an Th\'e Th\`anh. ``Micro-typographic extensions to the \TeX\ typesetting system.''
+    \textit{TUGboat}, 21(4):317--434, 2000.
+\end{thebibliography}}
+\end{document}

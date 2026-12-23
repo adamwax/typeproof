@@ -1,0 +1,64 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=2cm,columnsep=8mm]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage[colorlinks,linkcolor=blue!60!black,urlcolor=teal]{hyperref}
+\graphicspath{{images/}}
+\title{Everything at Once}
+\author{A. Compositor}
+\date{4 July 1776}
+\begin{document}
+\maketitle
+\section{Columns}
+Two columns make the lines short, and short lines are hard to break. The words that characterise administrative prose,
+such as internationalisation, representativeness and institutionalisation, are then divided wherever hyphenation
+patterns allow it, and the spaces between the words of a line vary more than they would in a wide one
+(see \autoref{sec:float} and \url{https://www.example.com/a/long/address/in/a/narrow/column}).
+
+\begin{align}
+  \int_0^1 x^n\,dx &= \frac{1}{n+1}, \label{eq:power}\\
+  \sum_{k=0}^{n} \binom{n}{k} &= 2^n.
+\end{align}
+Equation~\eqref{eq:power} is coloured because it is a link. \textcolor{red!70!black}{So is this, although it is none.}
+
+\begin{figure}[tb]
+  \centering
+  \begin{tikzpicture}[scale=0.8]
+    \draw[fill=yellow!30] (0,0) rectangle (4,2);
+    \node at (2,1) {\includegraphics[width=1.5cm]{chart}};
+    \draw[->,thick,blue] (0,0) to[out=60,in=180] (4,2);
+  \end{tikzpicture}
+  \caption{A picture in a picture.}
+  \label{fig:nested}
+\end{figure}
+
+\section{Floats}
+\label{sec:float}
+\begin{table}[tb]
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Name & First & Second \\
+    \midrule
+    one & 1 & 10 \\
+    two & 2 & 20 \\
+    three & 3 & 30 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Rows and rules.}
+  \label{tab:rows}
+\end{table}
+Figure~\ref{fig:nested} and Table~\ref{tab:rows} float to the top of a column. The text goes on beside them, in this
+column and in the next, as long as there is something to say. There is more to say here, since the column has to be
+filled before the next one can begin: the columns of the last page of a two-column article are not balanced, so the
+second one stays empty unless the first is full. That takes a few more sentences, none of which has any purpose except
+to be there. The reader may skip them. A program may not.
+
+\begin{enumerate}
+  \item A list in a narrow column.
+  \item Its second item\footnote{With a note at the foot of the column.} is longer, and needs more lines than one.
+\end{enumerate}
+\end{document}

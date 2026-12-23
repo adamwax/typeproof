@@ -1,0 +1,92 @@
+\documentclass{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\numberwithin{equation}{section}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\begin{document}
+
+\title{@title@}
+% A long title can have a short one for the head of the pages:
+% \title[Short title]{Long title}
+
+\author{@author@}
+\address{Department of Mathematics, Name of the University, Town, Country}
+\email{name@example.org}
+% \thanks{The author was supported by \dots}
+
+% \author{Name of the Second Author}
+% \address{\dots}
+% \email{\dots}
+
+\subjclass[2020]{Primary 11A41; Secondary 11N05}
+\keywords{Prime numbers, elementary proofs}
+\date{\today}
+
+\begin{abstract}
+  The abstract says in a few sentences what is shown here. It has no
+  references.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+What is the question, who has worked on it before~\cite{knuth1984}, and what
+is new? State the main result as early as you can.
+
+\begin{theorem}
+  \label{thm:primes}
+  There are infinitely many prime numbers.
+\end{theorem}
+
+\section{Preliminaries}
+
+\begin{definition}
+  A whole number $p > 1$ is \emph{prime} if $1$ and $p$ are its only positive
+  divisors.
+\end{definition}
+
+\begin{lemma}
+  \label{lem:divisor}
+  Every whole number $n > 1$ has a prime divisor.
+\end{lemma}
+
+\begin{proof}
+  Let $p$ be the least divisor of $n$ that is greater than $1$. Every divisor
+  of $p$ divides $n$ too, so $p$ has none between $1$ and $p$.
+\end{proof}
+
+\section{Proof of the main result}
+
+\begin{proof}[Proof of Theorem~\ref{thm:primes}]
+  Let $p_1, \dots, p_k$ be prime numbers, and let
+  \begin{equation}
+    \label{eq:product}
+    N = p_1 p_2 \cdots p_k + 1 .
+  \end{equation}
+  By Lemma~\ref{lem:divisor}, some prime $p$ divides $N$. By~\eqref{eq:product},
+  none of the $p_i$ does, so $p$ is a further one.
+\end{proof}
+
+\begin{remark}
+  The number $N$ itself need not be prime:
+  $2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 + 1 = 59 \cdot 509$.
+\end{remark}
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+
+\end{document}

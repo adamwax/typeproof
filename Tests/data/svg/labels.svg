@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="300" viewBox="-0.5 -0.5 400 300" font-family="DejaVu Sans" font-size="12">
+  <style>.node .label { text-align: center } .node p { margin: 0; background: #eee } i { color: #060 }</style>
+  <!-- As draw.io writes it -->
+  <rect x="10" y="10" width="110" height="60" rx="9" fill="#dae8fc" stroke="#6c8ebf"/>
+  <g transform="translate(-0.5 -0.5)"><switch>
+    <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 108px; height: 1px; padding-top: 40px; margin-left: 11px;"><div style="box-sizing: border-box; font-size: 0px; text-align: center;"><div style="display: inline-block; font-size: 12px; font-family: &quot;DejaVu Sans&quot;; color: rgb(0, 0, 0); line-height: 1.2; white-space: normal; overflow-wrap: normal;">Reads all of the well-known <b>labels</b><br/><font color="#cc0000" style="font-size: 9px">x<sub>i</sub> + y<sup>2</sup></font></div></div></div>
+    </foreignObject>
+    <text x="65" y="44" fill="#000000" text-anchor="middle">Reads all...</text>
+  </switch></g>
+  <path d="M 120 40 L 220 40" stroke="black"/>
+  <g transform="translate(-0.5 -0.5)"><foreignObject width="100%" height="100%" style="overflow: visible; text-align: left;">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 40px; margin-left: 170px;"><div style="box-sizing: border-box; font-size: 0; text-align: center"><div style="display: inline-block; font-size: 11px; line-height: 1.2; background-color: #ffffff; white-space: nowrap;">on a line</div></div></div>
+  </foreignObject></g>
+  <!-- As Mermaid does -->
+  <g class="node" transform="translate(270 40)"><path d="M 0 -35 L 50 0 L 0 35 L -50 0 z" fill="#ececff" stroke="#9370db"/>
+    <g class="label" transform="translate(-28 -18)"><foreignObject width="56" height="36"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px;"><span><p>Is <i>it</i><br/>broken?</p></span></div></foreignObject></g></g>
+  <switch><foreignObject x="330" y="10" width="60" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; height: 100%; width: 100%; background: #ffe0b0"><div style="display: table-cell; text-align: right; vertical-align: middle;">in the middle</div></div></foreignObject></switch>
+  <!-- What people write -->
+  <foreignObject x="10" y="85" width="120" height="100"><div xmlns="http://www.w3.org/1999/xhtml"><div>A <u>list</u>:</div><ul style="margin: 2px 0; padding-left: 20px"><li>one</li><li>two that has more in it<ol><li>a</li></ol></li></ul></div></foreignObject>
+  <foreignObject x="140" y="85" width="120" height="100"><table xmlns="http://www.w3.org/1999/xhtml" border="1" cellpadding="3" style="width: 100%; border-collapse: collapse; border-color: #888"><tr style="background: #ddd"><th>n</th><th>name</th></tr><tr><td align="right">12</td><td>rows and more rows</td></tr><tr><td colspan="2" bgcolor="#ddffdd">both</td></tr></table></foreignObject>
+  <foreignObject x="270" y="85" width="120" height="100"><div xmlns="http://www.w3.org/1999/xhtml"><h3 style="margin: 0">Head</h3><hr/><p style="margin: 4px 0">Text with <code>code</code> and <span style="background: yellow">marked words</span>.</p><blockquote style="margin: 0 0 0 10px; border-left: 3px solid #88f; padding-left: 5px">quoted</blockquote></div></foreignObject>
+  <foreignObject x="10" y="200" width="120" height="90"><div xmlns="http://www.w3.org/1999/xhtml" style="overflow-wrap: break-word; opacity: 0.6">Donaudampfschifffahrt <img width="20" height="10" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAIAAADwyuo0AAAAHklEQVR42mP4z8DwfwHDfyC1gAEI/leA2P8ZTvwHAIvyC3jC+WsCAAAAAElFTkSuQmCC"/> and a picture</div></foreignObject>
+  <foreignObject x="140" y="200" width="120" height="90"><div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; justify-content: flex-end; align-items: flex-end; height: 60px; border: 1px dashed gray; border-style: solid"><div style="border: 2px solid teal; padding: 2px 4px; margin: 3px">one</div><div style="padding: 0 2px; overflow: hidden; height: 9px">two</div></div></foreignObject>
+  <g transform="translate(290 290) rotate(-90)"><foreignObject width="90" height="100"><div xmlns="http://www.w3.org/1999/xhtml" style="text-align: center; white-space: pre-wrap; width: 90px">turned
+to  the left</div></foreignObject></g>
+</svg>

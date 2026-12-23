@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z"/></marker>
+<marker id="both" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker>
+<marker id="dot" markerWidth="8" markerHeight="8" refX="4" refY="4"><circle cx="4" cy="4" r="3" fill="#c33"/></marker>
+<marker id="fixed" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="10" refY="10" orient="45"><rect x="4" y="4" width="12" height="12" fill="#393"/></marker>
+<marker id="cut" markerWidth="4" markerHeight="4" refX="2" refY="2"><circle cx="2" cy="2" r="3" fill="#93c"/></marker>
+<marker id="open" markerWidth="4" markerHeight="4" refX="2" refY="2" overflow="visible" style="overflow:visible"><circle cx="2" cy="2" r="3" fill="#93c"/></marker>
+</defs>
+<g fill="none" stroke="black">
+<path d="M10 20h80" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M120 20h80" stroke="#c60" stroke-width="2" marker-start="url(#both)" marker-end="url(#both)"/>
+<path d="M230 10q40 0 60 30" marker-end="url(#arrow)" stroke-width="3"/>
+<polyline points="10,100 40,60 70,100 100,60 130,100" marker-start="url(#dot)" marker-mid="url(#dot)" marker-end="url(#arrow)" stroke-width="1.5"/>
+<path d="M150 100l30-40 30 40 30-40" marker-mid="url(#fixed)" stroke-width="4"/>
+<path d="M260 100c0-40 40-40 40 0z" style="marker:url(#dot)"/>
+<path d="M20 140h60M20 170h60" stroke-width="4" marker-start="url(#cut)" marker-end="url(#cut)"/>
+<path d="M110 140h60" stroke-width="4" marker-start="url(#open)" marker-end="url(#open)"/>
+<line x1="200" y1="140" x2="280" y2="170" stroke="#06c" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M20 200v0h50v20" marker-mid="url(#arrow)" marker-start="url(#arrow)" stroke-width="2"/>
+<g transform="translate(110 200) scale(2 1)"><path d="M0 0l40 20" marker-end="url(#arrow)" stroke-width="2"/></g>
+</g>
+<rect x="220" y="190" width="40" height="30" marker-start="url(#dot)" fill="#ddd"/>
+</svg>

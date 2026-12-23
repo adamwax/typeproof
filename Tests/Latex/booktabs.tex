@@ -1,0 +1,53 @@
+\documentclass{article}
+\usepackage{booktabs}
+\begin{document}
+\section{Rules of different weight}
+Table~\ref{tab:animals} has no vertical rules, and the space around its horizontal ones is larger than usual.
+\begin{table}[htb]
+  \centering
+  \begin{tabular}{@{}llr@{}}
+    \toprule
+    \multicolumn{2}{c}{Item} \\
+    \cmidrule(r){1-2}
+    Animal & Description & Price (\$) \\
+    \midrule
+    Gnat      & per gram & 13.65 \\
+              & each     & 0.01 \\
+    Gnu       & stuffed  & 92.50 \\
+    \addlinespace
+    Emu       & stuffed  & 33.33 \\
+    Armadillo & frozen   & 8.99 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Prices of some animals.}
+  \label{tab:animals}
+\end{table}
+
+\begin{center}
+  \begin{tabular}{lccc}
+    \toprule[1.5pt]
+    & \multicolumn{3}{c}{Measurements} \\
+    \cmidrule(lr){2-4}
+    Sample & $x$ & $y$ & $z$ \\
+    \cmidrule(r){1-1}\cmidrule(lr){2-2}\cmidrule[1pt](l{2em}r{1em}){3-4}
+    A & 1.0 & 2.0 & 3.0 \\
+    B & 1.5 & 2.5 & 3.5 \\ \addlinespace[8pt]
+    C & 0.1 & 0.2 & 0.3 \\ \morecmidrules
+    \specialrule{0.2pt}{3pt}{5pt}
+    D & 9.9 & 8.8 & 7.7 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+A table like this one can stand between two paragraphs, where the space above and below it comes from the environment
+around it. The rules at its top and its foot are heavier than the one under its heading, and the short ones under the
+parts of the heading are trimmed at their ends so that they do not run together.
+
+\noindent
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrr@{}}
+  \toprule
+  Stretched & to the & width \\
+  \midrule
+  of & the & text \\
+  \bottomrule
+\end{tabular*}
+\end{document}

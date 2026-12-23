@@ -1,0 +1,31 @@
+The files in `Unicode` are made from the Unicode Character Database, from the Default Unicode Collation Element Table, from the rules
+for sorting in Unicode's Common Locale Data Repository (CLDR), and from the tables that Unicode publishes for older encodings. Of
+these tables, Apple made those for the Macintosh and Microsoft those for Windows and DOS. Where Biber sorts in another way than CLDR's
+rules say, the files do as Biber does. The notice for this data is in `Font/OpenType/COPYING`.
+
+`leanbiber` was written from the manuals of Biber and biblatex, and from what Biber 2.24 writes. It is not Biber but another program,
+written in Lean. It has none of Biber's options, and reads databases only in the format of BibTeX. The following comes from Biber, or
+is as in its source:
+
+- the macros in `Decode.lean`, which `utf8-macro-map.html` in its documentation lists
+- the rule in `Names.lean` for what goes into the checksum of a name
+- the form in which `primaryText` in `Collation.lean` writes the weights of a first letter before their checksum is taken
+- the characters that `escape` and `unescape` in `LabelAlpha.lean` turn into macros and back
+- how `dateRange?` in `Labels.lean` joins the two ends of a date
+- the comment and the check at the beginning of a reference list, `head` in `Output.lean`
+- what has changed in the format of reference lists since Biber 2.7, for `Renewal.lean`
+- how `Uniqueness.lean` tells names and lists of names apart follows the tables that Biber prints with `--trace`
+
+Biber (https://github.com/plk/biber) comes with this notice:
+
+Copyright 2009-2012 François Charette and Philip Kime, all rights reserved.
+Copyright 2012-2026 Philip Kime, all rights reserved.
+
+This module is free software. You can redistribute it and/or modify it
+under the terms of the Artistic License 2.0.
+
+This program is distributed in the hope that it will be useful,
+but without any warranty; without even the implied warranty of
+merchantability or fitness for a particular purpose.
+
+The Artistic License 2.0 is at https://www.perlfoundation.org/artistic-license-20.html.

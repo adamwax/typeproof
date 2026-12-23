@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="132" viewBox="0 0 400 220">
+<style>.box { fill: #fff; stroke: #333 } text { font: 14px DejaVu Sans } .gray { filter: grayscale(80%) drop-shadow(3px 2px 1px #060) }</style>
+<defs>
+<linearGradient id="rainbow"><stop offset="0" stop-color="#e41a1c"/><stop offset=".3" stop-color="#ffd92f"/><stop offset=".6" stop-color="#4daf4a"/><stop offset="1" stop-color="#377eb8"/></linearGradient>
+<g id="two"><rect x="5" y="5" width="50" height="35" rx="6" fill="#377eb8"/><circle cx="55" cy="35" r="14" fill="#e41a1c" fill-opacity=".8"/></g>
+<rect id="bar" x="2" y="4" width="70" height="40" fill="url(#rainbow)"/>
+<!-- Shadows, as Figma and Inkscape write them. -->
+<filter id="figma" x="0" y="0" width="80" height="55" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="none"/>
+  <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hard"/><feOffset dy="4"/><feGaussianBlur stdDeviation="2"/>
+  <feComposite in2="hard" operator="out"/><feColorMatrix values="0 0 0 0 0.1 0 0 0 0 0 0 0 0 0 0.5 0 0 0 0.6 0"/>
+  <feBlend in2="none" result="shadow"/><feBlend in="SourceGraphic" in2="shadow"/></filter>
+<filter id="inkscape" x="-.2" y="-.2" width="1.5" height="1.6"><feFlood flood-color="#803000" flood-opacity=".7" result="flood"/>
+  <feComposite in="flood" in2="SourceGraphic" operator="in"/><feGaussianBlur stdDeviation="1.5"/><feOffset dx="4" dy="4" result="offset"/>
+  <feComposite in="SourceGraphic" in2="offset" operator="over"/></filter>
+<filter id="blur"><feGaussianBlur stdDeviation="4 1.5"/></filter>
+<!-- Colours. -->
+<filter id="turned"><feColorMatrix type="hueRotate" values="120"/></filter>
+<filter id="curves" x="0" y="0" width="1" height="1"><feComponentTransfer><feFuncR type="table" tableValues="1 0"/><feFuncG type="gamma" amplitude="1.2" exponent=".6"/>
+  <feFuncB type="discrete" tableValues="0 .5 1"/><feFuncA type="linear" slope=".7"/></feComponentTransfer></filter>
+<!-- Two pictures. -->
+<filter id="sum" x="0" y="0" width="1.1" height="1.1"><feFlood x="30" y="12" width="35" height="20" flood-color="#4daf4a" result="green"/>
+  <feComposite in="SourceGraphic" in2="green" operator="arithmetic" k1=".4" k2=".5" k3=".6"/></filter>
+<filter id="multiply" x="0" y="0" width="1" height="1"><feFlood x="20" y="10" width="40" height="25" flood-color="#ffc080" result="flood"/>
+  <feBlend in="SourceGraphic" in2="flood" mode="multiply"/></filter>
+<!-- Noise. -->
+<filter id="wood" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".02 .2" numOctaves="2" seed="3"/>
+  <feColorMatrix values="0 0 0 0 .4 0 0 0 0 .2 0 0 0 0 .05 0 0 0 2 -.4"/><feComposite in2="SourceAlpha" operator="in"/></filter>
+<filter id="wavy"><feTurbulence baseFrequency=".04" numOctaves="2" result="noise"/>
+  <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/></filter>
+<!-- Light. -->
+<filter id="lamp"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feDiffuseLighting surfaceScale="6" lighting-color="#ffd080"><fePointLight x="20" y="0" z="30"/></feDiffuseLighting>
+  <feComposite in2="SourceAlpha" operator="in"/></filter>
+<filter id="shiny"><feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/><feSpecularLighting surfaceScale="4" specularExponent="9" lighting-color="#fff" result="light">
+  <feDistantLight azimuth="225" elevation="45"/></feSpecularLighting><feComposite in="light" in2="SourceAlpha" operator="in" result="light"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="light"/></feMerge></filter>
+<!-- Neighbours. -->
+<filter id="edge"><feMorphology in="SourceAlpha" operator="dilate" radius="2" result="wide"/><feFlood flood-color="#ffd92f"/>
+  <feComposite in2="wide" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft"><feConvolveMatrix order="5" kernelMatrix="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1"/></filter>
+<!-- Tiles. -->
+<filter id="tiles" x="0" y="0" width="1" height="1"><feFlood x="10" y="10" width="9" height="7" flood-color="#984ea3"/><feOffset x="8" y="8" width="16" height="16"/>
+  <feTile/><feComposite in2="SourceAlpha" operator="in"/></filter>
+<filter id="image" x="0" y="0" width="1" height="1"><feImage href="#star"/><feComposite in="SourceGraphic" operator="arithmetic" k2=".4" k3="1"/></filter>
+<path id="star" d="M30 5 L38 40 L8 18 H52 L22 40 Z" fill="#984ea3"/>
+</defs>
+<g filter="url(#figma)"><rect class="box" x="6" y="6" width="60" height="32" rx="5"/><text x="18" y="27">Box</text></g>
+<g transform="translate(80 0)"><use href="#two" filter="url(#inkscape)"/></g>
+<g transform="translate(160 0)"><use href="#two" filter="url(#blur)"/></g>
+<g transform="translate(240 0)"><use href="#bar" filter="url(#turned)"/></g>
+<g transform="translate(320 0)"><use href="#bar" filter="url(#curves)"/></g>
+<g transform="translate(0 55)"><use href="#two" filter="url(#sum)"/></g>
+<g transform="translate(80 55)"><use href="#two" filter="url(#multiply)"/></g>
+<g transform="translate(160 55)"><use href="#two" filter="url(#wood)"/></g>
+<g transform="translate(240 55)"><use href="#bar" filter="url(#wavy)"/></g>
+<g transform="translate(320 55)"><use href="#two" filter="url(#lamp)"/></g>
+<g transform="translate(0 110)"><use href="#two" filter="url(#shiny)"/></g>
+<g transform="translate(80 110)"><text x="6" y="35" style="font-size: 32px; font-weight: bold" fill="#377eb8" filter="url(#edge)">Rg</text></g>
+<g transform="translate(160 110)"><use href="#two" filter="url(#soft)"/></g>
+<g transform="translate(240 112)"><use href="#two" filter="url(#tiles)"/></g>
+<g transform="translate(320 110)"><use href="#two" filter="url(#image)"/></g>
+<g transform="translate(0 165)"><g class="gray"><use href="#two"/></g></g>
+<g transform="translate(110 160) rotate(25) scale(.8)"><use href="#two" filter="url(#inkscape)"/></g>
+<g transform="translate(160 165)" filter="url(#blur)"><use href="#two" filter="url(#inkscape)"/></g>
+<g transform="translate(240 165)" opacity=".5"><use href="#two" filter="url(#inkscape)"/></g>
+<g transform="translate(320 165)" style="filter: sepia(60%) contrast(1.2)"><use href="#bar"/><text x="10" y="28">Sepia</text></g>
+</svg>

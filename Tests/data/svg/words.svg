@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120" viewBox="0 0 320 120">
+<g font-family="DejaVu Sans" font-size="24">
+<text x="10" y="30">one<tspan font-weight="bold"> bold</tspan><tspan font-style="italic" fill="#c00"> slanted</tspan></text>
+<text x="10" y="70" text-decoration="underline">under</text><text x="110" y="70" style="text-decoration:line-through">through</text>
+<text x="230" y="70" font-weight="700" font-style="oblique">both</text>
+<text x="10" y="110" visibility="hidden">hidden<tspan visibility="visible" x="110">seen</tspan></text><text x="230" y="110" display="none">no</text>
+<text x="200" y="85" dominant-baseline="hanging" font-size="16">hung</text><text x="260" y="105" dominant-baseline="middle" style="font: 12px 'DejaVu Sans'">half</text>
+</g>
+</svg>

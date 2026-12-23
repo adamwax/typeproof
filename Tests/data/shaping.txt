@@ -1,0 +1,720 @@
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	rtl	arab	dflt		6b7 614			1393=0@0,0+0,0|1554=0@0,0+601,0
+opentype/public/newcomputermodern/NewCMMath-Bold.otf	0	ttb	arab	dflt	-cv02,dtls=3	1eeb5 640 2a4a 1ee05 1ee57			4688=0@0,0+0,-1000|0=1@0,0+0,-1000|2439=2@0,0+0,-1000|4556=3@0,0+0,-1000|4614=4@0,0+0,-1000
+opentype/public/newcomputermodern/NewCMMath-Regular.otf	0	rtl	arab	dflt		1eeb6 25cc 303 306 1ee1e 1ee62 1ee3b			4520=6@0,0+516,0|4537=5@0,0+936,0|4498=4@0,0+871,0|346=1@0,0+0,0|343=1@0,0+500,0|1853=1@0,0+796,0|4606=0@0,0+882,0
+opentype/public/txfontsb/FreeSerifb.otf	0	rtl	arab	dflt		2bb fb56 636			3047=2@0,0+949,0|2973=1@0,0+926,0|423=0@0,0+333,0
+truetype/public/almfixed/almfixed.ttf	0	rtl	arab	dflt	onum=2,-medi	653 ea2d fcab 6cb 8e5 fcf5 8f0 76a fcae 6e3 ea2e fc18 767 617			1375=12@0,0+525,0|2319=12@0,0+525,0|1665=11@0,0+1050,0|683=10@0,0+525,0|2247=8@0,0+525,0|1815=8@0,0+1050,0|2316=7@0,0+525,0|2265=5@0,0+525,0|1886=5@0,0+1050,0|2254=3@0,0+525,0|914=3@0,0+525,0|1812=2@0,0+1050,0|682=1@0,0+0,0|2225=0@0,0+525,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	ltr	arab	dflt		fed8 fef8 338 657 fe00			5176=0@0,0+1474,0|1406=1@0,0+0,0|745=1@0,0+0,0|5208=1@0,0+1555,0
+truetype/public/dejavu/DejaVuSans.ttf	0	rtl	arab	dflt		fe70 fbfc			5181=1@0,0+1603,0|5205=0@0,0+600,0
+truetype/public/dejavu/DejaVuSansMono.ttf	0	rtl	arab	dflt		fed2 fe81 fbe8 feb0 631			1121=4@0,0+1233,0|3115=3@0,0+1233,0|3046=2@0,0+1233,0|3068=1@0,0+1233,0|3149=0@0,0+1233,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	rtl	arab	dflt	-calt	1d1ac 1cc10 64a 656 6f3 61e			5729=5@0,0+1200,0|5184=4@0,0+1200,0|9892=2@0,0+0,0|2561=2@0,0+1200,0|10447=1@0,0+1200,0|9980=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	rtl	arab	dflt		20e4 656 6d5 6f7 6f1 601			5740=5@0,0+1200,0|5181=4@0,0+1200,0|5188=3@0,0+1200,0|2584=2@0,0+1200,0|9887=0@0,0+0,0|10140=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-ExtraBoldItalic.ttf	0	rtl	arab	dflt		669 6f2 662 e804 600 671			2385=5@0,0+1200,0|5738=4@0,0+1200,0|11840=3@0,0+1200,0|5172=2@0,0+1200,0|5182=1@0,0+1200,0|5179=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	rtl	arab	dflt	frac	fbb4 fbb4 6f3 6f0			5180=3@0,0+1200,0|5183=2@0,0+1200,0|5726=1@0,0+1200,0|5726=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Medium.ttf	0	rtl	arab	dflt	frac=3	656 627 fbb9 60d 603 20e3 603			5743=6@0,0+1200,0|10142=4@0,0+0,0|5743=4@0,0+1200,0|5744=3@0,0+1200,0|5731=2@0,0+1200,0|2376=1@0,0+1200,0|9892=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	rtl	arab	dflt	ss10=3,-aalt,-ss19	658 1d59d 631 64a 62f 628 656			9887=5@0,-480+0,0|2391=5@0,0+1200,0|2428=4@0,0+1200,0|2564=3@0,0+1200,0|2435=2@0,0+1200,0|2369=1@0,0+1200,0|9914=0@0,0+0,0
+truetype/public/lexend/LexendPeta-Regular.ttf	0	rtl	arab	dflt	init=2,salt=3,dlig	fee0 fef0			675=1@0,0+1143,0|652=0@0,0+550,0
+truetype/public/lexend/LexendTera-Regular.ttf	0	rtl	arab	dflt		feda fed4 215c 656 fece 656 fed8 20			3=7@0,0+444,0|643=6@0,0+865,0|997=4@421,-456+0,0|624=4@0,0+854,0|997=2@0,0+0,0|753=2@0,0+1131,0|629=1@0,0+865,0|646=0@0,0+1369,0
+truetype/public/lexend/LexendZetta-Regular.ttf	0	rtl	arab	dflt		fecf 656 fecf fece fec8 fecc 656			997=5@482,0+0,0|621=5@0,0+1013,0|617=4@0,0+1300,0|624=3@0,0+914,0|626=2@0,0+863,0|997=0@331,0+0,0|626=0@0,0+863,0
+truetype/public/vazirmatn/Vazirmatn-FD-NL-ExtraLight.ttf	0	rtl	arab	dflt	-mkmk=3	661 fb8b 6a4 6f7 689 fef4 611 fedb 301 691 64f			80=9@-32,438+0,0|119=9@0,0+671,0|0=7@0,0+908,0|370=7@0,0+894,0|33=5@-90,-350+0,0|395=5@0,0+743,0|118=4@0,0+950,0|169=3@0,0+1176,0|127=2@0,0+1745,0|213=1@0,0+776,0|93=0@0,0+561,0
+truetype/public/vazirmatn/Vazirmatn-FD-NL-Thin.ttf	0	ltr	arab	dflt	rlig	639			62=0@0,0+1207,0
+truetype/public/vazirmatn/Vazirmatn-NL-ExtraLight.ttf	0	rtl	arab	URD 		fe91 202e 611 feb2 fe8a fe92			441=5@0,0+710,0|431=4@0,0+1314,0|479=3@0,0+2518,0|43=1@-178,-287+0,0|39=1@0,0+0,0|438=0@0,0+589,0
+truetype/public/vazirmatn/Vazirmatn-NL-Regular.ttf	0	rtl	arab	dflt	rlig=3,frac,mark	65a 66a 674 61f 67c 665 695 674			155=7@0,0+558,0|177=6@0,0+701,0|131=5@0,0+1084,0|157=4@0,0+1791,0|47=3@0,0+872,0|155=2@0,0+558,0|141=1@0,0+1006,0|119=0@0,0+0,0
+truetype/public/vazirmatn/Vazirmatn-NL-SemiBold.ttf	0	rtl	arab	URD 	-fina=3,kern=3	fbd9 658			118=0@120,380+0,0|380=0@0,0+941,0
+truetype/public/vazirmatn/Vazirmatn-RD-FD-Black.ttf	0	rtl	arab	dflt		fb69 25cc 658 33 fb7a			612=4@0,0+1431,0|23=3@0,0+1409,0|418=1@314,248+0,0|593=1@0,0+1246,0|607=0@0,0+710,0
+truetype/public/vazirmatn/Vazirmatn-RD-FD-Regular.ttf	0	rtl	arab	URD 		67c 6be feaf			732=2@0,0+701,0|637=1@0,0+1144,0|1114=0@0,0+678,0
+truetype/public/vazirmatn/Vazirmatn-RD-Light.ttf	0	rtl	arab	dflt		fba8			1098=0@0,0+578,0
+truetype/public/vazirmatn/Vazirmatn-RD-NL-Regular.ttf	0	rtl	arab	URD 		fe98			450=0@0,0+734,0
+truetype/public/vazirmatn/Vazirmatn-RD-SemiBold.ttf	0	rtl	arab	URD 		fee5 fee9			1274=1@0,0+986,0|1270=0@0,0+1417,0
+truetype/public/vazirmatn/Vazirmatn-RD-UI-FD-NL-Light.ttf	0	rtl	arab	URD 	kern	29 658 657 6dd			159=3@0,0+2472,0|88=0@0,0+0,0|89=0@0,0+0,0|5=0@0,0+685,0
+truetype/public/vazirmatn/Vazirmatn-RD-UI-NL-Black.ttf	0	rtl	arab	dflt	tnum=2,kern,ss01	fe90 fe76 fe71 fe7b 611 fe7f fe70			406=6@0,0+592,0|420=5@0,0+606,0|43=3@-197,-251+0,0|416=3@0,0+606,0|407=2@0,0+606,0|411=1@0,0+592,0|437=0@0,0+1933,0
+truetype/public/vazirmatn/Vazirmatn-RD-UI-NL-Bold.ttf	0	rtl	arab	dflt		fe79			414=0@0,0+606,0
+truetype/public/vazirmatn/Vazirmatn-RD-UI-Regular.ttf	0	rtl	arab	dflt	-dlig,onum,mark=3	fe9a fea4 66d 6ad			835=3@0,0+1804,0|771=2@0,0+1314,0|1203=1@0,0+1396,0|1191=0@0,0+1903,0
+truetype/public/vazirmatn/Vazirmatn-UI-ExtraBold.ttf	0	rtl	arab	dflt	medi,numr,mark	feb3 fed5 fed8 fed9 feb2			1217=4@0,0+2558,0|1256=3@0,0+1864,0|1255=2@0,0+1019,0|1252=1@0,0+1467,0|1218=0@0,0+1640,0
+truetype/public/vazirmatn/Vazirmatn-UI-FD-Bold.ttf	0	rtl	arab	dflt		6f9 feec			793=1@0,0+1020,0|500=0@0,0+1021,0
+truetype/public/vazirmatn/Vazirmatn-UI-FD-ExtraBold.ttf	0	rtl	arab	dflt		647 658			418=0@127,298+0,0|401=0@0,0+1005,0
+truetype/public/vazirmatn/Vazirmatn-UI-FD-NL-Black.ttf	0	rtl	arab	dflt	kern,ccmp	fdfc fe0f feca a0 635 698 fbe9 feb5 fb8d 202f febd fea5 615 febe feeb fed7 638 fb6d 2009 fe99 611 fe8b 61f fedc			371=23@0,0+1046,0|37=22@0,0+902,0|290=21@0,0+658,0|33=19@435,213+0,0|304=19@0,0+1852,0|3=18@0,0+410,0|205=17@0,0+1019,0|61=16@0,0+1577,0|366=15@0,0+967,0|386=14@0,0+1454,0|341=13@0,0+2633,0|35=11@163,375+0,0|316=11@0,0+1431,0|340=10@0,0+2616,0|187=9@0,0+131,0|215=8@0,0+822,0|332=7@0,0+2480,0|255=6@0,0+690,0|213=5@0,0+822,0|338=4@0,0+1744,0|25=3@0,0+500,0|353=2@0,0+1261,0|263=0@0,0+3237,0
+truetype/public/vazirmatn/Vazirmatn-UI-FD-NL-SemiBold.ttf	0	rtl	arab	URD 	kern,-liga	fedc 651 658 615 642 202c fef0			391=6@0,0+1345,0|3=5@0,0+0,0|67=4@0,0+1449,0|35=0@-140,181+0,0|82=0@0,0+0,0|89=0@18,387+0,0|371=0@0,0+1046,0
+truetype/public/vazirmatn/Vazirmatn-UI-FD-NL-Thin.ttf	0	ttb	arab	dflt	init	64f 6bc 32 feb8 fe77 612			80=0@0,0+0,0|490=1@0,0+0,-2920|13=2@0,0+0,-2920|335=3@0,0+0,-2920|270=4@0,0+0,-2920|34=4@-220,3244+0,0
+truetype/public/vazirmatn/Vazirmatn-UI-NL-Bold.ttf	0	rtl	arab	dflt	mkmk,rlig	fece fec9 652 fed1 200f fecc 640			86=6@0,0+565,0|505=5@0,0+1172,0|39=4@0,0+0,0|510=3@0,0+1816,0|110=1@485,376+0,0|502=1@0,0+1308,0|507=0@0,0+1251,0
+truetype/public/vazirmatn/Vazirmatn-UI-NL-ExtraBold.ttf	0	rtl	arab	dflt	-rlig	fe70 63a 671			317=2@0,0+570,0|508=1@0,0+1093,0|406=0@0,0+592,0
+truetype/public/vazirmatn/Vazirmatn-UI-NL-Regular.ttf	0	rtl	arab	dflt		6ac fed2 febe 653 fee8 65a ad 686			170=7@0,0+1370,0|39=6@0,0+0,0|119=4@-276,-193+0,0|535=4@0,0+690,0|111=2@1717,367+0,0|491=2@0,0+2602,0|511=1@0,0+1903,0|204=0@0,0+1804,0
+opentype/adobe/sourceserif/SourceSerif4-Bold.otf	0	ltr	cyrl	SRB 		25ca 4ae 4ae			758=0@0,0+609,0|980=1@0,0+632,0|980=2@0,0+625,0
+opentype/gnome/cantarell/Cantarell-ExtraBold.otf	0	ltr	cyrl	dflt		4f4			581=0@0,0+654,0
+opentype/huerta/alegreya/AlegreyaSC-ExtraBoldItalic.otf	0	ltr	cyrl	CHU 		201c 525 51c			1342=0@0,0+434,0|721=1@0,0+640,0|655=2@0,0+948,0
+opentype/huerta/alegreya/AlegreyaSans-BlackItalic.otf	0	ltr	cyrl	dflt		472 fe0f 45f 491 457 457			863=0@0,0+671,0|941=2@0,0+510,0|913=3@0,0+371,0|951=4@0,0+260,0|951=5@0,0+260,0
+opentype/nowacki/kurier/KurierHeavy-Regular.otf	0	ltr	cyrl	dflt		44c 44c f63c			221=0@0,0+474,0|221=1@0,0+474,0|1092=2@0,0+560,0
+opentype/public/cm-unicode/cmunit.otf	0	ltr	cyrl	dflt		4de 4d2 483 489 20a6 4c8 484			746=0@0,0+525,0|734=1@0,0+525,0|658=1@0,0+525,0|663=1@0,0+525,0|1196=4@0,0+525,0|726=5@0,0+525,0|659=5@0,0+525,0
+opentype/public/cm-unicode/cmunoti.otf	0	ltr	cyrl	dflt	kern,kern	f29d f279 48b 43c			1468=0@0,0+550,0|1432=1@0,0+789,0|669=2@0,0+611,0|593=3@0,0+800,0
+opentype/public/cm-unicode/cmunsx.otf	0	ltr	cyrl	dflt	c2sc=3	482 483 45f 488 484 470 47d 180e 489 45b 480 f2a8 484 45e 470 467 47a 472 466 45a			847=0@0,0+428,0|848=0@0,0+0,0|814=2@0,0+592,0|852=2@0,0+0,0|849=2@0,0+0,0|831=5@0,0+855,0|842=6@0,0+916,0|1=7@0,0+0,0|853=7@0,0+0,0|810=9@0,0+561,0|845=10@0,0+703,0|1825=11@0,0+1223,0|849=11@0,0+0,0|813=13@0,0+500,0|831=14@0,0+824,0|822=15@0,0+833,0|839=16@0,0+1039,0|833=17@0,0+794,0|821=18@0,0+1016,0|809=19@0,0+846,0
+opentype/public/cm-unicode/cmuntb.otf	0	ltr	cyrl	SRB 		49f 4a6 4a4 4af			705=0@0,0+525,0|712=1@0,0+525,0|710=2@0,0+525,0|721=3@0,0+525,0
+opentype/public/cochineal/Cochineal-BoldItalic.otf	0	ltr	cyrl	dflt		421 305 180b 422 44e fe0f			540=0@0,0+648,0|349=0@0,0+0,0|1=0@0,0+0,0|541=3@0,0+598,0|585=4@0,0+760,0
+opentype/public/cyrillic-modern/nmbx9.otf	0	ltr	cyrl	dflt		419 32 419 41d 41e 42b 429 a0 300 640 41e 419 200d 432 2065 433			145=0@0,0+930,0|19=1@0,0+591,0|145=2@0,0+930,0|149=3@0,0+924,0|150=4@0,0+888,0|163=5@0,0+1183,0|161=6@0,0+1367,0|96=7@0,0+394,0|0=7@0,0+760,0|0=9@0,0+760,0|150=10@0,0+888,0|145=11@0,0+930,0|1=11@0,0+0,0|170=13@0,0+615,0|1=14@0,0+0,0|171=15@0,0+548,0
+opentype/public/ebgaramond/EBGaramond-MediumItalic.otf	0	ltr	cyrl	dflt		4c1 2044 312 1dc4 4c9			1533=0@0,0+963,0|2198=1@0,0+36,0|2822=1@0,0+0,0|2887=1@0,0+0,0|1537=4@0,0+761,0
+opentype/public/ebgaramond/EBGaramond-SemiBold.otf	0	ltr	cyrl	SRB 		4fa 51c 526 513 51c 2223 405 402 4fb 4fe 305 403 4fc 51b 4fe 5e			1635=0@0,0+537,0|1641=1@0,0+986,0|1603=2@0,0+709,0|1762=3@0,0+527,0|1641=4@0,0+986,0|2719=5@0,0+270,0|1565=6@0,0+484,0|1574=7@0,0+796,0|1758=8@0,0+387,0|1637=9@0,0+756,0|2971=9@0,0+0,0|1529=11@0,0+525,0|1636=12@0,0+675,0|1763=13@0,0+531,0|1637=14@0,0+756,0|2692=15@0,0+509,0
+opentype/public/fira/FiraSans-Book.otf	0	ltr	cyrl	SRB 		4c5 477			1235=0@0,0+657,0|1373=1@0,0+503,0
+opentype/public/fira/FiraSans-UltraLight.otf	0	ltr	cyrl	dflt	ss05,ss04	2191 491 469 475 48f 200d 34f 470 490 474 464 465 48c			2524=0@0,0+900,0|1300=1@0,0+419,0|1366=2@0,0+660,0|1372=3@0,0+475,0|1479=4@0,0+566,0|2341=4@0,0+0,0|2341=4@0,0+0,0|1195=7@0,0+654,0|1138=8@0,0+508,0|1197=9@0,0+570,0|1189=10@0,0+716,0|1364=11@0,0+680,0|1289=12@0,0+552,0
+opentype/public/fonts-churchslavonic/IndictionUnicode.otf	0	ltr	cyrl	dflt	mkmk,mark	488			259=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSansOblique.otf	0	ltr	cyrl	dflt	psts,hlig=3	443 483 453 434 43a 43a 345 435			936=0@0,0+469,0|976=0@66,-2+0,0|952=2@0,0+375,0|921=3@0,0+572,0|927=4@0,0+519,0|927=5@0,0+519,0|739=5@0,0+0,0|922=7@0,0+538,0
+opentype/public/junicode/Junicode-ExpMedium.otf	0	ltr	cyrl	dflt	cv71,-cv58	1dd0 325 42c			4646=0@0,0+0,0|4563=0@-9,-285+0,0|2548=2@0,0+703,0
+opentype/public/junicode/Junicode-ExpSmBoldItalic.otf	0	ltr	cyrl	dflt		42c 42c 1dcd 10fb			3272=0@0,0+694,0|3272=1@0,0+694,0|5340=1@0,0+0,0|4366=3@0,0+583,0
+opentype/public/monaspace-otf/MonaspaceArgon-ExtraBold.otf	0	ltr	cyrl	dflt		407 4ba			1017=0@0,0+1240,0|1030=1@0,0+1240,0
+opentype/public/monaspace-otf/MonaspaceKrypton-BoldItalic.otf	0	ltr	cyrl	BGR 		2aea 2060 491 45d 25cc			2428=0@0,0+1240,0|1=1@0,0+0,0|1050=2@0,0+1240,0|1152=3@0,0+1240,0|3120=4@0,0+1240,0
+opentype/public/playfair/PlayfairDisplay-Regular.otf	0	ltr	cyrl	dflt	-mkmk	41f 323 420 424 41d 31 424 420 301 424 425 428 41d 423 41d 425 41c 427 421 202f 428			442=0@0,0+1550,0|0=0@0,0+1151,0|443=2@0,0+1198,0|448=3@0,0+1725,0|440=4@0,0+1550,0|572=5@0,0+758,0|448=6@0,0+1725,0|443=7@0,0+1198,0|0=7@0,0+1151,0|448=9@0,0+1639,0|449=10@0,0+1298,0|452=11@0,0+2062,0|440=12@0,0+1550,0|446=13@0,0+1325,0|440=14@0,0+1550,0|449=15@0,0+1298,0|439=16@0,0+1784,0|450=17@0,0+1362,0|444=18@0,0+1409,0|711=19@0,0+255,0|452=20@0,0+2062,0
+opentype/public/step/STEP-Italic.otf	0	ltr	cyrl	dflt		20e9 301 412 412 412 412			773=0@0,0+0,0|0=0@0,0+500,0|591=2@0,0+597,0|591=3@0,0+597,0|591=4@0,0+597,0|591=5@0,0+597,0
+opentype/public/stix/STIX-Bold.otf	0	ltr	cyrl	dflt		45a 640 ad 33e 451 432			754=0@0,0+775,0|0=1@0,0+250,0|1=2@0,0+0,0|564=2@0,0+0,0|745=4@0,0+444,0|715=5@0,0+492,0
+opentype/public/xits/XITS-Italic.otf	0	ltr	cyrl	dflt		427			602=0@0,0+622,0
+opentype/public/ysabeau/Ysabeau-Bold.otf	0	ltr	cyrl	MKD 		34f 4fc 2e 513 215e 180e 414 415 2219 529 339 52e 52f 7e 526 2009 400 40a 4fe 524 327 40a			1=0@0,0+0,0|1509=1@0,0+637,0|2141=2@0,0+260,0|1647=3@0,0+497,0|2079=4@0,0+762,0|1=5@0,0+0,0|1409=6@0,0+737,0|1410=7@0,0+579,0|2492=8@0,0+421,0|1652=9@0,0+525,0|2641=9@0,0+0,0|1518=11@0,0+757,0|1653=12@0,0+523,0|2506=13@0,0+550,0|1477=14@0,0+727,0|2130=15@0,0+211,0|1411=16@0,0+579,0|1442=17@0,0+1010,0|1510=18@0,0+637,0|1466=19@0,0+787,0|2707=19@0,0+0,0|1442=21@0,0+1010,0
+opentype/sorkin/merriweather/Merriweather-BlackItalic.otf	0	ttb	cyrl	dflt		301			1563=0@0,0+0,0
+opentype/sorkin/merriweather/Merriweather-Bold.otf	0	ltr	cyrl	dflt	zero=3,smcp=2	200d 527 401			1=0@0,0+0,0|1135=1@0,0+1395,0|779=2@0,0+1305,0
+truetype/SIL/gentium-sil/GentiumBook-MediumItalic.ttf	0	ltr	cyrl	MKD 		494 4b3 25cc			986=0@0,0+1114,0|2034=1@0,0+931,0|210=2@0,0+1066,0
+truetype/bh/gofonts/Go-Bold.ttf	0	ltr	cyrl	dflt		640 2321 640 430 411 40d 410 45a			0=0@0,0+1536,0|585=1@0,0+1229,0|0=2@0,0+1536,0|462=3@0,0+1139,0|431=4@0,0+1472,0|427=5@0,0+1472,0|430=6@0,0+1479,0|504=7@0,0+1856,0
+truetype/google/noto/NotoSans-ExtraBold.ttf	0	ltr	cyrl	dflt		a666 2df1 a66e a672 a666 a66d			2020=0@0,0+1142,0|2824=0@-664,165+0,0|2089=2@0,0+857,0|2875=2@0,0+0,0|2020=4@0,0+1142,0|2068=5@0,0+1063,0
+truetype/google/tinos/Tinos-Italic.ttf	0	ltr	cyrl	dflt		484 509 4f6 4f3 a0			1486=0@0,0+0,0|1584=1@0,0+1318,0|2180=2@0,0+1165,0|1570=3@0,0+909,0|3=4@0,0+512,0
+truetype/paratype/ptsans/PTC55F.ttf	0	ltr	cyrl	dflt		4c6 200c 4c5 31 4ca			471=0@0,0+596,0|3=1@0,0+0,0|470=2@0,0+684,0|20=3@0,0+594,0|475=4@0,0+638,0
+truetype/public/anonymouspro/AnonymousPro-Italic.ttf	0	ltr	cyrl	dflt		41b 41f 2020 422			469=0@0,0+1118,0|473=1@0,0+1118,0|128=2@0,0+1118,0|476=3@0,0+1118,0
+truetype/public/dejavu/DejaVuSans-ExtraLight.ttf	0	ltr	cyrl	dflt	mkmk	433 490			781=0@0,0+1006,0|834=1@0,0+1141,0
+truetype/public/dejavu/DejaVuSansMono.ttf	0	ltr	cyrl	SRB 		2035 4d7 4ee 321 495 4e8 43c 4aa 431 409 41f 20 4f7 202f 4ec 454 446 40d 44a 40d 4af 180e			1839=0@0,0+1233,0|970=1@0,0+1233,0|993=2@0,0+1233,0|681=2@0,0+1233,0|930=4@0,0+1233,0|987=5@0,0+1233,0|885=6@0,0+1233,0|941=7@0,0+1233,0|2977=8@0,0+1233,0|834=9@0,0+1233,0|856=10@0,0+1233,0|3=11@0,0+1233,0|1002=12@0,0+1233,0|1833=13@0,0+1233,0|991=14@0,0+1233,0|909=15@0,0+1233,0|895=16@0,0+1233,0|838=17@0,0+1233,0|899=18@0,0+1233,0|838=19@0,0+1233,0|946=20@0,0+1233,0|3=21@0,0+0,0
+truetype/public/yinshui/YinshuiZhuqueFang-Regular.ttf	0	ttb	cyrl	dflt		640 42e 435 43d 431			0=0@0,0+0,-1000|950=1@0,0+0,-1000|1007=2@0,0+0,-1000|1019=3@0,0+0,-1000|998=4@0,0+0,-1000
+truetype/public/ysabeau/Ysabeau-Light.ttf	0	ltr	cyrl	MKD 		4bf 4a6 640			1614=0@0,0+529,0|1465=1@0,0+1009,0|0=2@0,0+527,0
+truetype/typoland/lato/Lato-HairlineItalic.ttf	0	ltr	cyrl	SRB 	tnum	af			182=0@0,0+736,0
+truetype/typoland/lato/Lato-Thin.ttf	0	ltr	cyrl	dflt	dlig=3,subs=2,ss02	4b8 469 511 489 359 4d6 49f			968=0@0,0+1252,0|1102=1@0,0+1454,0|1038=2@0,0+893,0|1371=2@0,0+2127,0|2887=2@0,0+0,0|1954=5@0,0+1124,0|1002=6@0,0+1023,0
+opentype/google/roboto/RobotoSlab-Light.otf	0	ltr	grek	dflt		323 3a4 3ab			356=0@0,0+174,0|386=1@0,0+633,0|393=2@0,0+694,0
+opentype/huerta/alegreya/AlegreyaSans-Italic.otf	0	ltr	grek	dflt	-sinf,frac	3c1 3b8 3cb 3c3 1f03 3c9 ad 180e 1f09 3c3 31 3ce a9 1f0d 20 1f01 3bc 3f 1f03 387			1279=0@0,0+423,0|1270=1@0,0+440,0|1292=2@0,0+433,0|1281=3@0,0+441,0|1307=4@0,0+430,0|1287=5@0,0+567,0|1894=6@0,0+0,0|1894=7@0,0+0,0|1141=8@0,0+588,0|1281=9@0,0+441,0|1779=10@0,0+257,0|1295=11@0,0+567,0|1982=12@0,0+678,0|1145=13@0,0+710,0|1894=14@0,0+147,0|1305=15@0,0+430,0|1274=16@0,0+466,0|1830=17@0,0+331,0|1307=18@0,0+430,0|1889=19@0,0+230,0
+opentype/huerta/alegreya/AlegreyaSans-Light.otf	0	ltr	grek	dflt	dnom,ss03,-mark	392 3a4 398			1105=0@0,0+516,0|1122=1@0,0+438,0|1111=2@0,0+636,0
+opentype/huerta/alegreya/AlegreyaSans-Medium.otf	0	ltr	grek	dflt	frac=2	1f9c 1f8e 1f9d 1f92 25b7 a0 1f93 1f97 327 1f8e 2060 1f97 1f9b 1fa4 180e 1f97 1fa0 1fa3 1f8d			1182=0@0,0+940,0|1157=1@0,0+758,0|1183=2@0,0+930,0|1351=3@0,0+523,0|1973=4@0,0+485,0|1894=5@0,0+160,0|1352=6@0,0+515,0|1356=7@0,0+523,0|2032=7@-197,-225+0,0|1157=9@0,0+750,0|1893=10@0,0+0,0|1356=11@0,0+507,0|1181=12@0,0+953,0|1418=13@0,0+665,0|1893=14@0,0+0,0|1356=15@0,0+523,0|1414=16@0,0+665,0|1417=17@0,0+665,0|1156=18@0,0+783,0
+opentype/impallari/librebodoni/LibreBodoni-Italic.otf	0	ltr	grek	dflt		3a9 34f fe00 640 394			388=0@0,0+762,0|3=0@0,0+0,0|3=0@0,0+0,0|0=3@0,0+809,0|387=4@0,0+680,0
+opentype/public/cascadia-code/CascadiaCode-LightItalic.otf	0	ltr	grek	dflt		34f 3bb 3bf 3be 391			891=0@0,0+0,0|676=1@0,0+1200,0|680=2@0,0+1200,0|679=3@0,0+1200,0|632=4@0,0+1200,0
+opentype/public/chivo/Chivo-ThinItalic.otf	0	ltr	grek	dflt	-lnum=3	3c0 fe00 3a9 301 2126			460=0@0,0+627,0|458=2@0,0+736,0|707=2@0,0+0,0|681=4@0,0+736,0
+opentype/public/cm-unicode/cmunbtl.otf	0	ltr	grek	dflt		1f41 3b3			1077=0@0,0+525,0|509=1@0,0+525,0
+opentype/public/cm-unicode/cmunrm.otf	0	ltr	grek	dflt		1fce 1fca 323			1548=0@0,0+278,0|1544=1@0,0+917,0|714=1@0,0+0,0
+opentype/public/cm-unicode/cmunst.otf	0	ltr	grek	dflt		1fb1			1324=0@0,0+525,0
+opentype/public/cmgraded/ComputerModernGradedG0Typewriter9Regular.otf	0	ltr	grek	dflt		3a6			10=0@0,0+525,0
+opentype/public/cmgraded/ComputerModernGradedG32Serif10Bold.otf	0	ltr	grek	dflt	-dlig=3	7e			127=0@0,0+575,0
+opentype/public/cmgraded/ComputerModernGradedG32Typewriter10Slanted.otf	0	ltr	grek	dflt		39e 3a6 3a0 3a5 394 39e 34			6=0@0,0+525,0|10=1@0,0+525,0|7=2@0,0+525,0|9=3@0,0+525,0|3=4@0,0+525,0|6=5@0,0+525,0|54=6@0,0+525,0
+opentype/public/cmgraded/ComputerModernGradedG44Serif10Italic.otf	0	ltr	grek	dflt		b0 3a6 393			330=0@0,0+410,0|10=1@0,0+716,0|2=2@0,0+627,0
+opentype/public/cmgraded/ComputerModernGradedG57Serif10BoldItalic.otf	0	ltr	grek	dflt	liga,liga,dlig	398 2044 b9 393 3a5 3a6 180e			4=0@0,0+886,0|0=1@0,0+500,0|333=2@0,0+414,0|2=3@0,0+698,0|9=4@0,0+886,0|10=5@0,0+827,0|1=6@0,0+0,0
+opentype/public/cmgraded/ComputerModernGradedG57Serif10Italic.otf	0	ltr	grek	dflt		3a6 a0 394 3a8 327 3a0 3a8 a0 398 3a5 3a9 39e 34 3a9 ad 39e			10=0@0,0+716,0|1=1@0,0+358,0|3=2@0,0+818,0|11=3@0,0+767,0|0=3@0,0+0,0|7=5@0,0+743,0|11=6@0,0+767,0|1=7@0,0+358,0|4=8@0,0+767,0|9=9@0,0+767,0|12=10@0,0+716,0|6=11@0,0+664,0|53=12@0,0+511,0|12=13@0,0+716,0|1=14@0,0+0,0|6=15@0,0+664,0
+opentype/public/coelacanth/CoelacanthExtraLt.otf	0	ltr	grek	dflt	numr=2	e467 3bc			2562=0@0,0+705,0|643=1@0,0+544,0
+opentype/public/domitian/Domitian-Bold.otf	0	ltr	grek	dflt		38e 2111 3c6 3c9 3c1 395 202f 3b1 200d 3b7 38e fe00 2126 323 3b4 3ae 38f 3a6 38a a0			348=0@0,0+783,0|607=1@0,0+722,0|403=2@0,0+665,0|406=3@0,0+669,0|398=4@0,0+552,0|355=5@0,0+555,0|1=6@0,0+125,0|382=7@0,0+648,0|1=7@0,0+0,0|388=9@0,0+569,0|348=10@0,0+783,0|374=12@0,0+839,0|0=12@0,0+500,0|385=14@0,0+512,0|379=15@0,0+569,0|349=16@0,0+912,0|371=17@0,0+864,0|346=18@0,0+485,0|96=19@0,0+250,0
+opentype/public/fetamont/ffmwo10.otf	0	ltr	grek	dflt		3b2 f20ac 3bf 1f77 f136e 1f7c 1f31 32e 31			1664=0@0,0+560,0|2385=1@0,0+600,0|2842=2@0,0+600,0|1129=3@0,0+240,0|1366=4@0,0+667,0|2865=5@0,0+600,0|2532=6@0,0+240,0|718=6@0,0+311,0|1159=8@0,0+489,0
+opentype/public/gfsbodoni/GFSBodoniBold.otf	0	ltr	grek	dflt		1fcf 1ff4 1fd9 3dc			809=0@0,0+456,0|787=1@0,0+695,0|625=2@0,0+462,0|515=3@0,0+640,0
+opentype/public/gnu-freefont/FreeSerifBoldItalic.otf	0	ltr	grek	dflt		1fa9 1fa9			2066=0@0,0+1066,0|2066=1@0,0+1066,0
+opentype/public/kpfonts-otf/KpMono-Italic.otf	0	ltr	grek	dflt	ss03=3	393 393 3a3 ea20 3a0 394			294=0@0,0+530,0|294=1@0,0+530,0|300=2@0,0+530,0|432=3@0,0+530,0|299=4@0,0+530,0|295=5@0,0+530,0
+opentype/public/libertine/LinLibertine_RI.otf	0	ltr	grek	dflt	mark,-mark,salt=3	3aa 3c2 3aa			844=0@0,0+280,0|868=1@0,0+410,0|844=2@0,0+280,0
+opentype/public/libertinus-fonts/LibertinusSans-Regular.otf	0	ltr	grek	dflt		2009 24f9 38a			1602=0@0,0+125,0|2014=1@0,0+777,0|791=2@0,0+376,0
+opentype/public/lm/lmroman9-italic.otf	0	ttb	grek	dflt		3a0			491=0@0,0+0,-1000
+opentype/public/monaspace-otf/MonaspaceNeon-Light.otf	0	ltr	grek	dflt		2126 3b7 306 3cb 640 3bf 215a			2779=0@0,0+1240,0|1387=1@0,0+1240,0|3465=1@-1240,-53+0,0|1409=3@0,0+1240,0|0=4@0,0+1240,0|1394=5@0,0+1240,0|1650=6@0,0+1240,0
+opentype/public/montserrat/MontserratAlternates-BlackItalic.otf	0	ltr	grek	dflt		3a9 3c0 3a9 2126 306 2126 3a9			1020=0@0,0+878,0|1022=1@0,0+733,0|1020=2@0,0+878,0|1020=3@0,0+878,0|1389=3@0,0+0,0|1275=5@0,0+878,0|1020=6@0,0+878,0
+opentype/public/newcomputermodern/NewCMMath-Bold.otf	0	rtl	grek	dflt	aalt=2,ss05=3	25da 3a7 395 3c0 1f7ba 640 2a9d 2009			752=7@0,0+200,0|2523=6@0,0+776,0|0=5@0,0+280,0|4756=4@0,0+500,0|490=3@0,0+679,0|455=2@0,0+756,0|472=1@0,0+869,0|1949=0@0,0+1024,0
+opentype/public/nunito/Nunito-Italic.otf	0	ltr	grek	dflt	-calt	394 3c0 3a9 2044			445=0@0,0+730,0|449=1@0,0+588,0|447=2@0,0+778,0|875=3@0,0+173,0
+opentype/public/pennstander-otf/Pennstander-Bold.otf	0	ltr	grek	dflt	tnum,ss06=2	3b8 202f 327 3bb 323 3c7 3c7 39b			1083=0@0,0+1226,0|1180=1@0,0+492,0|1448=1@0,0+0,0|1084=3@0,0+1062,0|1444=3@0,0+0,0|1085=5@0,0+1354,0|1085=6@0,0+1354,0|1082=7@0,0+1263,0
+opentype/public/piuma/Piuma-SemiBoldItalic.otf	0	ttb	grek	dflt	mark,kern=2,ordn	3ba 3b5			467=0@0,0+0,-1260|462=1@0,0+0,-1260
+opentype/public/tex-gyre/texgyreheroscn-bold.otf	0	ltr	grek	dflt	aalt,locl=2,kern	3bf 39d 3c1 3a4 3b7 3c6 2011			495=0@0,0+501,0|441=1@0,0+592,0|555=2@0,0+560,0|582=3@0,0+501,0|302=4@0,0+501,0|518=5@0,0+703,0|651=6@0,0+273,0
+truetype/catharsis/cormorantgaramond/CormorantGaramond-Regular.ttf	0	ltr	grek	dflt		3c0 3c0			2238=0@0,0+490,0|2238=1@0,0+490,0
+truetype/intel/clearsans/ClearSans-Thin.ttf	0	ltr	grek	dflt		3a6 256c 3a9 3a5 3a6 303 3a9 3aa 640 31 3a5 3aa 3aa 2550 a0 3a9 2556 3a6 3aa 3a7			410=0@0,0+1487,0|773=1@0,0+1450,0|413=2@0,0+1364,0|409=3@0,0+1076,0|410=4@0,0+1487,0|367=4@0,0+0,0|413=6@0,0+1364,0|414=7@0,0+668,0|0=8@0,0+1026,0|20=9@0,0+1247,0|409=10@0,0+1106,0|414=11@0,0+668,0|414=12@0,0+668,0|745=13@0,0+1450,0|98=14@0,0+526,0|413=15@0,0+1364,0|751=16@0,0+1450,0|410=17@0,0+1487,0|414=18@0,0+668,0|411=19@0,0+1130,0
+truetype/production/spectral/Spectral-SemiBold.ttf	0	ltr	grek	dflt		1fee			1046=0@0,0+0,0
+truetype/public/dejavu/DejaVuSansCondensed-Oblique.ttf	0	ltr	grek	dflt		1f74 1f72			2409=0@0,0+1168,0|2407=1@0,0+996,0
+truetype/public/josefin/JosefinSans-BoldItalic.ttf	0	ltr	grek	dflt		2060 327			578=0@0,0+0,0|447=0@0,0+0,0
+truetype/public/ysabeau/Ysabeau-ExtraBold.ttf	0	ltr	grek	dflt		394 39a			1863=0@0,0+670,0|1869=1@0,0+678,0
+truetype/public/ysabeau/Ysabeau-Thin.ttf	0	ltr	grek	dflt	calt,frac=3	34f 21 201e fe0f 640 3b6			1=0@0,0+0,0|2146=1@0,0+263,0|2221=2@0,0+399,0|0=4@0,0+527,0|1912=5@0,0+381,0
+truetype/typoland/lato/Lato-LightItalic.ttf	0	ltr	grek	dflt	calt=2,-lnum	1f64 1f57 3da			2487=0@0,0+1357,0|2474=1@0,0+1010,0|929=2@0,0+1052,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	KOR 	dlig	302e d057 ce60 119f			1447=0@0,0+250,0|1265=0@0,0+1000,0|56922=1@0,0+920,0|56419=2@0,0+920,0|531=3@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		302e bc68			1447=0@0,0+250,0|1265=0@0,0+1000,0|51819=1@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	KOR 		30c bcdb b9cd bccc 302c c53e b949			256=0@0,0+0,0|51934=1@0,0+920,0|51152=2@0,0+920,0|51919=3@0,0+920,0|1445=3@0,0+0,0|54081=5@0,0+920,0|51020=6@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		d725 d640 3250 302e af0a			58664=0@0,0+920,0|58435=1@0,0+920,0|1991=2@0,0+1000,0|1447=2@0,0+250,0|1265=2@0,0+1000,0|48397=4@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		cfb7 cfa6 cfb8 cfad cfa2 ff5d 30c			56762=0@0,0+920,0|56745=1@0,0+920,0|56763=2@0,0+920,0|56752=3@0,0+920,0|56741=4@0,0+920,0|59147=5@0,0+1000,0|256=5@0,0+0,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		b892			50837=0@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	JAN 		302e 33b4 ce46			1447=0@0,0+250,0|1265=0@0,0+1000,0|2376=1@0,0+1000,0|56393=2@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt	halt=3,ccmp,vjmo	bef2			52469=0@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		307 23c4 b603 b60f			255=0@0,0+0,0|905=1@0,0+1000,0|50182=2@0,0+920,0|50194=3@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt	ccmp,calt,calt	302f 302e cecc 307 2785 cec4 ceb8 2562			1448=0@0,0+250,0|1265=0@0,0+1000,0|1447=0@0,0+250,0|1265=0@0,0+1000,0|56527=2@0,0+920,0|255=2@0,0+0,0|923=4@0,0+1000,0|56519=5@0,0+920,0|56507=6@0,0+920,0|1176=7@0,0+1000,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		2022			1649=0@0,0+1000,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	dflt		c131 c2c9 3138 ff9e c138 d68e c4df			53044=0@0,0+920,0|53452=1@0,0+920,0|1704=2@0,0+920,0|59211=2@0,0+500,0|53051=4@0,0+920,0|58513=5@0,0+920,0|53986=6@0,0+920,0
+truetype/public/yinshui/YinshuiHei-Bold.ttf	0	ltr	hang	JAN 		302f 302f c08c			1448=0@0,0+250,0|1265=0@0,0+1000,0|1448=0@0,0+250,0|1265=0@0,0+1000,0|52879=2@0,0+920,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt		ca4e			55304=0@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt	kern,vjmo=3	3232 11c6 11c9 3099 11d6 25e6 11d4			1942=0@0,0+1000,0|570=1@0,0+966,0|573=2@0,0+966,0|1553=2@0,0+0,0|586=4@0,0+966,0|1277=5@0,0+1000,0|584=6@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	ZHH 		327 aeb8 aeb0 aead			0=0@0,0+1000,0|48242=1@0,0+966,0|48234=2@0,0+966,0|48231=3@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	ZHT 	-hist,vhal	a969 a967 a968 a969 a967 a967 a968 a968 a967 a969 24d1 a968 302e a8 a969 1f19b a967 a968 a969 302f 180b			47526=0@0,0+966,0|47524=1@0,0+966,0|47525=2@0,0+966,0|47526=3@0,0+966,0|47524=4@0,0+966,0|47524=5@0,0+966,0|47525=6@0,0+966,0|47525=7@0,0+966,0|47524=8@0,0+966,0|47526=9@0,0+966,0|1032=10@0,0+1000,0|47525=11@0,0+966,0|1449=11@0,0+250,0|1266=11@0,0+1000,0|103=13@0,0+447,0|47526=14@0,0+966,0|59293=15@0,0+1000,0|47524=16@0,0+966,0|47525=17@0,0+966,0|47526=18@0,0+966,0|1450=18@0,0+250,0|1266=18@0,0+1000,0|1=18@0,0+0,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt	-ccmp	d1d6 d1eb d1c9 d1f5			57232=0@0,0+966,0|57253=1@0,0+966,0|57219=2@0,0+966,0|57263=3@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt		301			253=0@0,0+0,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	rtl	hang	ZHT 	hwid	b6e2 bb55 d628 302e 20de b309 adc7 302e b566 b873 302e cd5e 302f b143 bf69			52515=14@0,0+966,0|48893=13@0,0+966,0|1450=11@0,0+250,0|56088=11@0,0+966,0|1449=9@0,0+250,0|50733=9@0,0+966,0|49952=8@0,0+966,0|1449=6@0,0+250,0|48001=6@0,0+966,0|49347=5@0,0+966,0|1449=2@0,0+250,0|58338=2@0,0+966,0|754=2@0,0+1000,0|51471=1@0,0+966,0|50332=0@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt		ba20 ba1a 302f ba1e 307			51162=0@0,0+966,0|1450=1@0,0+250,0|51156=1@0,0+966,0|51160=3@0,0+966,0|255=3@0,0+0,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	JAN 		aec4 d0c6 c9d1 301 320b c397 af7d			48254=0@0,0+966,0|56960=1@0,0+966,0|55179=2@0,0+966,0|253=2@0,0+0,0|1899=4@0,0+1000,0|53585=5@0,0+966,0|48439=6@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt		ab b299 b290 b29e b29e			106=0@0,0+591,0|49235=1@0,0+966,0|49226=2@0,0+966,0|49240=3@0,0+966,0|49240=4@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	ZHT 		ff01 b48c			58975=0@0,0+1000,0|49734=1@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt		302f b541 302d			1450=0@0,0+250,0|1266=0@0,0+1000,0|49915=1@0,0+966,0|1448=1@0,0+0,0
+truetype/public/yinshui/YinshuiSong-Bold.ttf	0	ltr	hang	dflt		302e 302e ba98 302e			1449=0@0,0+250,0|1266=0@0,0+1000,0|1449=0@0,0+250,0|1266=0@0,0+1000,0|1449=2@0,0+250,0|51282=2@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		c5e2 c5f1 302e c5ed c5d8			54172=0@0,0+966,0|1449=1@0,0+250,0|54187=1@0,0+966,0|54183=3@0,0+966,0|54162=4@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		b7f0 b7f0 b7f0 25b7 b7f0 302e 302f b7f0 b7f0 1f1a6 302c b7f0 b7f0 b7f0 b7f0 b7f0 b7f0			50602=0@0,0+966,0|50602=1@0,0+966,0|50602=2@0,0+966,0|1255=3@0,0+1000,0|1449=4@0,0+250,0|50602=4@0,0+966,0|1450=4@0,0+250,0|1266=4@0,0+1000,0|50602=7@0,0+966,0|50602=8@0,0+966,0|59304=9@0,0+1000,0|1447=9@0,0+0,0|50602=11@0,0+966,0|50602=12@0,0+966,0|50602=13@0,0+966,0|50602=14@0,0+966,0|50602=15@0,0+966,0|50602=16@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		ccc9			55939=0@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		bfc3 bfc9 bfcf bfc6 bfc8 bfd4 309a			52605=0@0,0+966,0|52611=1@0,0+966,0|52617=2@0,0+966,0|52608=3@0,0+966,0|52610=4@0,0+966,0|52622=5@0,0+966,0|1554=5@0,0+0,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	ZHS 		bc05 bbe8			51647=0@0,0+966,0|51618=1@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	rtl	hang	dflt	kern=2	302e ce10 ce1f ce2c ce22 302e ce15			56271=6@0,0+966,0|1449=4@0,0+250,0|56284=4@0,0+966,0|56294=3@0,0+966,0|56281=2@0,0+966,0|1449=0@0,0+250,0|56266=0@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt	-vkrn,-vhal	ff16 252e 24d0 309a bd49			58996=0@0,0+1000,0|1125=1@0,0+1000,0|1031=2@0,0+1000,0|1554=2@0,0+0,0|51971=4@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		b168 b16b b16d			48930=0@0,0+966,0|48933=1@0,0+966,0|48935=2@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		302e 202f ce29 ce2b 302d ce28			1449=0@0,0+250,0|1266=0@0,0+1000,0|1=1@0,0+128,0|56291=2@0,0+966,0|56293=3@0,0+966,0|1448=3@0,0+0,0|56290=5@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt		221f 3285 302f 302d			837=0@0,0+1000,0|2039=1@0,0+1000,0|1448=1@0,0+0,0|1450=1@0,0+250,0|1266=1@0,0+1000,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	rtl	hang	dflt		ad5d 1f12e ad56 25cb 302f			1265=3@0,0+1000,0|1450=3@0,0+250,0|1266=3@0,0+1000,0|47888=2@0,0+966,0|59187=1@0,0+1000,0|47895=0@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	ZHH 		d24c d252 d244 d243			57350=0@0,0+966,0|57356=1@0,0+966,0|57342=2@0,0+966,0|57341=3@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt	vkrn=2,vert	32a7 ac2e 302b 302f 302e 20dd ac23 ac41 ac32 ac29 302f ac4e 2478 ac50			2091=0@0,0+1000,0|47592=1@0,0+966,0|65062=1@0,0+966,0|1266=1@0,0+1000,0|65061=1@0,0+966,0|1266=1@0,0+1000,0|1446=1@500,1000+0,0|753=1@500,1000+0,0|47581=6@0,0+966,0|47611=7@0,0+966,0|47596=8@0,0+966,0|65062=9@0,0+966,0|47587=9@0,0+966,0|47624=11@0,0+966,0|943=12@0,0+1000,0|47626=13@0,0+966,0
+truetype/public/yinshui/YinshuiSong-Regular.ttf	0	ltr	hang	dflt	aalt=2,ccmp	302e b0cf b0f1 b0f1 b0df 302f b0f7 302d 2527 302e 302c 328a b0e2 b0fd b0d5 b0ca b0e1 b0e3 20dd 302e b0e5 b0d1			1449=0@0,0+250,0|1266=0@0,0+1000,0|48777=1@0,0+966,0|48811=2@0,0+966,0|48811=3@0,0+966,0|1450=4@0,0+250,0|48793=4@0,0+966,0|48817=6@0,0+966,0|1448=6@0,0+0,0|1118=8@0,0+1000,0|1449=8@0,0+250,0|1266=8@0,0+1000,0|1447=8@0,0+0,0|2047=11@0,0+1000,0|48796=12@0,0+966,0|48823=13@0,0+966,0|48783=14@0,0+966,0|48772=15@0,0+966,0|48795=16@0,0+966,0|48797=17@0,0+966,0|753=17@0,0+0,0|1449=17@0,0+250,0|1266=17@0,0+1000,0|48799=20@0,0+966,0|48779=21@0,0+966,0
+opentype/public/cascadia-code/CascadiaCode-Bold.otf	0	rtl	hebr	dflt		5b8 fb48 5c7			3073=1@0,0+0,0|3071=1@-198,63+0,0|1720=1@0,0+1200,0|3068=0@0,0+0,0
+opentype/public/cascadia-code/CascadiaCode-ExtraLight.otf	0	ltr	hebr	dflt		5e7 5e4 fb47 2b1e 5ea 5e9 5e2 fb3c 5ea 5e2 328 5dc 5dc fb33 fb2d			1718=0@0,0+1200,0|1713=1@0,0+1200,0|1719=2@0,0+1200,0|2628=3@0,0+1200,0|1728=4@0,0+1200,0|1722=5@0,0+1200,0|1710=6@0,0+1200,0|1701=7@0,0+1200,0|1728=8@0,0+1200,0|3033=9@0,0+0,0|1710=9@0,0+1200,0|1700=11@0,0+1200,0|1700=12@0,0+1200,0|1683=13@0,0+1200,0|1726=14@0,0+0,0
+opentype/public/cascadia-code/CascadiaCode-Light.otf	0	rtl	hebr	dflt		fb48			1721=0@0,0+1200,0
+opentype/public/cascadia-code/CascadiaCode-SemiBold.otf	0	rtl	hebr	dflt		5ba 5e3 fb3b fb43 2500 5d7 fb2f 5e8 5e3			1711=8@0,0+1200,0|1720=7@0,0+1200,0|1676=6@0,0+1200,0|1691=5@0,0+1200,0|2469=4@0,0+1200,0|1712=3@0,0+1200,0|1699=2@0,0+1200,0|1711=1@0,0+1200,0|3070=0@0,0+0,0
+opentype/public/coelacanth/Coelacanth.otf	0	rtl	hebr	IWR 		5e6 20 5f0 5ea fb25 5ea fb27			2638=6@0,0+812,0|921=5@0,0+561,0|2636=4@0,0+812,0|921=3@0,0+561,0|922=2@0,0+528,0|1=1@0,0+205,0|917=0@0,0+476,0
+opentype/public/gnu-freefont/FreeMonoBold.otf	0	rtl	hebr	dflt		fb4e			1086=0@0,0+0,0|1112=0@0,0+600,0
+opentype/public/gnu-freefont/FreeSansBoldOblique.otf	0	rtl	hebr	JII 	locl=2	fb2b fb1d 5b2			1196=1@-200,221+0,0|1194=1@-250,221+0,0|1221=1@0,0+284,0|1209=0@0,0+0,0|1237=0@0,0+840,0
+opentype/public/gnu-freefont/FreeSansOblique.otf	0	rtl	hebr	dflt		5b9 5f4 fb1d fb1e fb21 fb20 5bb 33f 5f4 5b6 fb1e			2498=8@0,0+305,0|1198=8@0,0+0,0|1243=8@0,0+344,0|733=5@0,0+0,0|1202=5@-30,0+0,0|2500=5@0,0+587,0|2501=4@0,0+890,0|2498=2@0,0+305,0|1196=2@-244,-2+0,0|1221=2@0,0+200,0|1243=1@0,0+344,0|1201=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	rtl	hebr	dflt	init,-pstf	21bd 595 fb41 593 327			1336=2@136,-7+0,0|744=2@0,0+0,0|1377=2@15,6+0,0|1406=2@0,0+537,0|1338=0@0,0+0,0|4269=0@0,0+900,0
+opentype/public/gnu-freefont/FreeSerifItalic.otf	0	rtl	hebr	dflt		59d 596 5b3 59c fb4b			1313=4@-114,0+0,0|1333=4@0,0+350,0|1284=0@0,0+0,0|1285=0@0,0+0,0|1278=0@-222,0+0,0|1307=0@0,0+0,0
+opentype/public/libertine/LinBiolinum_RB.otf	0	rtl	hebr	dflt		5b4 5bd 5d3 5d0 5b6 5d5 5e0 5e0			966=7@0,0+317,0|966=6@0,0+317,0|955=5@0,0+285,0|935=3@0,0+0,0|950=3@0,0+481,0|953=2@0,0+438,0|942=0@0,0+0,0|933=0@0,0+0,0
+opentype/public/libertine/LinBiolinum_RBO.otf	0	rtl	hebr	dflt		5b2 5b3 5d9 5d0 5bf 5b8			937=3@0,0+0,0|944=3@0,0+0,0|950=3@0,0+481,0|959=2@0,0+270,0|932=0@0,0+0,0|931=0@0,0+0,0
+opentype/public/libertine/LinLibertine_DR.otf	0	rtl	hebr	dflt	c2sc=2	5be 5b1 5e7 3c 368 5f2			1009=5@0,0+533,0|611=3@0,0+0,0|31=3@0,0+487,0|1003=2@0,0+497,0|960=0@0,0+0,0|973=0@0,0+375,0
+opentype/public/libertine/LinLibertine_I.otf	0	rtl	hebr	dflt	ss05,aalt=3	5d8 5ea 5e4 5e3 5db 5c6 5d2			127=6@0,0+335,0|124=5@0,0+326,0|136=4@0,0+463,0|144=3@0,0+476,0|145=2@0,0+463,0|151=1@0,0+515,0|133=0@0,0+486,0
+opentype/public/libertine/LinLibertine_R.otf	0	rtl	hebr	dflt		5b1 5ea			1202=1@0,0+515,0|1156=0@0,0+0,0
+opentype/public/libertine/LinLibertine_RB.otf	0	rtl	hebr	dflt		5dd 226e 5b0 5d5 5dd 5e2 5d2 5dc 305 31c 5bf 5c6 5b1 5b3 5c2 e0c0 5de 5b4 5bf			1136=16@40,0+0,0|1147=16@55,-2+0,0|1167=16@0,0+520,0|2285=15@0,0+297,0|1135=11@0,0+0,0|1133=11@0,0+0,0|1150=11@0,0+0,0|1152=11@0,0+326,0|709=7@431,-72+0,0|732=7@446,146+0,0|1147=7@16,-2+0,0|1165=7@0,0+476,0|1155=6@0,0+335,0|1171=5@0,0+499,0|1166=4@0,0+527,0|1158=3@0,0+285,0|1132=1@0,0+0,0|1981=1@0,0+527,0|1166=0@0,0+527,0
+opentype/public/libertine/LinLibertine_RZI.otf	0	rtl	hebr	dflt		5bd f638 5ba 5bd 5f3 323 5b5 5b2			702=4@0,0+0,0|1055=4@0,0+0,0|1052=4@0,0+0,0|1112=4@0,0+219,0|1063=1@0,0+0,0|1060=1@0,0+0,0|2293=1@0,0+470,0|1063=0@0,0+0,0
+opentype/public/libertinus-fonts/LibertinusSans-Bold.otf	0	rtl	hebr	dflt	-ss04,dlig=3,ss06	5c2 5b0 5ea a2 5d4			957=4@0,0+478,0|98=3@0,0+480,0|979=2@0,0+515,0|932=0@0,0+0,0|950=0@0,0+0,0
+opentype/public/libertinus-fonts/LibertinusSerif-Bold.otf	0	rtl	hebr	dflt	-ss03=3,-onum,-lnum=2	5bf 5c3 5d1 5d1 2060			1=4@0,0+0,0|1149=3@0,0+468,0|1149=2@0,0+468,0|1146=1@0,0+352,0|1142=0@0,0+0,0
+opentype/public/libertinus-fonts/LibertinusSerif-BoldItalic.otf	0	rtl	hebr	dflt		5bc 5b9 fb31 5b2 5b1 fb49			1687=5@0,0+612,0|698=2@0,0+0,0|697=2@18,-3+0,0|1668=2@0,0+468,0|705=0@0,0+0,0|708=0@0,0+0,0
+opentype/public/libertinus-fonts/LibertinusSerifDisplay-Regular.otf	0	rtl	hebr	dflt		300 5d9 5d7 5f3 5bc 5b4 5c1 200d			1=3@0,0+0,0|969=3@0,0+0,0|977=3@0,0+0,0|982=3@0,0+0,0|1016=3@0,0+219,0|993=2@0,0+479,0|995=1@0,0+270,0|515=0@0,0+0,0
+opentype/public/newcomputermodern/NewCM08-Book.otf	0	rtl	hebr	dflt	mkmk=2,cv05=2,ss06=3	59f 5e3 5d0 f640			3471=3@0,0+600,0|1357=2@0,0+712,0|1376=1@0,0+611,0|1316=0@0,0+0,0
+opentype/public/newcomputermodern/NewCM10-BoldItalic.otf	0	rtl	hebr	dflt	-size=2	5bc 5b4 5b8 5b7 5b3			1342=0@0,0+0,0|1346=0@0,0+0,0|1345=0@0,0+0,0|1341=0@0,0+0,0|1350=0@0,0+0,0
+opentype/public/newcomputermodern/NewCM10-Italic.otf	0	rtl	hebr	dflt	hist,-ss01,cv05	5ea 5a6 fb29 fb4b 59e 28 5c5 fb28 fb20			3668=8@0,0+647,0|3676=7@0,0+1311,0|1360=5@0,0+0,0|10=5@0,0+409,0|1321=3@0,0+0,0|1348=3@147,20+0,0|1368=3@0,0+367,0|3677=2@0,0+684,0|1329=0@0,0+0,0|1389=0@0,0+631,0
+opentype/public/txfontsb/FreeSerifbBold.otf	0	rtl	hebr	dflt	kern=3	348 fb36 34e 5de 34a 5d2			748=5@0,0+339,0|2220=3@0,0+0,0|760=3@0,0+581,0|2224=1@0,0+0,0|1683=1@0,0+291,0|2218=0@0,0+0,0
+truetype/google/arimo/Arimo-Italic.ttf	0	rtl	hebr	dflt	mark,mkmk	5a9 5a2 5bf 5c0 5a4 5bb a1 5b8 597 304 2558 59d			2450=10@0,0+0,0|344=10@0,0+1451,0|1320=6@0,0+0,0|2444=6@0,0+0,0|2477=6@0,0+0,0|162=6@0,0+682,0|2457=3@0,0+0,0|2480=3@0,0+0,0|2485=3@0,0+1153,0|2462=0@0,0+0,0|2455=0@0,0+0,0|2484=0@0,0+0,0
+truetype/google/tinos/Tinos-Italic.ttf	0	rtl	hebr	dflt	mkmk=2,dlig	341 2fb 5ad fb29 fb33			2537=4@0,0+1057,0|2527=3@0,0+1151,0|2455=1@0,0+0,0|2019=1@0,0+682,0|1372=0@0,0+0,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	hebr	dflt	fina,-mkmk,init=2	fb30 fb41 5c1			1308=1@0,0+0,0|1313=1@0,0+0,0|1335=1@0,0+1252,0|4928=0@0,0+1341,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	rtl	hebr	dflt		5f4 5f0			1345=1@0,0+867,0|1349=0@0,0+1188,0
+truetype/public/gnu-freefont/FreeMonoBold.ttf	0	rtl	hebr	dflt		2e30 5e0 5de			1108=2@0,0+600,0|1110=1@0,0+600,0|1984=0@0,0+600,0
+truetype/public/gnu-freefont/FreeMonoOblique.ttf	0	rtl	hebr	dflt	dlig	5bc fb31 fb24			2205=2@0,0+600,0|1232=1@0,0+600,0|1242=1@0,0+600,0|1232=0@0,0+600,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	hebr	IWR 	haln=3,-vatu	fb26 fb3b 5bd fb20 fb2a fb3b 349			748=5@0,0+0,0|1251=5@-38,6+0,0|1274=5@0,0+550,0|1256=4@0,0+0,0|1288=4@0,0+776,0|4427=3@0,0+587,0|1252=1@0,0+0,0|1251=1@-38,6+0,0|1274=1@0,0+550,0|4433=0@0,0+873,0
+truetype/public/gnu-freefont/FreeSansBold.ttf	0	rtl	hebr	IWR 		fb4f 5d6 5d0 5d3 5b0			1194=3@74,0+0,0|1217=3@0,0+638,0|1214=2@0,0+714,0|1220=1@0,0+443,0|2650=0@0,0+714,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	rtl	hebr	dflt		5a5 5c0 5b1 5c0 5b6 5b2			1327=3@0,0+0,0|1323=3@0,0+0,0|1337=3@0,0+155,0|1322=1@0,0+0,0|1337=1@0,0+155,0|1310=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	rtl	hebr	dflt	ss01,case,cv06=2	5f3 fb1d 5f4 5ea fb22 fb21			3629=5@0,0+1200,0|3630=4@0,0+1200,0|3621=3@0,0+1200,0|5772=2@0,0+1200,0|3626=1@0,0+1200,0|5771=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	rtl	hebr	dflt		fb26			3635=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	rtl	hebr	dflt	medi=3	fb4a 2352 5a8 2602 fb4d fb47 2509 fb2d fb28 fb27 bc			5551=10@0,0+1200,0|3635=9@0,0+1200,0|3636=8@0,0+1200,0|3619=7@0,0+1200,0|9680=6@0,0+1200,0|3612=5@0,0+1200,0|3591=4@0,0+1200,0|6943=3@0,0+1200,0|9940=1@0,0+0,0|6802=1@0,0+1200,0|3622=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Medium.ttf	0	rtl	hebr	dflt	ss20	5e1			3601=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-MediumItalic.ttf	0	rtl	hebr	dflt		fb4f			3637=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	rtl	hebr	dflt		fb4d 591 594 fb4e fb41 64d fb4a			3622=6@0,0+1200,0|9900=4@1,-3+0,0|9960=4@17,621+0,0|3600=4@0,0+1200,0|3607=3@0,0+1200,0|9920=0@-107,1218+0,0|9917=0@-438,0+0,0|9962=0@-107,1218+0,0|3589=0@0,0+1200,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	ltr	lao 	dflt	mkmk,-fina	e9b eb1 e9c ed7			1579=0@0,0+1489,0|1595=0@0,0+0,0|1580=2@0,0+1888,0|1626=3@0,0+1617,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	ltr	lao 	dflt	rlig=2,dlig	eb0 ec4 e95			1594=0@0,0+1410,0|1611=1@0,0+1295,0|1574=2@0,0+1442,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	ltr	lao 	dflt		ecd e8a			1618=0@0,0+0,0|1571=1@0,0+1523,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	ltr	lao 	dflt		ec8 e88 1d605 e9b ed6 ebb ebc 1f060 eb5 ed0 e84 e96 e97 ebb 21fe 27bc			1613=0@0,0+0,0|1570=1@0,0+1520,0|5435=2@0,0+1321,0|1579=3@0,0+1489,0|1625=4@0,0+1738,0|1604=4@0,0+0,0|1605=4@0,0+0,0|5564=7@0,0+2793,0|1599=7@0,0+0,0|1619=9@0,0+1580,0|1568=10@0,0+1534,0|1575=11@0,0+1530,0|1576=12@0,0+1677,0|1604=12@0,0+0,0|3203=14@0,0+1716,0|4024=15@0,0+1716,0
+truetype/public/dejavu/DejaVuSans-Oblique.ttf	0	ltr	lao 	dflt	mark=3,locl,-dlig	ebb e88 e96 e87 ed0 ed1			1389=0@0,0+0,0|1355=1@0,0+1286,0|1360=2@0,0+1377,0|1354=3@0,0+988,0|1404=4@0,0+1303,0|1405=5@0,0+1312,0
+truetype/public/dejavu/DejaVuSans-Oblique.ttf	0	ltr	lao 	dflt		2670 1f0d6 e9e e9c e9e			3662=0@0,0+1532,0|5192=1@0,0+2095,0|1367=2@0,0+1406,0|1365=3@0,0+1526,0|1367=4@0,0+1406,0
+truetype/public/dejavu/DejaVuSans-Oblique.ttf	0	ltr	lao 	dflt		eaf ecd eca ed8 eaa eab ec1 ed9			1378=0@0,0+1613,0|1403=0@0,0+0,0|1400=0@0,0+0,0|1412=3@0,0+1380,0|1374=4@0,0+1440,0|1375=5@0,0+1677,0|1393=6@0,0+1390,0|1413=7@0,0+1386,0
+truetype/public/dejavu/DejaVuSans-Oblique.ttf	0	ltr	lao 	dflt	kern,salt	ed7 ea5 e9d e8d e9d ed6			1411=0@0,0+1373,0|1372=1@0,0+1330,0|1366=2@0,0+1570,0|1357=3@0,0+1408,0|1366=4@0,0+1570,0|1410=5@0,0+1440,0
+truetype/public/dejavu/DejaVuSans.ttf	0	ltr	lao 	dflt	locl,salt	ec3 ec9 ebb ebc ea7			1610=0@0,0+1121,0|1614=0@0,0+0,0|1604=0@0,0+0,0|1605=0@0,0+0,0|1588=4@0,0+1295,0
+truetype/public/dejavu/DejaVuSans.ttf	0	ltr	lao 	dflt		e99 e8d e95 e95 e9e e96 e8d e9a			1577=0@0,0+1349,0|1572=1@0,0+1408,0|1574=2@0,0+1314,0|1574=3@0,0+1314,0|1582=4@0,0+1406,0|1575=5@0,0+1321,0|1572=6@0,0+1408,0|1578=7@0,0+1280,0
+truetype/public/dejavu/DejaVuSans.ttf	0	ltr	lao 	dflt		e88 eb8 ed1 eb3 ea7 ecb 300 eb4 ebc ed5 ed5 ebc ec3 e87 eb4 2280 ec2 ebc eae ec8 203f ed4			1570=0@0,0+1286,0|1602=0@0,0+0,0|1620=2@0,0+1312,0|1618=2@0,0+0,0|1596=2@0,0+1104,0|1588=4@0,0+1295,0|1616=4@0,0+0,0|689=4@0,0+0,0|1598=4@0,-2+0,0|1605=4@0,0+0,0|1624=9@0,0+1280,0|1624=10@0,0+1280,0|1605=10@0,0+0,0|1610=12@0,0+1121,0|1569=13@0,0+988,0|1598=13@0,23+0,0|3333=15@0,0+1716,0|1609=16@0,0+942,0|1605=16@0,0+0,0|1592=18@0,0+1400,0|1613=18@0,48+0,0|2845=20@0,0+1646,0|1623=21@0,0+1280,0
+truetype/public/dejavu/DejaVuSans.ttf	0	ltr	lao 	dflt		e84 22d4 33a ea2			1568=0@0,0+1409,0|3417=1@0,0+1716,0|747=1@0,0+0,0|1585=3@0,0+1408,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	ltr	lao 	dflt		e9d			1581=0@0,0+1523,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	ltr	lao 	dflt		e96 eab			1575=0@0,0+1377,0|1590=1@0,0+1900,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	ltr	lao 	dflt	-mark=2	27b6 fe23 ebb ec0 ecc ec8 eb9 ead			4018=0@0,0+1544,0|5072=0@0,0+0,0|1604=0@0,0+0,0|1607=3@0,0+950,0|1617=3@0,0+0,0|1603=3@0,0+0,0|1613=3@0,0+0,0|1591=7@0,0+1334,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	ltr	lao 	dflt		eb8			1602=0@0,0+0,0
+truetype/public/dejavu/DejaVuSansCondensed-Oblique.ttf	0	ltr	lao 	dflt	-kern,salt,-dlig=3	e82 fe08 eb6 e9f ea3 eb1 ebd e9b ea1 eb6 ec9 eaa ecd e9c ecb eb8			1352=0@0,0+1260,0|1385=0@144,23+0,0|1368=3@0,0+1265,0|1371=4@0,0+1260,0|1380=4@112,5+0,0|1391=6@0,0+1222,0|1364=7@0,0+1091,0|1369=8@0,0+1293,0|1385=8@262,5+0,0|1399=8@250,-23+0,0|1374=11@0,0+1296,0|1403=11@31,22+0,0|1365=13@0,0+1373,0|1387=13@-387,0+0,0|1401=13@4,-35+0,0
+truetype/public/dejavu/DejaVuSansCondensed-Oblique.ttf	0	ltr	lao 	dflt		ed6 e88			1410=0@0,0+1296,0|1355=1@0,0+1157,0
+truetype/public/dejavu/DejaVuSansCondensed-Oblique.ttf	0	ltr	lao 	dflt		eb2 e9b edd e9e eb9 ed9 eca 27ac			1381=0@0,0+993,0|1364=1@0,0+1091,0|1415=2@0,0+1895,0|1367=3@0,0+1265,0|1388=3@-249,0+0,0|1413=5@0,0+1247,0|1400=5@0,0+0,0|3893=7@0,0+1544,0
+truetype/public/dejavu/DejaVuSansCondensed-Oblique.ttf	0	ltr	lao 	dflt		e9e			1367=0@0,0+1265,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	ltr	lao 	dflt		e9e eb9 ead eb9			1582=0@0,0+1265,0|1603=0@0,0+0,0|1591=2@0,0+1166,0|1603=2@0,0+0,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	ttb	lao 	dflt	salt=3	ed6 e9e e8d eb6 eb2 321 61b ebd e9f ea2 2539 eb1 305 ec4 eca eb9 ed6 e97 e9f eb3 eb2 310			1625=0@0,0+0,-2048|1582=1@0,0+0,-2048|1572=2@0,0+0,-2048|1600=2@1267,2072+0,0|1596=4@0,0+0,-2048|722=4@0,0+0,-2048|1356=6@0,0+0,-2048|1606=7@0,0+0,-2048|1583=8@0,0+0,-2048|1585=9@0,0+0,-2048|3595=10@0,0+0,-2048|1595=10@0,0+0,0|694=10@0,0+0,0|1611=13@0,0+0,-2048|1603=13@0,0+0,0|1615=13@0,0+0,0|1625=16@0,0+0,-2048|1576=17@0,0+0,-2048|1583=18@0,0+0,-2048|1618=18@1265,2324+0,0|1596=18@0,0+0,-2048|1596=20@0,0+0,-2048|705=20@0,0+0,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	ltr	lao 	dflt		4dd4 2227 ed7 eb7 ebb e82 1dc7 e9a ed1 258a ed5 e94 ed6 e84 eb6 ec0			4715=0@0,0+1652,0|3244=1@0,0+1349,0|1626=2@0,0+1235,0|1601=2@0,0+0,0|1604=2@0,0+0,0|1567=5@0,0+1260,0|2294=5@0,0+0,0|1578=7@0,0+1152,0|1620=8@0,0+1180,0|3676=9@0,0+1417,0|1624=10@0,0+1152,0|1573=11@0,0+1233,0|1625=12@0,0+1296,0|1568=13@0,0+1268,0|1600=13@0,23+0,0|1607=15@0,0+691,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	ltr	lao 	dflt		e82 ebb ea7 ed9 ec3 ed8 ed3 2722 1d542 e81 ed7 ea5 e88			1567=0@0,0+1260,0|1604=0@0,5+0,0|1588=2@0,0+1165,0|1628=3@0,0+1247,0|1610=4@0,0+1008,0|1627=5@0,0+1242,0|1622=6@0,0+1235,0|4011=7@0,0+1544,0|5481=8@0,0+1386,0|1566=9@0,0+1235,0|1626=10@0,0+1235,0|1587=11@0,0+1197,0|1570=12@0,0+1157,0
+truetype/public/dejavu/DejaVuSansMono-Bold.ttf	0	ltr	lao 	dflt		eb0 eae 2609			1224=0@0,0+1233,0|1222=1@0,0+1233,0|2477=2@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-Bold.ttf	0	ltr	lao 	dflt	liga,rlig=3	ebb ea7 ea1			1234=0@0,0+0,0|1218=1@0,0+1233,0|1214=2@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-Bold.ttf	0	ltr	lao 	dflt		32c e9a eae ea3			692=0@0,0+1233,0|1208=1@0,0+1233,0|1222=2@0,0+1233,0|1216=3@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-Bold.ttf	0	ltr	lao 	dflt	mkmk=2,locl=2,locl=3	e96 eaf ebc			1205=0@0,0+1233,0|1223=1@0,0+1233,0|1235=1@0,0+0,0
+truetype/public/dejavu/DejaVuSansMono-BoldOblique.ttf	0	ltr	lao 	dflt		eae e95 e9d e9a eb7 ecb e81 e97			1121=0@0,0+1233,0|1103=1@0,0+1233,0|1110=2@0,0+1233,0|1107=3@0,0+1233,0|1130=3@-1028,-16+0,0|1138=3@-1042,-16+0,0|1095=6@0,0+1233,0|1105=7@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-BoldOblique.ttf	0	ltr	lao 	dflt		e8a ebc e81 234b e99 ecc 237a 301			1100=0@0,0+1233,0|1134=0@-1470,-492+0,0|1095=2@0,0+1233,0|2171=3@0,0+1233,0|1106=4@0,0+1233,0|1139=4@-1054,-16+0,0|2205=6@0,0+1233,0|647=6@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-BoldOblique.ttf	0	ltr	lao 	dflt		e9c ebc e82 ebb ecb e8d 322 313 ecc 219b eb1 ea1 e9a e88 e9b ecb e87 e88 ebb ec8			1109=0@0,0+1233,0|1134=0@-1433,0+0,0|1096=2@0,0+1233,0|1133=2@-1042,-16+0,0|1138=2@-1038,-16+0,0|1101=5@0,0+1233,0|680=5@0,0+1233,0|665=5@0,0+1233,0|1139=5@0,0+0,0|1861=9@0,0+1233,0|1124=9@0,0+0,0|1113=11@0,0+1233,0|1107=12@0,0+1233,0|1099=13@0,0+1233,0|1108=14@0,0+1233,0|1138=14@-1004,360+0,0|1098=16@0,0+1233,0|1099=17@0,0+1233,0|1133=17@-1051,-16+0,0|1135=17@-1052,-16+0,0
+truetype/public/dejavu/DejaVuSansMono-BoldOblique.ttf	0	ltr	lao 	dflt	dlig=3	eb6 358 e95 ecd eb8 ea7			1129=0@0,0+0,0|711=0@0,0+1233,0|1103=2@0,0+1233,0|1140=2@-1053,-16+0,0|1131=2@-1346,0+0,0|1117=5@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-Oblique.ttf	0	ltr	lao 	dflt		ecb 308 31e eb2 eb8 eb1 eb8 ecc			1137=0@0,0+0,0|675=0@0,0+1233,0|653=0@0,0+1233,0|1124=3@0,0+1233,0|1130=3@0,0+0,0|1123=3@0,0+0,0|1130=3@0,0+0,0|1138=3@0,0+0,0
+truetype/public/dejavu/DejaVuSansMono-Oblique.ttf	0	ltr	lao 	dflt		2571 eb4 266c eca 334 ec9 ac 225b e9f ec9 ead eb4 e84 33e eb2 eb6 ead			2352=0@0,0+1233,0|1126=0@0,0+0,0|2521=2@0,0+1233,0|697=2@0,0+1233,0|1136=2@0,0+0,0|1135=2@0,0+0,0|110=6@0,0+1233,0|2034=7@0,0+1233,0|1111=8@0,0+1233,0|1135=8@-1004,402+0,0|1119=10@0,0+1233,0|1126=10@-1030,41+0,0|1096=12@0,0+1233,0|707=12@0,0+1233,0|1124=14@0,0+1233,0|1128=14@0,0+0,0|1119=16@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-Oblique.ttf	0	ltr	lao 	dflt	mark,locl=2,mark=3	eaf 21ba ebb eb7 ecd e9b e82			1121=0@0,0+1233,0|1892=1@0,0+1233,0|1132=1@0,0+0,0|1129=1@0,0+0,0|1139=1@0,0+0,0|1107=5@0,0+1233,0|1095=6@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono-Oblique.ttf	0	ltr	lao 	dflt	dlig=3,-locl=2,dlig	e87 21f2 e87 2002			1097=0@0,0+1233,0|1948=1@0,0+1233,0|1097=2@0,0+1233,0|1702=3@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono.ttf	0	rtl	lao 	dflt		eb4 eb1 eb8 ead eb3 eb9 eae eb0 eb4 30f eb7			1224=7@0,0+1233,0|1228=7@0,0+0,0|663=7@0,0+0,0|1231=7@0,0+0,0|1222=4@0,0+1233,0|1241=4@-1233,64+0,0|1226=4@0,0+1233,0|1233=4@0,0+0,0|1221=3@0,0+1233,0|1228=0@-1233,41+0,0|1225=0@9,44+0,0|1232=0@-1233,0+0,0
+truetype/public/dejavu/DejaVuSansMono.ttf	0	ltr	lao 	dflt		eae eb6 e82 e96			1222=0@0,0+1233,0|1230=0@-1233,41+0,0|1197=2@0,0+1233,0|1205=3@0,0+1233,0
+truetype/public/dejavu/DejaVuSansMono.ttf	0	ltr	lao 	dflt		e82 e81 ecc			1197=0@0,0+1233,0|1196=1@0,0+1233,0|1240=1@-1233,34+0,0
+truetype/public/dejavu/DejaVuSansMono.ttf	0	ttb	lao 	dflt	rlig	e87 ebc ecb ecb eb1 ec9 ec8 eb9 1d681 ecb e84 321 2264			1199=0@0,0+0,-2048|1235=0@0,1556+0,0|1239=0@0,2112+0,0|1239=0@0,2112+0,0|1225=0@1242,2092+0,0|1233=0@0,1556+0,0|1237=0@0,2082+0,0|1236=0@0,2112+0,0|3216=8@0,0+0,-2048|1239=8@0,0+0,0|1198=10@0,0+0,-2048|681=10@0,0+0,-2048|2144=12@0,0+0,-2048
+opentype/adobe/sourceserif/SourceSerif4-RegularIt.otf	0	ltr	latn	dflt	liga=3,-onum,frac	308 1e0c 1e0e fe00 1e21 1e21			776=0@0,0+0,0|84=1@0,0+681,0|85=2@0,0+701,0|285=4@0,0+481,0|285=5@0,0+486,0
+opentype/arkandis/venturisadf/VenturisSansADFNo2Cd-Regular.otf	0	ltr	latn	dflt	liga=2	6f 64			80=0@0,0+408,0|69=1@0,0+418,0
+opentype/google/roboto/RobotoCondensed-LightItalic.otf	0	ltr	latn	dflt		12b 11b 200c 122			238=0@0,0+208,0|222=1@0,0+448,0|4=2@0,0+0,0|229=3@0,0+580,0
+opentype/gust/poltawski/antpoltcond-bolditalic.otf	0	ltr	latn	dflt	smcp,-zero,numr	159 d0 20			1056=0@0,0+440,0|307=1@0,0+694,0|104=2@0,0+216,0
+opentype/ibm/plex/IBMPlexSans-TextItalic.otf	0	ltr	latn	ROM 		200c 221a 1d8 145 fe0f 201e 2009 10f cb c2 1eec 52 328 70 2081 1ee3 1ebd 155 180b e4 1eed 6a 1ec3 15e			985=0@0,0+0,0|161=1@0,0+600,0|371=2@0,0+566,0|469=3@0,0+687,0|103=5@0,0+481,0|996=6@0,0+118,0|249=7@0,0+598,0|425=8@0,0+568,0|391=9@0,0+614,0|528=10@0,0+660,0|47=11@0,0+632,0|942=11@0,0+0,0|19=13@0,0+575,0|850=14@0,0+328,0|325=15@0,0+549,0|263=16@0,0+513,0|335=17@0,0+361,0|985=17@0,0+0,0|200=19@0,0+584,0|368=20@0,0+570,0|13=21@0,0+258,0|267=22@0,0+513,0|504=23@0,0+579,0
+opentype/impallari/cabin/Cabin-Italic.otf	0	ltr	latn	dflt		12d 1c9 21a e6 1ed8 1e4f			238=0@0,0+428,0|331=1@0,0+896,0|371=2@0,0+1046,0|167=3@0,0+1456,0|555=4@0,0+1420,0|460=5@0,0+1028,0
+opentype/impallari/librefranklin/LibreFranklin-ExtraLight.otf	0	ltr	latn	CRT 	aalt,-ordn=3	12f fe0f 13c 145 a0 153			278=0@0,0+226,0|289=2@0,0+226,0|98=3@0,0+755,0|497=4@0,0+215,0|327=5@0,0+1014,0
+opentype/nowacki/kurier/KurierMedium-Regular.otf	0	ltr	latn	dflt	-sinf,aalt=3,aalt=3	c9 d9 c3 c4 db d6			1067=0@0,0+492,0|1202=1@0,0+526,0|1045=2@0,0+453,0|1037=3@0,0+453,0|1200=4@0,0+526,0|856=5@0,0+551,0
+opentype/public/antt/AntykwaTorunskaCond-Bold.otf	0	ltr	latn	dflt		200d 192 1a1 17c 25cc 169 169			1=0@0,0+0,0|101=1@0,0+357,0|399=2@0,0+529,0|396=3@0,0+439,0|0=4@0,0+280,0|378=5@0,0+630,0|378=6@0,0+630,0
+opentype/public/chivo/Chivo-BoldItalic.otf	0	ltr	latn	dflt	mkmk	231 311			339=0@0,0+601,0|705=0@-612,0+0,0|720=0@-612,0+0,0
+opentype/public/cmgraded/ComputerModernGradedG10Sans10Slanted.otf	0	ltr	latn	dflt		1ebd 1ef3 1ef9 1ef2 b4			299=0@0,0+444,0|301=1@0,0+461,0|303=2@0,0+461,0|300=3@0,0+667,0|21=4@0,0+500,0
+opentype/public/cmgraded/ComputerModernGradedG19Serif12Slanted.otf	0	ltr	latn	dflt		16c 10d d2 32 114			255=0@0,0+734,0|193=1@0,0+435,0|145=2@0,0+762,0|51=3@0,0+490,0|198=4@0,0+666,0
+opentype/public/cooperhewitt/CooperHewitt-BookItalic.otf	0	ltr	latn	dflt		2011 c2 141 ad			0=0@0,0+968,0|265=1@0,0+611,0|421=2@0,0+551,0|1=3@0,0+0,0
+opentype/public/cyrillic-modern/nmss9.otf	0	ltr	latn	dflt		180b 69 45 47 6b 66 d8 66 44 6a 6c fb03 300 58 2007 45 54			1=0@0,0+0,0|74=1@0,0+245,0|38=2@0,0+617,0|40=3@0,0+685,0|76=4@0,0+502,0|71=5@0,0+314,0|107=6@0,0+799,0|71=7@0,0+314,0|37=8@0,0+743,0|75=9@0,0+273,0|77=10@0,0+245,0|262=11@0,0+836,0|0=11@0,0+760,0|57=13@0,0+686,0|207=14@0,0+513,0|38=15@0,0+617,0|53=16@0,0+702,0
+opentype/public/drm/drmbx11.otf	0	ltr	latn	dflt		6b			108=0@0,0+693,0
+opentype/public/drm/drmbx12.otf	0	ltr	latn	dflt	kern,kern,kern=2	11a			133=0@0,0+806,0
+opentype/public/drm/drmdozitsc8.otf	0	ltr	latn	dflt		51 323 d0 53 52			17=0@0,0+825,0|0=0@-413,-287+0,0|30=2@0,0+825,0|19=3@0,0+619,0|18=4@0,0+700,0
+opentype/public/drm/drmitsc8.otf	0	ltr	latn	dflt		2011 119 143 301 11e			0=0@0,0+500,0|154=1@0,0+513,0|129=2@0,0+700,0|0=2@0,0+500,0|125=4@0,0+825,0
+opentype/public/drm/drmittc9.otf	0	ltr	latn	dflt		58 300 56			80=0@0,0+715,0|0=0@0,0+500,0|78=2@0,0+715,0
+opentype/public/fira/FiraSans-SemiBoldItalic.otf	0	ltr	latn	dflt		31 1a9 1ac			2162=0@0,0+447,0|88=1@0,0+479,0|251=2@0,0+577,0
+opentype/public/junicode/Junicode-SmCondLight.otf	0	ltr	latn	dflt		a0 1ed5 1edb 1ed6			3611=0@0,0+225,0|882=1@0,0+421,0|893=2@0,0+443,0|229=3@0,0+642,0
+opentype/public/mlmodern/mlmmonoproplt10-bold.otf	0	ltr	latn	TRK 	tnum,kern=3	179 162 15d 16d			645=0@0,0+642,0|548=1@0,0+758,0|535=2@0,0+414,0|571=3@0,0+583,0
+opentype/public/mlmodern/mlmmonoproplt10-regular.otf	0	ltr	latn	dflt	aalt,aalt=3	4c			71=0@0,0+642,0
+opentype/public/mlmodern/mlmromandunh10-regular.otf	0	ltr	latn	dflt		1ea ea28 1db 1fb 1db 20c			474=0@0,0+778,0|688=1@0,0+500,0|584=2@0,0+750,0|182=3@0,0+500,0|584=4@0,0+750,0|439=5@0,0+778,0
+opentype/public/montserrat/MontserratAlternates-Medium.otf	0	ltr	latn	ROM 	lnum,lnum	2011 1ee7 1ea4 76 327 30c 30b c8 6b 1b0 1eaa 1e0f 1e6f c4			1184=0@0,0+383,0|457=1@0,0+677,0|14=2@0,0+794,0|472=3@0,0+559,0|1377=3@20,0+0,0|1411=3@20,-170+0,0|1409=3@20,-170+0,0|63=7@0,0+644,0|354=8@0,0+606,0|458=9@0,0+685,0|18=10@0,0+800,0|290=11@0,0+682,0|447=12@0,0+395,0|20=13@0,0+800,0
+opentype/public/pennstander-otf/Pennstander-ItalicBold.otf	0	ltr	latn	MOL 		ad a78c 50 25cc 2075 48 640 50 45 43 4c 43 fb01 46 a78b 41 55 180b a78b			2=0@0,0+0,0|877=1@0,0+365,0|237=2@0,0+1010,0|0=3@0,0+662,0|1167=4@0,0+845,0|118=5@0,0+1094,0|0=6@0,0+662,0|237=7@0,0+1010,0|359=8@0,0+957,0|45=9@0,0+1137,0|162=10@0,0+961,0|45=11@0,0+1137,0|1052=12@0,0+1347,0|104=13@0,0+949,0|350=14@0,0+376,0|3=15@0,0+1158,0|280=16@0,0+1212,0|2=16@0,0+0,0|350=18@0,0+376,0
+opentype/public/playfair/PlayfairDisplay-Regular.otf	0	ltr	latn	dflt		326 1f4 218 237 326			820=0@0,0+0,0|35=1@0,0+1440,0|94=2@0,0+1106,0|188=3@0,0+547,0|820=3@-764,0+0,0
+opentype/public/qualitype/QTBlimpo.otf	0	ltr	latn	dflt	-kern	2060 db 200d c2 58 c4 2009			1=0@0,0+0,0|228=1@0,0+606,0|1=1@0,0+0,0|215=3@0,0+615,0|57=4@0,0+534,0|169=5@0,0+617,0|1=6@0,0+200,0
+opentype/public/qualitype/QTBodiniPoster.otf	0	ltr	latn	dflt		2014 6f 2c7 68 6b 6a 67 69 55 62 fe00 6a 63 72 323 a0 59 6e 61			137=0@0,0+757,0|80=1@0,0+590,0|136=2@0,0+292,0|73=3@0,0+648,0|76=4@0,0+619,0|75=5@0,0+322,0|72=6@0,0+528,0|74=7@0,0+347,0|54=8@0,0+717,0|67=9@0,0+599,0|75=11@0,0+322,0|68=12@0,0+542,0|83=13@0,0+542,0|0=13@0,0+500,0|208=15@0,0+500,0|58=16@0,0+806,0|79=17@0,0+644,0|66=18@0,0+602,0
+opentype/public/qualitype/QTKorrin-Italic.otf	0	ltr	latn	dflt		42 fd 42 160 45 4f 202f 58			35=0@0,0+683,0|155=1@0,0+587,0|35=2@0,0+683,0|152=3@0,0+613,0|38=4@0,0+616,0|48=5@0,0+776,0|1=6@0,0+145,0|57=7@0,0+601,0
+opentype/public/shobhika/Shobhika-Bold.otf	0	ltr	latn	dflt	akhn,abvs=3	13c 2060 13c 13b 2260 25cc 13b 200d 13b 5c 13a 13a 202f 13b 13c 202f 13b 13a 13d 13d 13c 13b 13b 13a			240=0@0,0+332,0|2=1@0,0+0,0|240=2@0,0+332,0|239=3@0,0+583,0|578=4@0,0+565,0|2380=5@0,0+733,0|239=6@0,0+583,0|2=6@0,0+0,0|239=8@0,0+583,0|62=9@0,0+382,0|238=10@0,0+332,0|238=11@0,0+332,0|2=12@0,0+250,0|239=13@0,0+583,0|240=14@0,0+332,0|2=15@0,0+250,0|239=16@0,0+583,0|238=17@0,0+332,0|241=18@0,0+607,0|241=19@0,0+607,0|240=20@0,0+332,0|239=21@0,0+583,0|239=22@0,0+583,0|238=23@0,0+332,0
+opentype/public/spark-otf/Sparks-Dotline-Thin.otf	0	ltr	latn	dflt		54 69 47 51 6a fe0f 6c 327 77 4e 4b 72 32 78 6e 63 62 6c 180e 48 57 bc 69			68=0@0,0+395,0|89=1@0,0+187,0|55=2@0,0+497,0|65=3@0,0+516,0|90=4@0,0+266,0|92=6@0,0+366,0|0=6@0,0+500,0|103=8@0,0+689,0|62=9@0,0+497,0|59=10@0,0+456,0|98=11@0,0+443,0|34=12@0,0+450,0|104=13@0,0+422,0|94=14@0,0+497,0|83=15@0,0+473,0|82=16@0,0+456,0|92=17@0,0+366,0|16=18@0,0+0,0|56=19@0,0+497,0|71=20@0,0+689,0|8=21@0,0+608,0|89=22@0,0+187,0
+opentype/public/splentinex/Splentinex-Bold.otf	0	ltr	latn	MOL 		10d 113 33 10d 100 fe00 110 10a			199=0@0,0+484,0|205=1@0,0+504,0|22=2@0,0+500,0|199=3@0,0+484,0|186=4@0,0+743,0|202=6@0,0+839,0|196=7@0,0+719,0
+opentype/public/tex-gyre-math/texgyrebonum-math.otf	0	ltr	latn	dflt		31 2044 5a 31 d6			18=0@0,0+620,0|99=1@0,0+447,0|59=2@0,0+640,0|18=3@0,0+620,0|346=4@0,0+800,0
+opentype/public/tex-gyre/texgyrechorus-mediumitalic.otf	0	ltr	latn	dflt		31 eb10			83=0@0,0+440,0|718=1@0,0+0,0
+opentype/sorkin/merriweather/Merriweather-Regular.otf	0	ltr	latn	CAT 		108 12f 133 11e 124 126 335 12e			38=0@0,0+1309,0|364=1@0,0+683,0|361=2@0,0+1261,0|81=3@0,0+1447,0|91=4@0,0+1609,0|89=5@0,0+1629,0|1587=5@-358,187+0,0|109=7@0,0+745,0
+truetype/SIL/gentium-sil/Gentium-Regular.ttf	0	ltr	latn	dflt	mkmk,cv62,cv28=3	1eed 2178 1e9c 1ec7 41 2163 1d51			1883=0@0,0+1255,0|1063=1@0,0+1585,0|808=2@0,0+637,0|674=3@0,0+946,0|36=4@0,0+1219,0|1102=5@0,0+1941,0|1371=6@0,0+784,0
+truetype/impallari/quattrocento/Quattrocento-Bold.ttf	0	ltr	latn	dflt	aalt	6b 2039			92=0@0,0+542,0|86=1@0,0+331,0
+truetype/public/inconsolata-nerd-font/InconsolataLGCNerdFontPropo-Italic.ttf	0	ltr	latn	dflt		f02f7 f6 45 1ec1			5111=0@0,0+848,0|184=1@0,0+613,0|40=2@0,0+613,0|723=3@0,0+613,0
+truetype/public/lisnoti/Lisnoti-Italic.ttf	0	ltr	latn	dflt		a76c a729 278 34f			1978=0@0,0+506,0|2057=1@0,0+740,0|1079=2@0,0+672,0|5=2@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		728 733 725 725 736			1346=3@-140,1+0,0|1329=3@0,0+718,0|1329=2@0,0+718,0|1343=0@0,0+0,0|1332=0@0,0+638,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		2011 737			1347=0@0,0+0,0|3180=0@0,0+333,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		746 733			1343=0@0,0+0,0|1362=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ttb	syrc	dflt		71f 73f 748 2417 719			1323=0@0,0+0,-1000|1364=0@-169,1000+0,0|1355=0@-140,1001+0,0|3748=3@0,0+0,-1000|1317=4@0,0+0,-1000
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	liga,dlig=3	731 731			1341=0@0,0+0,0|1341=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	blwf,akhn,c2sc=2	2f6 731 73d 741 744 741			1357=0@0,0+0,0|1357=0@0,0+0,0|1353=0@0,0+0,0|1360=0@0,0+0,0|1341=0@0,0+0,0|663=0@0,0+333,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	rphf	730 701 21bc 74f 731 713 732 22b4			3661=7@0,0+636,0|1342=5@-210,6+0,0|1311=5@0,0+645,0|1341=3@0,0+0,0|1369=3@0,0+660,0|3485=2@0,0+987,0|1294=1@0,0+201,0|1340=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ttb	syrc	dflt		20a7 70a 743 73b 23ab 701 700			3305=0@0,0+0,-1000|1303=1@0,0+0,-1000|1351=1@0,0+0,0|1359=1@0,0+0,0|3719=4@0,0+0,-1000|1294=5@0,0+0,-1000|1293=6@0,0+0,-1000
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		70f			1307=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		73f 720 748			1364=1@-149,0+0,0|1324=1@0,0+660,0|1355=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		71b 713 721 744 704 745 70d			1306=6@0,0+574,0|1361=4@0,0+0,0|1297=4@0,0+201,0|1360=2@131,-15+0,0|1325=2@0,0+682,0|1311=1@0,0+645,0|1319=0@0,0+718,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		25ee 73a 72d ae 72e 729 734 72a 72b 725 73a 71c 715 721 734 735			1345=13@30,1+0,0|1344=13@91,0+0,0|1325=13@0,0+682,0|1313=12@0,0+509,0|1320=11@0,0+718,0|1350=9@-70,1+0,0|1329=9@0,0+718,0|1335=8@0,0+682,0|1334=7@0,0+509,0|1344=5@-9,0+0,0|1333=5@0,0+585,0|1338=4@0,0+645,0|110=3@0,0+800,0|1337=2@0,0+574,0|1350=0@0,0+0,0|3989=0@0,0+892,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		711 702 73f 748 715 742 738 740			1356=4@11,0+0,0|1348=4@31,0+0,0|1358=4@11,0+0,0|1313=4@0,0+509,0|1355=1@0,0+0,0|1364=1@0,0+0,0|1295=1@0,0+201,0|1309=0@0,0+452,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	mkmk	73c			1352=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		734 701 701 701 701 701 701 701 2d2 701 701 701 701 701 2221 32a 701 701 701 701 701 701			1294=21@0,0+201,0|1294=20@0,0+201,0|1294=19@0,0+201,0|1294=18@0,0+201,0|1294=17@0,0+201,0|1294=16@0,0+201,0|715=14@0,0+0,0|3543=14@0,0+768,0|1294=13@0,0+201,0|1294=12@0,0+201,0|1294=11@0,0+201,0|1294=10@0,0+201,0|1294=9@0,0+201,0|627=8@0,0+250,0|1294=7@0,0+201,0|1294=6@0,0+201,0|1294=5@0,0+201,0|1294=4@0,0+201,0|1294=3@0,0+201,0|1294=2@0,0+201,0|1294=1@0,0+201,0|1344=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	-abvm,liga=2	fe0f 73c 742 748			1364=0@0,0+0,0|1358=0@0,0+0,0|1352=0@0,0+0,0|1=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	-locl,kern	73e 744 725 714			1312=3@0,0+645,0|1329=2@0,0+718,0|1360=0@0,0+0,0|1354=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		73d 705 744 729 71e			1322=4@0,0+682,0|1333=3@0,0+585,0|1360=1@0,0+0,0|1298=1@0,0+500,0|1353=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt		711 747 717 744 367			776=2@0,0+0,0|1360=2@51,-15+0,0|1315=2@0,0+682,0|1363=0@0,0+0,0|1309=0@0,0+452,0
+opentype/public/gnu-freefont/FreeSans.otf	0	rtl	syrc	dflt	half,haln	718 72c 717 740 71d 748 720 722 73d 2561 705 73e 707 731 747 742 74e 72c 743 70a			1303=19@0,0+574,0|1359=17@-40,1+0,0|1336=17@0,0+682,0|1368=16@0,0+660,0|1363=12@0,0+0,0|1358=12@0,0+0,0|1341=12@0,0+0,0|1300=12@0,0+500,0|1354=10@0,0+0,0|1298=10@0,0+500,0|3867=9@0,0+1000,0|1353=7@0,0+0,0|1326=7@0,0+538,0|1324=6@0,0+660,0|1364=4@0,0+0,0|1321=4@0,0+484,0|1356=2@41,0+0,0|1315=2@0,0+682,0|1336=1@0,0+682,0|1316=0@0,0+585,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	rphf,abvs=2	74e 74e 74f 74e 74e 74f 74e			1370=6@0,0+660,0|1371=5@0,0+660,0|1370=4@0,0+660,0|1370=3@0,0+660,0|1371=2@0,0+660,0|1370=1@0,0+660,0|1370=0@0,0+660,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		73d 306 741 704 726 74f			1371=5@0,0+660,0|1332=4@0,0+574,0|1299=3@0,0+201,0|1359=0@0,0+0,0|681=0@0,0+0,0|1355=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		740 717 725 70f 704			1299=4@0,0+201,0|1309=3@0,0+0,0|1331=2@0,0+718,0|1317=1@0,0+682,0|1358=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		71c 731 731 703 721 749 739			1367=4@60,1+0,0|1351=4@161,0+0,0|1327=4@0,0+682,0|1298=3@0,0+201,0|1343=0@-219,-5+0,0|1343=0@-219,-5+0,0|1322=0@0,0+718,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		701 74d 749 739 74e 749 74d 74f 702 744			1362=8@0,0+0,0|1297=8@0,0+201,0|1371=7@0,0+660,0|1369=6@0,0+660,0|1367=4@0,0+0,0|1370=4@0,0+660,0|1367=1@0,0+0,0|1351=1@0,0+0,0|1369=1@0,0+660,0|1296=0@0,0+201,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	ccmp,smcp	72e 736 735			1347=0@-40,1+0,0|1348=0@-30,1+0,0|1340=0@0,0+645,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	ttb	syrc	dflt		746 745 741 745 740 74e 25b9 743 736 748 73d 740 331			1364=0@0,0+0,0|1363=0@0,0+0,0|1359=0@0,0+0,0|1363=0@0,0+0,0|1358=0@0,0+0,0|1370=5@0,0+0,-1000|3938=6@0,0+0,-1000|1366=6@0,0+0,0|724=6@0,0+0,0|1361=6@0,0+0,0|1348=6@0,0+0,0|1355=6@0,0+0,0|1358=6@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	vatu	708 718 70f 71f 714 710 707 723 705 749 71f 702 723 704 2013			3184=14@0,0+500,0|1299=13@0,0+201,0|1329=12@0,0+718,0|1297=11@0,0+201,0|1325=10@0,0+600,0|1367=8@0,0+0,0|1300=8@0,0+500,0|1329=7@0,0+718,0|1302=6@0,0+500,0|1310=5@0,0+452,0|1314=4@0,0+645,0|1325=3@0,0+600,0|1309=2@0,0+0,0|1318=1@0,0+585,0|1303=0@0,0+370,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	rphf	30b 35d 723 717 739 3b 709 71a			1320=7@0,0+627,0|1304=6@0,0+370,0|30=5@0,0+250,0|1351=3@81,0+0,0|1317=3@0,0+682,0|1329=2@0,0+718,0|768=0@0,0+0,0|686=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		71a			1320=0@0,0+627,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		73b			1353=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	liga=3,-frac,psts	72d 74e 72d 746 73d			1355=2@-140,1+0,0|1364=2@-39,0+0,0|1339=2@0,0+574,0|1370=1@0,0+660,0|1339=0@0,0+574,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		712 704 73a 704 2532 716 710			1310=6@0,0+452,0|1316=5@0,0+509,0|3826=4@0,0+1000,0|1299=3@0,0+201,0|1352=1@0,0+0,0|1299=1@0,0+201,0|1312=0@0,0+574,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		71e 701 728 72b			1337=3@0,0+682,0|1334=2@0,0+638,0|1296=1@0,0+201,0|1324=0@0,0+682,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	pnum,-liga=3,-init=2	715 358 717 719 736 71d 71d 71b 712 713 71a 711 714 717 718 715 71e 712			1312=17@0,0+574,0|1324=16@0,0+682,0|1315=15@0,0+509,0|1318=14@0,0+585,0|1317=13@0,0+682,0|1314=12@0,0+645,0|1311=10@0,0+452,0|1320=10@0,0+627,0|1313=9@0,0+645,0|1312=8@0,0+574,0|1321=7@0,0+718,0|1323=6@0,0+484,0|1323=5@0,0+484,0|1348=3@-90,1+0,0|1319=3@0,0+404,0|1317=2@0,0+682,0|763=0@0,0+0,0|1315=0@0,0+509,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		716 719 739 70f 739 722 735 73d 727 701 73c 710 36e 240b 70c 70b 2f4 2003			3168=17@0,0+1000,0|663=16@0,0+250,0|1306=15@0,0+574,0|1307=14@0,0+645,0|3738=13@0,0+800,0|785=11@0,0+0,0|1310=11@0,0+452,0|1354=9@0,0+0,0|1296=9@0,0+201,0|1333=8@0,0+574,0|1355=5@0,0+0,0|1347=5@0,0+0,0|1328=5@0,0+538,0|1351=3@0,0+0,0|1309=3@0,0+0,0|1351=1@-19,-100+0,0|1319=1@0,0+404,0|1316=0@0,0+509,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	rphf	745 70c 734 740 711			1358=1@0,0+0,0|1346=1@0,0+0,0|1311=1@0,0+452,0|1307=1@0,0+645,0|1363=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		2556 73f 749			1367=0@0,0+0,0|1357=0@0,0+0,0|3858=0@0,0+1000,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt		731 232a 2253 724 748			1366=3@141,0+0,0|1330=3@0,0+718,0|3587=2@0,0+584,0|3703=1@0,0+329,0|1343=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	rtl	syrc	dflt	abvm,init,abvm	739 73e			1356=0@0,0+0,0|1351=0@0,0+0,0
+opentype/public/fonts-tlwg/Garuda-Bold.otf	0	ltr	thai	dflt		e40 e27 5c e49 e5a e36 e26 e4e e59 e42			267=0@0,0+360,0|246=1@0,0+593,0|61=2@0,0+415,0|276=2@0,0+0,0|293=4@0,0+797,0|261=4@0,0+0,0|245=6@0,0+689,0|281=6@0,0+0,0|292=8@0,0+697,0|269=9@0,0+389,0
+opentype/public/fonts-tlwg/Garuda-BoldOblique.otf	0	ltr	thai	dflt		e11 e56			224=0@0,0+832,0|289=1@0,0+697,0
+opentype/public/fonts-tlwg/Garuda-Oblique.otf	0	ltr	thai	dflt		e4d e14 200d e58 e5b e5b 60 e53			280=0@0,0+0,0|227=1@0,0+614,0|1=1@0,0+0,0|291=3@0,0+611,0|294=4@0,0+1105,0|294=5@0,0+1105,0|65=6@0,0+332,0|286=7@0,0+611,0
+opentype/public/fonts-tlwg/Kinnari-Bold.otf	0	ltr	thai	dflt		e4e 32 e58 7d e55 2018 e5b e46 e47 e01 303 e50 e42 e47 e59 e5a			287=0@0,0+0,0|19=1@0,0+537,0|297=2@0,0+645,0|94=3@0,0+479,0|294=4@0,0+645,0|310=5@0,0+333,0|300=6@0,0+1293,0|279=7@0,0+703,0|280=7@0,0+0,0|214=9@0,0+602,0|212=9@0,0+0,0|289=11@0,0+645,0|275=12@0,0+339,0|280=12@0,0+0,0|298=14@0,0+645,0|299=15@0,0+731,0
+opentype/public/fonts-tlwg/Kinnari-BoldItalic.otf	0	ltr	thai	dflt		e0e be e09 e09			227=0@0,0+583,0|126=1@0,0+749,0|222=2@0,0+586,0|222=3@0,0+586,0
+opentype/public/fonts-tlwg/Kinnari-Italic.otf	0	ltr	thai	SAN 		e24			249=0@0,0+569,0
+opentype/public/fonts-tlwg/Kinnari-Oblique.otf	0	ltr	thai	dflt		e55 fe00 e34 e4c e4b e08 e35 331			294=0@0,0+645,0|265=0@0,0+0,0|285=0@42,77+0,0|284=0@77,355+0,0|221=5@0,0+565,0|266=5@0,0+0,0|213=5@0,0+0,0
+opentype/public/fonts-tlwg/Kinnari.otf	0	ltr	thai	dflt	ss01=3	e40 e1e e0f e1a e1d e1e e35 e38 e33 e59 e09 e49 e48 e16 e1d			273=0@0,0+337,0|243=1@0,0+723,0|228=2@0,0+612,0|239=3@0,0+649,0|242=4@0,0+665,0|243=5@0,0+723,0|266=5@0,0+0,0|286=5@0,0+0,0|269=5@0,0+0,0|263=5@0,0+427,0|298=9@0,0+645,0|222=10@0,0+615,0|334=10@0,0+0,0|281=10@-49,0+0,0|235=13@0,0+602,0|242=14@0,0+665,0
+opentype/public/fonts-tlwg/Laksaman-Bold.otf	0	ltr	thai	dflt		e07			246=0@0,0+478,0
+opentype/public/fonts-tlwg/Laksaman-Italic.otf	0	ltr	thai	KUY 		e40 e36			299=0@0,0+305,0|293=0@0,0+0,0
+opentype/public/fonts-tlwg/Loma-BoldOblique.otf	0	ltr	thai	dflt		e4d e48			277=0@0,0+0,0|272=0@1,0+0,0
+opentype/public/fonts-tlwg/Loma-Oblique.otf	0	ltr	thai	dflt	mkmk=2	e4c e49 e4e e4c 303 e4a e4a e07			276=0@0,0+0,0|273=0@-4,468+0,0|358=0@179,927+0,0|276=0@335,1584+0,0|274=0@503,2052+0,0|203=0@525,3033+0,0|274=0@654,2765+0,0|211=7@0,0+1000,0
+opentype/public/fonts-tlwg/Loma.otf	0	ltr	thai	dflt	mark,liga,liga=2	e03 e02 e5a e09 e07			207=0@0,0+1450,0|206=1@0,0+1400,0|290=2@0,0+1400,0|213=3@0,0+1395,0|211=4@0,0+1000,0
+opentype/public/fonts-tlwg/Norasi-Bold.otf	0	ltr	thai	dflt	liga=2	e49 e49 e51 e4d e52			282=0@0,0+0,0|282=0@0,261+0,0|290=2@0,0+701,0|286=2@0,0+0,0|291=4@0,0+701,0
+opentype/public/fonts-tlwg/Norasi-BoldItalic.otf	0	ltr	thai	dflt		2019 e0b e38 e11 e04 e39 303			311=0@0,0+332,0|224=1@0,0+572,0|269=1@0,0+0,0|230=3@0,0+669,0|217=4@0,0+571,0|270=4@0,0+0,0|212=4@0,0+0,0
+opentype/public/fonts-tlwg/Norasi-BoldOblique.otf	0	ltr	thai	dflt	liga	e4a			283=0@0,0+0,0
+opentype/public/fonts-tlwg/Norasi-Italic.otf	0	ltr	thai	dflt		e23 e37 e4a e34 e18 e22 e17 e19 e26 200c e22 2d e35 e29 e29 e39 e21 e23 e1f e22 e34 e19 e1d			248=0@0,0+505,0|268=0@0,0+0,0|283=0@25,0+0,0|265=0@118,583+0,0|237=4@0,0+527,0|247=5@0,0+543,0|236=6@0,0+626,0|238=7@0,0+669,0|251=8@0,0+626,0|1=9@0,0+0,0|247=10@0,0+543,0|14=11@0,0+332,0|266=11@0,0+0,0|254=13@0,0+717,0|254=14@0,0+717,0|270=14@0,0+0,0|246=16@0,0+600,0|248=17@0,0+461,0|244=18@0,0+653,0|247=19@0,0+543,0|265=19@0,0+0,0|238=21@0,0+669,0|242=22@0,0+594,0
+opentype/public/fonts-tlwg/Norasi-Oblique.otf	0	ltr	thai	dflt		2c6 e4c e38 e47 e4b			203=0@0,0+332,0|285=0@0,0+0,0|269=0@0,0+0,0|280=0@0,0+0,0|284=0@-138,0+0,0
+opentype/public/fonts-tlwg/Norasi.otf	0	ltr	thai	dflt	ss01,smcp	e54 e2b e2b e34 e43 e34			293=0@0,0+688,0|256=1@0,0+635,0|256=2@0,0+635,0|265=2@0,0+0,0|276=4@0,0+369,0|265=4@0,0+0,0
+opentype/public/fonts-tlwg/Purisa.otf	0	ltr	thai	dflt	-mkmk,liga=3	e26 e38 e46 e4a 200d e34 e56 e3a			304=0@0,0+662,0|322=0@0,0+0,0|332=2@0,0+594,0|336=2@0,0+0,0|1=2@0,0+0,0|318=2@0,0+0,0|348=6@0,0+757,0|324=6@0,0+0,0
+opentype/public/fonts-tlwg/Sawasdee-BoldOblique.otf	0	ltr	thai	dflt	mark,mkmk	331 e09 e1c e07			214=0@0,0+0,0|224=1@0,0+1174,0|243=2@0,0+1326,0|222=3@0,0+1224,0
+opentype/public/fonts-tlwg/Sawasdee-Oblique.otf	0	ltr	thai	dflt		20 e27 e5a e34 e03 e34 e04 e0b			1=0@0,0+731,0|254=1@0,0+1213,0|301=2@0,0+1344,0|267=2@0,0+0,0|218=4@0,0+1221,0|267=4@0,0+0,0|219=6@0,0+1221,0|226=7@0,0+1221,0
+opentype/public/fonts-tlwg/TlwgMono-Bold.otf	0	ltr	thai	dflt		f71d e41 e36 e3a e55 e37			331=0@0,0+600,0|260=1@0,0+600,0|253=1@0,0+0,0|257=1@0,0+0,0|280=4@0,0+600,0|254=4@0,0+0,0
+opentype/public/fonts-tlwg/TlwgTypewriter-Bold.otf	0	ltr	thai	dflt		f70c e2f e3a e38 e34 200c			319=0@0,0+0,0|246=1@0,0+600,0|257=1@0,0+0,0|255=1@-10,-185+0,0|251=1@0,0+0,0|1=5@0,0+0,0
+opentype/public/fonts-tlwg/TlwgTypewriter-BoldOblique.otf	0	ltr	thai	dflt		e1f b3 e05 301 e38 e11 e31 e21 e24 e55 303 e26 e04 e35 e4d e26 e53 20 200c b3 e59 e25			230=0@0,0+600,0|115=1@0,0+600,0|204=2@0,0+600,0|255=2@0,0+0,0|0=2@0,0+500,0|216=5@0,0+600,0|248=5@0,0+0,0|232=7@0,0+600,0|235=8@0,0+600,0|280=9@0,0+600,0|198=9@0,0+0,0|237=11@0,0+600,0|203=12@0,0+600,0|252=12@0,0+0,0|337=12@71,0+0,0|237=15@0,0+600,0|278=16@0,0+600,0|1=17@0,0+600,0|1=18@0,0+0,0|115=19@0,0+600,0|284=20@0,0+600,0|236=21@0,0+600,0
+opentype/public/fonts-tlwg/TlwgTypewriter-Oblique.otf	0	ltr	thai	PAL 		e01 303 e4a e0d e0b e16 e59 e5b			200=0@0,0+600,0|198=0@0,0+0,0|269=0@97,0+0,0|322=3@0,0+600,0|210=4@0,0+600,0|221=5@0,0+600,0|284=6@0,0+600,0|286=7@0,0+600,0
+opentype/public/fonts-tlwg/TlwgTypist-Oblique.otf	0	ltr	thai	dflt	ccmp,ccmp=3	303 200d e05 e01 331 e01 331 2d7 e06 e49 e4c e5b 331 e47 a0 327 e07 e59 e06 e07			198=0@0,0+0,0|1=0@0,0+0,0|204=2@0,0+600,0|200=3@0,0+600,0|199=3@0,0+0,0|200=5@0,0+600,0|199=5@0,0+0,0|197=7@0,0+600,0|205=8@0,0+600,0|318=8@0,0+0,0|271=8@-31,0+0,0|286=11@0,0+600,0|266=11@0,0+0,0|199=11@0,0+0,0|96=14@0,0+600,0|0=14@0,0+500,0|206=16@0,0+600,0|284=17@0,0+600,0|205=18@0,0+600,0|206=19@0,0+600,0
+opentype/public/fonts-tlwg/TlwgTypist.otf	0	ltr	thai	THA 	ccmp=2,ss01=3,mkmk	e34 e49 e3a e3a e11 200d e35 e2e			251=0@0,0+0,0|318=0@0,0+0,0|257=0@0,0+0,0|257=0@0,-125+0,0|216=4@0,0+600,0|1=4@0,0+0,0|252=4@0,0+0,0|245=7@0,0+600,0
+opentype/public/fonts-tlwg/TlwgTypo.otf	0	ltr	thai	dflt	-ccmp=2,mark, RQD=3	e2b			242=0@0,0+600,0
+opentype/public/fonts-tlwg/Umpush-Light.otf	0	ltr	thai	dflt		e20 bf e25 e49 e25			237=0@0,0+1373,0|129=1@0,0+1022,0|242=2@0,0+1263,0|339=2@0,0+0,0|242=4@0,0+1263,0
+opentype/public/fonts-tlwg/Umpush-Oblique.otf	0	ltr	thai	dflt		e27 e4c			244=0@0,0+1174,0|342=0@0,0+0,0
+opentype/public/fonts-tlwg/Umpush.otf	0	ltr	thai	dflt	liga=2,ss01,ccmp=2	e4b e1d e1a			277=0@0,0+0,0|234=1@0,0+1373,0|231=2@0,0+1420,0
+opentype/public/fonts-tlwg/Waree-Bold.otf	0	ltr	thai	dflt		e2a e02 5b e18 e47 e2e e1c e31			271=0@0,0+1490,0|231=1@0,0+1380,0|62=2@0,0+936,0|253=3@0,0+1330,0|297=3@0,0+0,0|275=5@0,0+1460,0|257=6@0,0+1580,0|278=6@0,0+0,0
+opentype/public/fonts-tlwg/Waree-Oblique.otf	0	ltr	thai	dflt	ss01,ccmp=3,mkmk=2	e4c e4c e48			302=0@0,0+0,0|302=0@107,554+0,0|298=0@27,1108+0,0
+opentype/public/fonts-tlwg/Waree.otf	0	ltr	thai	dflt	-frac,ccmp	e38 e31 bd e3a e14 303 a0 e4c			285=0@0,0+0,0|278=0@0,0+0,0|127=2@0,0+1985,0|287=2@0,0+0,0|249=4@0,0+1330,0|226=4@0,0+0,0|98=6@0,0+1303,0|302=6@0,0+0,0
+opentype/public/gnu-freefont/FreeSerifBoldItalic.otf	0	ltr	thai	dflt		e35 e1f e2f			1411=0@0,0+0,0|1389=1@0,0+708,0|1405=2@0,0+510,0
+opentype/public/gnu-freefont/FreeSerifItalic.otf	0	ltr	thai	dflt		e30 2ba e37			1501=0@0,0+392,0|634=1@0,0+400,0|1508=1@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	thai	dflt		e2b e46 e06 e32 1d098 e2f			2537=0@0,0+578,0|2560=1@0,0+453,0|2500=2@0,0+583,0|2544=3@0,0+378,0|6636=4@0,0+318,0|2541=5@0,0+450,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	thai	dflt	onum	e31 e15			2061=0@0,0+0,0|2033=1@0,0+592,0
+truetype/public/gnu-freefont/FreeSerifItalic.ttf	0	ltr	thai	dflt		e33 e0d e39 e49 e4d e04 368			1528=0@0,0+0,0|1505=0@0,0+366,0|3233=1@0,0+717,0|1524=1@-228,-98+0,0|1528=1@-86,-10+0,0|1459=5@0,0+519,0|810=5@0,0+0,0
+opentype/public/eczar/Eczar-Bold.otf	0	ltr	dev2	dflt		91d 93f			900=0@0,0+303,0|418=0@0,0+862,0
+opentype/public/eczar/Eczar-SemiBold.otf	0	ltr	deva	dflt		958 94d 930 946 957			530=0@0,0+795,0|476=0@-228,0+0,0|484=0@-154,-128+0,0
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	ltr	dev3	dflt		930 94d 92c 949 958			1769=0@0,0+592,0|1798=0@0,0+342,0|4540=0@171,-3+0,0|1813=4@0,0+744,0
+opentype/public/newcomputermodern/NewCMMath-Bold.otf	0	ltr	dev3	dflt		928 928 931			565=0@0,0+610,0|565=1@0,0+610,0|574=2@0,0+444,0
+opentype/public/newcomputermodern/NewCMMath-Bold.otf	0	ltr	deva	dflt	cv01,ss05	930 94d 906 200c 926 930 94d 96c			573=0@0,0+444,0|602=0@0,0+0,0|531=2@0,0+1131,0|1=3@0,0+0,0|563=4@0,0+501,0|573=5@0,0+444,0|602=5@0,0+0,0|633=7@0,0+464,0
+opentype/public/newcomputermodern/NewCMMath-Book.otf	0	ttb	deva	dflt	-ss03,ss02	930 93a 200c 91b 902 930 957 93c 94d 946 903			491=0@0,0+0,-1000|501=0@0,0+0,-1000|1=2@0,0+0,0|470=3@0,0+0,-1000|445=3@0,0+0,-1000|491=5@0,0+0,-1000|530=5@0,0+0,-1000|503=5@0,0+0,-1000|520=5@0,0+0,-1000|513=5@0,0+0,-1000|446=5@0,0+0,-1000
+opentype/public/newcomputermodern/NewCMSansMath-Regular.otf	0	ltr	dev3	dflt	-cpsp,ssty,cv02	967 96e 200d 96a			444=0@0,0+409,0|451=1@0,0+454,0|1=1@0,0+0,0|447=3@0,0+646,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	dev2	dflt		915 925 93c			962=0@0,0+743,0|978=1@0,0+694,0|998=1@0,0+398,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	deva	dflt		930 94d 200d 96b 93c 94d 945 930 93c 901			989=0@0,0+575,0|1013=0@0,0+0,0|1=0@0,0+0,0|1033=3@0,0+629,0|998=3@0,0+398,0|1013=3@0,0+0,0|3513=3@0,0+791,0|1007=3@0,0+415,0|990=7@0,0+575,0|3167=7@0,0+415,0
+truetype/public/ektype-tanka/Baloo2-Bold.ttf	0	ltr	dev2	HIN 	salt=3,ss01	930 93c 94c 96b			810=0@0,0+422,0|837=0@0,0+316,0|893=3@0,0+551,0
+truetype/public/ektype-tanka/Jaini-Regular.ttf	0	ltr	dev3	dflt	-vatu	930 94d 91d 901 922 94d 200c			91=0@0,0+709,0|940=0@0,0+0,0|207=4@0,0+515,0|3=6@0,0+0,0
+truetype/public/ektype-tanka/Mukta-ExtraLight.ttf	0	ltr	dev3	dflt		930 94d 930 90a 94d 97a 961 94d 94d 930			502=0@0,0+385,0|633=0@-60,0+0,0|464=3@0,0+759,0|527=3@0,0+0,0|565=5@0,0+549,0|551=6@0,0+669,0|527=6@0,0+0,0|556=6@0,0+677,0|634=6@0,0+0,0
+truetype/public/ektype-tanka/Mukta-Light.ttf	0	ltr	dev2	dflt	locl,pres,abvs=2	96c 94d 200c 930 900			545=0@0,0+531,0|527=0@0,0+0,0|3=2@0,0+0,0|502=3@0,0+397,0|583=3@0,0+0,0
+truetype/public/ektype-tanka/Mukta-Medium.ttf	0	ltr	dev3	dflt	ss02,blwm=2,psts	930 94d 928 94d 200c 928 94d 92c 94b 96d 901			494=0@0,0+536,0|527=0@0,0+0,0|3=0@0,0+0,0|633=0@0,0+0,0|1159=5@0,0+313,0|498=7@0,0+548,0|525=7@0,0+248,0|546=9@0,0+640,0|455=9@0,0+0,0
+truetype/public/ektype-tanka/Mukta-Regular.ttf	0	ltr	deva	MAR 		91f 901 972 94d 938 902			485=0@0,0+498,0|455=0@-5,0+0,0|557=2@0,0+674,0|527=2@0,0+0,0|510=4@0,0+667,0|456=4@0,0+0,0
+truetype/public/ektype-tanka/Mukta-Regular.ttf	0	ltr	deva	dflt		938 94d 92e 94d 930 200d 930 94d 97f			1174=0@0,0+432,0|671=2@0,0+554,0|3=2@0,0+0,0|570=6@0,0+545,0|633=6@0,0+0,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	ltr	deva	dflt		90d 94d 91f 96b 91f 200c 922 935 94d 902			1385=0@0,0+433,0|1449=0@0,0+0,0|1403=2@0,0+568,0|1479=3@0,0+575,0|1403=4@0,0+568,0|3=5@0,0+0,0|1406=6@0,0+538,0|1425=7@0,0+492,0|1449=7@15,24+0,0|1374=7@-10,1+0,0
+truetype/public/gnu-freefont/FreeSansBold.ttf	0	ltr	dev3	dflt	psts	908 925 955 901 907 93c 94d 95e 94d 97e			1254=0@0,0+504,0|1283=1@0,0+700,0|1331=1@0,0+0,0|1247=1@0,0+0,0|1253=4@0,0+504,0|1306=4@0,0+0,0|1323=4@0,0+0,0|2906=7@0,0+506,0|1371=9@0,0+651,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	ltr	dev2	dflt		96d 96a 96c 2060			5210=0@0,0+1200,0|5207=1@0,0+1200,0|5209=2@0,0+1200,0|3=3@0,0+0,0
+truetype/public/juliamono/JuliaMono-BoldItalic.ttf	0	ltr	dev3	dflt	ss15,ss09	96f 96d			5211=0@0,0+1200,0|5209=1@0,0+1200,0
+truetype/public/juliamono/JuliaMono-MediumItalic.ttf	0	ltr	dev2	dflt	medi,ss04=3,ss11	96b 969 96d			5207=0@0,0+1200,0|5205=1@0,0+1200,0|5209=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Regular.ttf	0	ltr	dev2	dflt	cv05=2,ss13=3,tnum	968 200d 96f			5205=0@0,0+1200,0|3=0@0,0+0,0|5212=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	ltr	dev3	dflt		96a 968 967			5206=0@0,0+1200,0|5204=1@0,0+1200,0|5203=2@0,0+1200,0
+truetype/public/lisnoti/LisnotiCaption-Bold.ttf	0	ltr	dev3	dflt	cjct,akhn	94d 94d 200d 942 900 979 93b 902			1588=0@0,0+953,0|3926=0@-400,-25+0,0|1588=0@0,0+953,0|3926=0@-400,-25+0,0|5=0@0,0+0,0|1588=0@0,0+953,0|3995=0@-419,42+0,0|3932=0@-391,0+0,0|4005=5@0,0+786,0|3882=5@0,0+294,0|4011=5@0,0+0,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	beng	dflt		9b8 9c2 9c7 9f0 9cd 9b0 9cd 9cd 9f0 9cc			4623=0@0,0+297,0|1542=0@0,0+508,0|1550=0@-22,-7+0,0|5045=3@0,0+390,0|4625=3@0,0+0,0|1553=5@0,0+295,0|3955=5@0,0+800,0|1557=5@0,0+0,0|1577=5@0,0+377,0|1559=5@0,0+219,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	bng3	dflt	liga	9bc 987 983 9eb 9c8			3955=0@0,0+800,0|1544=0@0,0+0,0|1502=1@0,0+507,0|1499=1@0,0+264,0|1554=3@0,0+303,0|1572=3@0,0+500,0
+opentype/public/gnu-freefont/FreeSerifItalic.otf	0	ltr	bng2	dflt		9b0 9ed 9cd 9b0			1403=0@0,0+442,0|1439=1@0,0+503,0|1422=1@0,0+0,0|1403=3@0,0+442,0
+truetype/public/gnu-freefont/FreeSans.ttf	0	ltr	beng	dflt	-pres,dlig,-aalt	9b0 9cd 9a0 9bf			1549=0@0,0+189,0|1525=0@0,0+404,0|4627=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSansOblique.ttf	0	ltr	beng	dflt		9f0 9cd 9b0 9b0 9c1 9b0 9cd 986 9cb 982			2599=0@0,0+0,0|1287=2@0,0+390,0|1287=3@0,0+390,0|1298=3@0,0+0,0|1302=5@0,0+252,0|2590=5@0,0+0,0|1250=5@0,0+790,0|1295=5@0,0+193,0|1247=5@0,0+300,0
+truetype/public/gnu-freefont/FreeSansOblique.ttf	0	ltr	bng2	dflt	init,pnum=3,-blwf	997 9cd 99f 9c8 9c7			2550=0@0,0+297,0|2551=0@0,0+234,0|2566=0@0,0+295,0|1271=0@0,0+381,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	beng	dflt		9cd 9b6 9cd 9a2 9d7			4948=0@0,0+791,0|1960=0@0,0+0,0|8923=1@0,0+282,0|1928=3@0,0+415,0|1962=3@0,0+219,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bng2	dflt		9b8 9bf 9e2			1950=0@0,0+189,0|1945=0@0,0+523,0|1968=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bng2	dflt		9f0 9cd 99d 300 9cd 200d 9c2 982			9367=0@0,0+551,0|8893=0@0,0+0,0|707=0@0,0+0,0|4948=0@0,0+791,0|4=0@0,0+0,0|1953=0@0,0+0,0|1901=0@0,0+300,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bng3	dflt		9ad 9e3 9ec 982			1938=0@0,0+534,0|1969=0@0,0+0,0|1976=2@0,0+482,0|1901=2@0,0+300,0
+truetype/public/gnu-freefont/FreeSerifItalic.ttf	0	ltr	bng2	dflt	haln=3,ss01=3	997 9cd 9ac 982			2792=0@0,0+250,0|1401=2@0,0+443,0|1365=2@0,0+300,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	ltr	beng	dflt		9ee 9ed 9ee 9ec			5201=0@0,0+1200,0|5200=1@0,0+1200,0|5201=2@0,0+1200,0|5199=3@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	ltr	bng3	dflt		9e7 200d 9ef 9ea 9ec			5194=0@0,0+1200,0|3=0@0,0+0,0|5202=2@0,0+1200,0|5197=3@0,0+1200,0|5199=4@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	rtl	bng2	dflt	calt,cv05	9e8 200d 9ea 9ed 9eb 9ed			5200=5@0,0+1200,0|5198=4@0,0+1200,0|5200=3@0,0+1200,0|5197=2@0,0+1200,0|5195=0@0,0+1200,0|3=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	bng3	dflt		9ea 9ee 9ef 300			5196=0@0,0+1200,0|5200=1@0,0+1200,0|5201=2@0,0+1200,0|10005=2@0,0+0,0
+truetype/public/juliamono/JuliaMono-Bold.ttf	0	ltr	bng2	dflt	ss12,subs	9e9 200c 9e6 fe0f			5196=0@0,0+1200,0|3=1@0,0+0,0|5193=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BoldItalic.ttf	0	ltr	bng3	dflt	-ss02,ss07,init=3	9e8 9e9 9e7 200d			5194=0@0,0+1200,0|5195=1@0,0+1200,0|5193=2@0,0+1200,0|3=2@0,0+0,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	bng3	dflt		9ec 200c 9ef 200c 9eb 9eb 200c 9ef			5199=0@0,0+1200,0|3=1@0,0+0,0|5202=2@0,0+1200,0|3=3@0,0+0,0|5198=4@0,0+1200,0|5198=5@0,0+1200,0|3=6@0,0+0,0|5202=7@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	bng3	dflt	fina=3,sinf	9ea 200d 9e7 9e8			5197=0@0,0+1200,0|3=0@0,0+0,0|5194=2@0,0+1200,0|5195=3@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBoldItalic.ttf	0	ttb	beng	dflt		9ec 9e8 200d 9e8			5198=0@0,0+0,-2350|5194=1@0,0+0,-2350|3=1@0,0+0,0|5194=3@0,0+0,-2350
+truetype/public/juliamono/JuliaMono-Light.ttf	0	ltr	bng3	dflt	numr,subs=3	9ed 9e8			5200=0@0,0+1200,0|5195=1@0,0+1200,0
+truetype/public/juliamono/JuliaMono-MediumItalic.ttf	0	ltr	beng	dflt	ss20	9e9 9ec			5195=0@0,0+1200,0|5198=1@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	ltr	beng	dflt		9ef 200d 9e6 9e8			5201=0@0,0+1200,0|3=0@0,0+0,0|5192=2@0,0+1200,0|5194=3@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	ltr	bng3	dflt	ss06=3,cv02	9eb 9ed 200c 9ec			5197=0@0,0+1200,0|5199=1@0,0+1200,0|3=2@0,0+0,0|5198=3@0,0+1200,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	gur2	dflt		a2a a71 a2a a4d a5e a4d a5e a3c a2e			1622=0@0,0+645,0|1663=0@0,0+0,0|1622=2@0,0+645,0|1645=2@0,0+0,0|1651=4@0,0+656,0|1645=4@0,0+0,0|1651=6@0,0+656,0|1635=6@0,0+0,0|1626=8@0,0+658,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	gur2	dflt		a30 a4d a30 a10 a10 a75 a41 a4c a42 a40 1cda a40			1628=0@0,0+620,0|1645=0@0,0+0,0|1628=2@0,0+620,0|1599=3@0,0+857,0|1599=4@0,0+857,0|1667=4@0,0+0,0|1639=4@0,0+0,0|1644=4@0,0+0,0|1640=4@0,0+0,0|1638=4@0,0+301,0|0=4@0,0+800,0|3955=4@0,0+800,0|1638=4@0,0+301,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	gur2	dflt	dlig=2	a30 a4d 200d a59 a51 a51 a01 a68			5262=0@0,0+0,0|1=0@0,0+0,0|1647=3@0,0+636,0|1646=3@0,0+0,0|1646=3@0,0+0,0|1589=3@0,0+0,0|1654=7@0,0+622,0
+opentype/public/gnu-freefont/FreeSansBold.otf	0	ltr	gur2	dflt	kern=3	a15 a40 a30 a4d a30 a1d a4d			1384=0@0,0+726,0|1420=0@0,0+306,0|1410=2@0,0+673,0|1427=2@0,0+0,0|1410=4@0,0+673,0|1392=5@0,0+673,0|1427=5@0,0+0,0
+opentype/public/gnu-freefont/FreeSansBold.otf	0	ltr	guru	dflt		a13 a4d a21 a4d a4d a73 a51			1382=0@0,0+773,0|1427=0@0,0+0,0|1396=2@0,0+680,0|1427=2@0,0+0,0|2494=2@0,0+860,0|1427=2@0,0+0,0|1447=5@0,0+760,0|1428=5@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gur2	dflt		a72 a30 a4d a30 a4d 200c a5e a4d a32			2065=0@0,0+589,0|2029=1@0,0+490,0|2046=1@0,0+0,0|10143=3@0,0+0,0|2=5@0,0+0,0|2024=6@0,0+570,0|2036=6@0,0+0,0|2046=6@0,0+0,0|2030=8@0,0+626,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	guru	dflt		a19 a4b			2007=0@0,0+589,0|2044=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	guru	dflt		a1d a69 a4c a03 a6c a4d a30 2d			2011=0@0,0+589,0|2056=1@0,0+434,0|2045=1@0,0+0,0|1992=1@0,0+385,0|2059=4@0,0+452,0|2046=4@0,0+0,0|2029=6@0,0+490,0|15=7@0,0+333,0
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	ltr	gur2	dflt		a2d fe0f a6c a3c a22 a72 a02			1888=0@0,0+559,0|1921=2@0,0+452,0|1898=2@0,0+0,0|1878=4@0,0+589,0|1927=5@0,0+589,0|1853=5@0,0+0,0
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	ltr	guru	dflt		a38 a4d a1f a4d a30 a6e a71 a1a a75 a4d a51			1896=0@0,0+650,0|1908=0@0,0+0,0|1875=2@0,0+589,0|1908=2@0,0+0,0|1891=4@0,0+490,0|1923=5@0,0+504,0|1926=5@0,0+0,0|1870=7@0,0+589,0|1930=7@0,0+0,0|1908=7@0,0+0,0|3605=7@0,0+791,0|1909=7@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	gur2	dflt		a33 a30 a75			1166=0@0,0+710,0|1164=1@0,0+522,0|4137=1@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	gur2	dflt		a42 a51			1176=0@0,0+0,0|4136=0@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	gur3	dflt		a25 a22			1154=0@0,0+518,0|1151=1@0,0+512,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	gur3	dflt	-liga,-kern	a30 a4d a13 a3f a70			1164=0@0,0+522,0|1181=0@0,0+0,0|1136=2@0,0+580,0|1173=2@0,0+174,0|1197=2@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	guru	dflt	kern=3,kern,liga=2	a05 a40 a40 a3f a28 a4d			1128=0@0,0+728,0|1174=0@0,0+174,0|1174=0@0,0+174,0|1173=0@0,0+174,0|1157=4@0,0+522,0|1181=4@0,0+0,0
+truetype/public/gnu-freefont/FreeSansBold.ttf	0	ltr	guru	dflt		a30 a4d a25			2719=0@0,0+0,0|1402=2@0,0+694,0
+truetype/public/gnu-freefont/FreeSansBold.ttf	0	ltr	guru	dflt		a59 a59 a38 a08			1431=0@0,0+684,0|1431=1@0,0+684,0|1417=2@0,0+702,0|1379=3@0,0+966,0
+truetype/public/gnu-freefont/FreeSansBold.ttf	0	rtl	gur3	dflt		a6d a4d a22 a30 a6f a41			1445=4@0,0+730,0|1423=4@0,0+0,0|1412=3@0,0+673,0|1399=2@0,0+693,0|1443=0@0,0+682,0|1429=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gur3	dflt		a14 a26			2004=0@0,0+781,0|2022=1@0,0+589,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gur3	dflt		a30 a70 a70 1cda			2031=0@0,0+490,0|2065=0@0,0+0,0|2065=0@0,0+0,0|0=0@0,0+600,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gur3	dflt	kern,sups	a30 a4d a28 a71			10144=0@0,0+0,0|2024=2@0,0+626,0|2066=2@0,0+0,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	gur2	dflt		a1b a2d a4d a5c a51 a47 a71			1873=0@0,0+699,0|1890=1@0,0+559,0|1910=1@0,0+0,0|1915=3@0,0+559,0|1911=3@0,0+0,0|1906=3@0,0+0,0|1928=3@0,0+0,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	gur2	dflt		a30 a4d a13 a3c a4d a2f a4d a30 a40			4744=0@0,0+0,0|1865=2@0,0+559,0|1900=2@0,0+0,0|1910=2@0,0+0,0|1892=5@0,0+781,0|1910=5@0,0+0,0|1893=7@0,0+490,0|1903=7@0,0+320,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ttb	guru	dflt		a68 a3c a4d a5a a3c a4d a32			1919=0@0,0+0,-1000|1900=0@0,0+0,-1000|1910=0@0,0+0,-1000|1869=3@0,0+0,-1000|1900=3@0,0+0,-1000|1900=3@0,0+0,-1000|1910=3@0,0+0,-1000|1894=6@0,0+0,-1000
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	mlym	dflt		d4d d22 d4d d4b d3e d6a d62			3955=0@0,0+800,0|1736=0@0,0+0,0|1697=1@0,0+1332,0|1736=1@0,0+0,0|1731=1@0,0+535,0|3955=1@0,0+800,0|1723=1@0,0+506,0|1723=1@0,0+506,0|1747=5@0,0+666,0|1741=5@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	mlm2	dflt	medi=3,hist,liga	d30 d4d d30			2358=0@0,0+530,0|2383=0@0,0+89,0|2358=2@0,0+530,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	mlm3	dflt		200d d6e d0e 200c d67			1=0@0,0+0,0|3508=1@0,0+677,0|3442=2@0,0+1008,0|1=3@0,0+0,0|3501=4@0,0+659,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	mlym	dflt		d6c 200c 200c d12 200c 200c d0e 951 d40			3506=0@0,0+703,0|1=1@0,0+0,0|1=2@0,0+0,0|3445=3@0,0+585,0|1=4@0,0+0,0|1=5@0,0+0,0|3442=6@0,0+1008,0|0=6@0,0+500,0|3486=6@0,0+323,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	mlym	dflt		d6d 200c d3f d48 d4a d3f d48 d6c 200d			3507=0@0,0+688,0|1=1@0,0+0,0|3485=1@0,0+283,0|3492=1@0,0+1069,0|3493=1@0,0+1127,0|3485=1@0,0+283,0|3492=1@0,0+1069,0|3506=7@0,0+703,0|1=7@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	mlm2	dflt	sups=3	d30 d4d d30			2360=0@0,0+530,0|2385=0@0,0+89,0|2360=2@0,0+530,0
+truetype/public/rit-fonts/RIT-Indira-Bold.ttf	0	ltr	mlm2	dflt	pstf,pres	d2f d4d d38 d4d d30 d06 d43			123=0@0,0+696,0|145=0@0,0+0,0|439=2@0,0+907,0|86=5@0,0+1104,0|139=5@0,0+179,0
+truetype/public/rit-fonts/RIT-Karuna-Bold.ttf	0	ltr	mlm3	dflt		d35 d30 d4d d6d d4d d34 d57			172=0@0,0+898,0|167=1@0,0+781,0|190=1@0,0+85,0|202=3@0,0+1005,0|190=3@0,0+85,0|171=5@0,0+721,0|192=5@0,0+583,0
+truetype/public/rit-fonts/RIT-Keraleeyam-Italic.ttf	0	ltr	mlm2	dflt		d16 d47			261=0@0,0+607,0|218=0@0,0+1064,0
+truetype/public/rit-fonts/RIT-Keraleeyam-Regular.ttf	0	ltr	mlm3	dflt		d10 d30 d47 d3e			213=0@0,0+2320,0|261=1@0,0+654,0|243=1@0,0+863,0|254=1@0,0+506,0
+truetype/public/rit-fonts/RIT-Keram-Bold.ttf	0	ltr	mlym	dflt		d69 d4d d2c 200c d2a d57 d40 d40 d30 d4d 200d d0f			168=0@0,0+765,0|160=0@0,0+2,0|134=2@0,0+901,0|4=3@0,0+0,0|132=4@0,0+651,0|162=4@0,0+572,0|150=4@0,0+187,0|150=4@0,0+187,0|138=8@0,0+527,0|160=8@0,0+2,0|4=8@0,0+0,0|106=11@0,0+920,0
+truetype/public/rit-fonts/RIT-Lasya.ttf	0	ltr	mlym	dflt		d31 d18 d02			139=0@0,0+378,0|115=1@0,0+682,0|96=1@0,0+191,0
+truetype/public/rit-fonts/RIT-MeeraNew.ttf	0	ltr	mlym	dflt		d18 d4d d30 d41 d20 d47 d4d			147=0@0,0+2027,0|193=0@0,0+11,0|531=2@0,0+1555,0|188=4@0,0+828,0|155=4@0,0+1002,0|193=4@0,0+11,0
+truetype/public/rit-fonts/RIT-MeeraNew.ttf	0	ltr	mlym	dflt	pstf,akhn=3,-akhn	d61 d4d d30 d4d d2d d03 d03			197=0@0,0+1871,0|193=0@0,0+11,0|170=2@0,0+1096,0|193=2@0,0+11,0|167=4@0,0+989,0|129=4@0,0+523,0|129=4@0,0+523,0
+truetype/public/rit-fonts/RIT-Panmana-Regular.ttf	0	ltr	mlm2	dflt		d30 d15 d48 d30 d4d d1c d02			244=0@0,0+1157,0|263=1@0,0+2145,0|218=1@0,0+1521,0|244=3@0,0+1157,0|267=3@0,0+9,0|225=5@0,0+1376,0|202=5@0,0+796,0
+truetype/public/rit-fonts/RIT-Rachana-Bold.ttf	0	ltr	mlm2	dflt	onum,pres	d6e d4d d34 d4e d7d d4d 200c d2d d4d d24 d4b			310=0@0,0+1381,0|283=0@0,0+41,0|260=2@0,0+1157,0|325=3@0,0+1896,0|283=3@0,0+41,0|4=3@0,0+0,0|284=3@0,0+0,0|253=7@0,0+1108,0|283=7@0,0+41,0|278=9@0,0+986,0|244=9@0,0+1680,0|270=9@0,0+868,0
+truetype/public/rit-fonts/RIT-Rachana-Italic.ttf	0	ltr	mlm3	dflt	akhn	d56 d57 d01 d6b d3e d4d d57 d3c d43 d69 d4b d01			288=0@0,0+1164,0|289=0@0,0+1157,0|212=0@0,0+63,0|307=3@0,0+1165,0|268=3@0,0+184,0|270=3@0,0+763,0|283=3@0,0+49,0|289=3@0,0+1157,0|275=3@0,0+757,0|278=9@0,0+835,0|305=9@0,0+1465,0|270=9@0,0+763,0|212=9@0,0+63,0
+truetype/public/rit-fonts/RIT-Rachana-Italic.ttf	0	ltr	mlym	dflt		d28 200d d4d d4d d38 d4d 1cd0 d30 d21 d43			248=0@0,0+1406,0|4=0@0,0+0,0|283=0@0,0+49,0|1163=0@0,0+956,0|283=0@0,0+49,0|264=4@0,0+1858,0|283=4@0,0+49,0|0=4@0,0+578,0|256=7@0,0+993,0|520=8@0,0+1907,0
+truetype/public/rit-fonts/RIT-Rachana-Regular.ttf	0	ltr	mlm2	dflt	blws,kern	d37 d01			263=0@0,0+1805,0|212=0@0,0+63,0
+truetype/public/rit-fonts/RIT-Rachana-Regular.ttf	0	ltr	mlym	dflt		d4e d30 d7f			256=0@0,0+1071,0|284=0@280,0+0,0|327=2@0,0+1694,0
+truetype/public/rit-fonts/RIT-Sundar.ttf	0	ltr	mlm3	dflt		d17 d1b			220=0@0,0+1325,0|224=1@0,0+1988,0
+truetype/public/rit-fonts/RIT-Uroob.ttf	0	ltr	mlm3	dflt		d30 951 d4d d30 d4d d02			169=0@0,0+654,0|192=0@0,0+74,0|0=0@0,0+452,0|169=3@0,0+654,0|192=3@0,0+74,0|127=3@0,0+521,0
+truetype/public/rit-fonts/RIT-tnjoy-extrabold.ttf	0	ltr	mlym	dflt		d30 d4d			177=0@0,0+542,0|200=0@0,0+57,0
+truetype/public/rit-fonts/RITChingam.ttf	0	ltr	mlm3	dflt		d4e d12 d4d 200d 200d d02 d1c d7e			133=0@0,0+0,0|82=1@0,0+266,0|132=1@0,0+0,0|4=1@0,0+0,0|4=1@0,0+0,0|70=1@0,0+165,0|92=6@0,0+352,0|152=7@0,0+366,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr2	dflt		aa3 acd ab0 ac7			2100=0@0,0+872,0|2135=0@-13,-68+0,0|2112=2@0,0+517,0|2130=2@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr2	dflt		aa3 acd ab6 acd a96 300 ac1 ac3 a83			10178=0@0,0+633,0|10192=2@0,0+517,0|2087=4@0,0+822,0|705=4@0,0+0,0|4946=4@0,0+791,0|2125=4@0,0+0,0|2127=4@0,0+0,0|2071=4@0,0+287,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr2	dflt		aa5 ac1 ab0 acd a9b a81			2102=0@0,0+767,0|2125=0@21,-14+0,0|2092=2@0,0+773,0|10265=2@0,0+0,0|2069=2@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr2	dflt	blws,subs,aalt	ab0 acd aef aef acd 1cda 200d			2112=0@0,0+517,0|2135=0@0,0+0,0|2150=2@0,0+592,0|2150=3@0,0+592,0|2135=3@0,0+0,0|0=3@0,0+600,0|2=3@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr3	dflt		ab0 a98 ac3 acd a81			2112=0@0,0+517,0|2089=1@0,0+653,0|2127=1@-6,-11+0,0|2135=1@-9,25+0,0|2069=1@-11,3+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr3	dflt		ab0 acd acd aea abc acd ab0 ab2			4946=0@0,0+791,0|10267=0@0,0+0,0|2135=0@0,0+0,0|2145=3@0,0+620,0|2120=3@0,0+0,0|2135=3@0,0+0,0|2112=6@0,0+517,0|2113=7@0,0+756,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr3	dflt		aee abe aad abc acd aa7 a81 200c			2149=0@0,0+550,0|2122=0@0,0+245,0|2109=2@0,0+800,0|2120=2@-317,75+0,0|2135=2@-10,21+0,0|2104=5@0,0+600,0|2=5@0,0+0,0|2069=5@-3,31+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr3	dflt	aalt,lnum,ss03	aa4 ac2 abe			2101=0@0,0+663,0|2126=0@-22,-19+0,0|2122=0@0,0+245,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr3	dflt	hlig,pnum,rphf	aa3 acc ac2 ac1 ac2 ac4			2100=0@0,0+872,0|2134=0@0,0+257,0|2126=0@-273,-112+0,0|2125=0@-246,-107+0,0|2126=0@-273,-112+0,0|2128=0@-253,-103+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gjr3	dflt	pres,init=3	ae1 a83 ab0 acd ab9 1cd0			2138=0@0,0+841,0|2071=0@0,0+287,0|2119=2@0,0+711,0|10265=2@0,0+0,0|0=2@0,0+600,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gujr	dflt		a97 acd 200d aa1 ac3 aea ac3 ab0 ae2 acd 200d ab0			10172=0@0,0+479,0|2=0@0,0+0,0|2098=3@0,0+549,0|2127=3@-85,-13+0,0|2145=5@0,0+620,0|2127=5@0,0+0,0|2112=7@0,0+517,0|2139=7@0,0+0,0|2135=7@25,37+0,0|2=7@0,0+0,0|2112=11@0,0+517,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gujr	dflt		aa7 abc			2104=0@0,0+600,0|2120=0@-257,22+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gujr	dflt		ab0 a93			2112=0@0,0+517,0|2084=1@0,0+1272,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gujr	dflt	c2sc	ab0 acd aee abc			2112=0@0,0+517,0|2135=0@0,0+0,0|2149=2@0,0+550,0|2120=2@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gujr	dflt	mark=3	aa5 acd a98 acd aa3 abc acd a98 ac0			10180=0@0,0+524,0|10173=2@0,0+442,0|2100=4@0,0+872,0|2120=4@-499,-45+0,0|2135=4@-13,-68+0,0|2089=7@0,0+653,0|2124=7@0,0+286,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	gujr	dflt	ss02=3	aab acb aea ae3 abf abe a83			2107=0@0,0+714,0|2133=0@0,0+250,0|2123=2@0,0+226,0|2145=2@0,0+620,0|2140=2@0,0+0,0|2122=2@0,0+245,0|2071=2@0,0+287,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gjr2	dflt		a86 abc acd ab0 aab			2075=0@0,0+1272,0|2122=0@0,0+0,0|2137=0@0,0+0,0|2114=3@0,0+517,0|2109=4@0,0+714,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gjr2	dflt		ab7 a83 ab0 acd aac abc			2119=0@0,0+559,0|2073=0@0,0+287,0|2110=2@0,0+803,0|2122=2@-439,50+0,0|10266=2@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gjr3	dflt		acd 1cda ab6 aa7			4948=0@0,0+791,0|2137=0@0,0+0,0|0=0@0,0+600,0|2118=2@0,0+771,0|2106=3@0,0+600,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gjr3	dflt		ae0 acd 200d ab0 ab0 acd a9d a82 ab0 acd 200d 200c			2139=0@0,0+1071,0|2137=0@0,0+0,0|4=0@0,0+0,0|2114=3@0,0+517,0|2096=4@0,0+954,0|10266=4@0,0+0,0|2072=4@0,0+0,0|10268=8@0,0+0,0|4=8@0,0+0,0|4=11@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gujr	dflt		a91 acb a83 ab0 acd ab0 abc aa2 abc acd a9e a83			2085=0@0,0+1272,0|2135=0@0,0+250,0|2073=0@0,0+287,0|2114=3@0,0+517,0|2122=3@-244,15+0,0|10266=3@0,0+0,0|2101=7@0,0+497,0|2122=7@-124,-45+0,0|2137=7@-93,29+0,0|2097=10@0,0+834,0|2073=10@0,0+287,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gujr	dflt		a9c 1cda			2095=0@0,0+946,0|0=0@0,0+600,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gujr	dflt	blws	ab0 acd ab0			2114=0@0,0+517,0|10266=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	gujr	dflt	smcp	ab5 ae2 a8a ae3 acb acd ab0 ac4			2117=0@0,0+623,0|2141=0@0,0+0,0|2079=2@0,0+1034,0|2142=2@0,0+0,0|2135=2@0,0+250,0|2137=2@-268,45+0,0|2114=6@0,0+517,0|2130=6@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory2	dflt		b30 b2f b3c b4d b32 b4d b1a b4d b30 b48			2194=0@0,0+758,0|2193=1@0,0+808,0|2202=1@-207,-1+0,0|2215=1@25,0+0,0|2195=4@0,0+870,0|2215=4@-149,0+0,0|2173=6@0,0+711,0|2215=6@20,0+0,0|2211=8@0,0+501,0|2194=8@0,0+758,0|2216=8@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory2	dflt		b30 b4d b30 b4d 200c			2194=0@0,0+758,0|2215=0@-143,0+0,0|2=0@0,0+0,0|10169=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory2	dflt		b37 b32			2199=0@0,0+738,0|2195=1@0,0+870,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory2	dflt		b6f b4d b1b b03			2234=0@0,0+497,0|2215=0@0,0+0,0|2174=2@0,0+634,0|2155=2@0,0+389,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory2	dflt	akhn	b2a b43 1cd0 b0f b3c			2188=0@0,0+748,0|2209=0@-11,0+0,0|0=0@0,0+600,0|2164=3@0,0+703,0|2202=3@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory3	dflt		b30 b4d 200d b4c b30 b01 b1c			2211=0@0,0+501,0|4946=0@0,0+791,0|2194=0@0,0+758,0|2215=0@-143,0+0,0|2=0@0,0+0,0|2217=0@0,0+201,0|2194=4@0,0+758,0|2153=4@0,0+0,0|2175=6@0,0+691,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory3	dflt		b30 b4d b24 b4d 200c b36 b4b b44 b56			2183=0@0,0+713,0|2215=0@36,0+0,0|2=0@0,0+0,0|10169=0@0,0+0,0|2211=5@0,0+501,0|2198=5@0,0+744,0|2216=5@0,0+0,0|2210=5@0,0+0,0|2204=5@0,0+228,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory3	dflt		b30 b4d b28 b4d b30 b63 b62 b30			10161=0@0,0+542,0|10169=0@0,0+0,0|2194=4@0,0+758,0|2224=4@0,0+0,0|2223=4@0,0+0,0|2194=7@0,0+758,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory3	dflt	-haln,subs=3	b30 1cda b4d b36 b4d			2194=0@0,0+758,0|2215=0@-143,0+0,0|0=0@0,0+600,0|2198=3@0,0+744,0|2215=3@6,1+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	ory3	dflt	locl,kern,ss02	b30 b4d b44			4946=0@0,0+791,0|2194=0@0,0+758,0|2215=0@-143,0+0,0|10314=0@0,0+344,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	orya	dflt		b30 b21 b4d b20 b4d 200c b5f b19 b4d b39 b4d b30			2194=0@0,0+758,0|2180=1@0,0+741,0|2215=1@39,0+0,0|2179=3@0,0+667,0|2215=3@2,0+0,0|2=5@0,0+0,0|2220=6@0,0+825,0|2172=7@0,0+828,0|2215=7@-61,0+0,0|2201=9@0,0+583,0|2215=9@-23,-51+0,0|2194=11@0,0+758,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	orya	dflt		b30 b41 2d b30 b30 200d b26 200c			2194=0@0,0+758,0|2207=0@23,0+0,0|15=2@0,0+333,0|2194=3@0,0+758,0|2194=4@0,0+758,0|2=4@0,0+0,0|2185=6@0,0+688,0|2=7@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	orya	dflt		b30 b4d b66 b43 b02 b30 b4d b32 b4d b25			2194=0@0,0+758,0|2215=0@-143,0+0,0|2225=2@0,0+724,0|2209=2@0,0+0,0|2154=2@0,0+257,0|2195=5@0,0+870,0|2215=5@-149,0+0,0|10169=5@0,0+0,0|2184=9@0,0+748,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	rtl	ory2	dflt	ss04=3	b30 b3c b48			2211=0@0,0+501,0|2194=0@0,0+758,0|2202=0@-266,-1+0,0|2216=0@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ttb	ory3	dflt		b25 b4d b1b b4d b30 b02			2184=0@0,0+0,-1000|2215=0@767,1000+0,-1000|2174=2@0,0+0,-1000|2215=2@667,1000+0,-1000|2194=4@0,0+0,-1000|2154=4@0,0+0,-1000
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory2	dflt		b16 b4d b24			2171=0@0,0+748,0|2217=0@-2,0+0,0|2185=2@0,0+713,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory2	dflt		b1a b3c b20 b4b b3f b3f b43 b03			2175=0@0,0+711,0|2204=0@-192,-1+0,0|2213=2@0,0+501,0|2181=2@0,0+667,0|2207=2@19,-20+0,0|2207=2@19,-20+0,0|2211=2@-210,0+0,0|2206=2@0,0+228,0|2157=2@0,0+389,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory2	dflt		b1b b4d 951 b16			2176=0@0,0+634,0|2217=0@33,0+0,0|1854=0@0,0+0,0|2171=3@0,0+748,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory2	dflt		b66 b3c b47 b3f b57 b01			2213=0@0,0+501,0|2227=0@0,0+724,0|2204=0@0,0+0,0|10165=0@0,0+0,0|2219=0@0,0+201,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory2	dflt	blwm,pstf,calt	b37 b56 200c 200c b43 b4d			2201=0@0,0+738,0|2218=0@0,0+0,0|4=2@0,0+0,0|4=3@0,0+0,0|2211=3@0,0+0,0|2217=3@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory2	dflt	pstf=3,liga,mark	b30 b0c			2196=0@0,0+758,0|2165=1@0,0+600,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	ory3	dflt		b1d b19			2178=0@0,0+679,0|2174=1@0,0+828,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	orya	dflt		b1d b39 b41			2178=0@0,0+679,0|2203=1@0,0+583,0|10317=1@10,54+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	orya	dflt		b30 b36 b4d b30 b4d b30 b4d b24			2196=0@0,0+758,0|2200=1@0,0+744,0|2217=1@6,1+0,0|2196=3@0,0+758,0|2217=3@-143,0+0,0|2196=5@0,0+758,0|2217=5@-143,0+0,0|2185=7@0,0+713,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tml2	dflt		be9 bca			2285=0@0,0+690,0|2297=0@0,0+673,0|2280=0@0,0+452,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tml3	dflt		b88 bcd bb6 bcd b95 b95 bcd bae bcd 200d			2248=0@0,0+591,0|2291=0@0,0+0,0|2276=2@0,0+794,0|2291=2@0,0+0,0|2257=4@0,0+686,0|2257=5@0,0+686,0|2291=5@0,0+0,0|2268=7@0,0+634,0|2291=7@0,0+0,0|2=7@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-Bold.otf	0	ltr	taml	dflt		bb2 bcd bc2 bb0 300 bbf bb0 bae			320=0@0,0+1020,0|339=0@-515,1+0,0|403=0@0,0+660,0|332=0@0,0+0,0|318=3@0,0+645,0|0=3@0,0+756,0|403=3@0,0+660,0|329=3@0,0+292,0|318=6@0,0+645,0|316=7@0,0+927,0
+opentype/public/hindmadurai/HindMadurai-Bold.otf	0	ltr	tml2	dflt		b9a bc2 bc8 bd7 200d bbf bc8 bb4 bb4 ba3 bca			335=0@0,0+1274,0|335=0@0,0+1274,0|483=0@0,0+1414,0|341=0@0,0+1062,0|1=0@0,0+0,0|329=0@0,0+292,0|322=7@0,0+927,0|322=8@0,0+927,0|333=9@0,0+845,0|311=9@0,0+1683,0|328=9@0,0+645,0
+opentype/public/hindmadurai/HindMadurai-Bold.otf	0	ltr	tml3	dflt		b9c bc6 b82			333=0@0,0+845,0|308=0@0,0+920,0|291=0@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-Bold.otf	0	ltr	tml3	dflt	psts,ss01,abvm	bb9 bd7 bb0 bcd b99 bcd b9e			327=0@0,0+1617,0|341=0@0,0+1062,0|513=2@0,0+645,0|339=2@0,0+0,0|306=4@0,0+1092,0|339=4@-546,1+0,0|309=6@0,0+1289,0
+opentype/public/hindmadurai/HindMadurai-Light.otf	0	ltr	taml	dflt		bb1 bb0 bcd bb1 bc6 bd7			319=0@0,0+824,0|318=1@0,0+565,0|339=1@-245,0+0,0|333=3@0,0+775,0|319=3@0,0+824,0|341=3@0,0+996,0
+opentype/public/hindmadurai/HindMadurai-Light.otf	0	ltr	tml2	dflt		bb0 bc6 bc6 bc1 1cd0 bb0 bc1			333=0@0,0+775,0|333=0@0,0+775,0|468=0@0,0+1145,0|0=0@0,0+750,0|468=5@0,0+1145,0
+opentype/public/hindmadurai/HindMadurai-Light.otf	0	ltr	tml2	dflt		bed bcd bb0 bcd bb0 be8 bc7 bc2			349=0@0,0+712,0|339=0@0,0+0,0|318=2@0,0+565,0|339=2@-245,0+0,0|318=4@0,0+565,0|334=5@0,0+645,0|344=5@0,0+867,0|332=5@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-Light.otf	0	ltr	tml3	dflt		bb0 bb4			318=0@0,0+565,0|322=1@0,0+886,0
+opentype/public/hindmadurai/HindMadurai-Light.otf	0	ltr	tml3	dflt		bb0 bcd b92 bc6 bca bc2 b82 bb4			318=0@0,0+565,0|339=0@-245,0+0,0|333=2@0,0+775,0|333=2@0,0+775,0|302=2@0,0+887,0|328=2@0,0+565,0|332=2@0,0+0,0|291=2@0,0+0,0|322=7@0,0+886,0
+opentype/public/hindmadurai/HindMadurai-Light.otf	0	ltr	tml3	dflt		bb0 bcd bb0 bd0 bcb bb3 b82			318=0@0,0+565,0|339=0@-245,0+0,0|318=2@0,0+565,0|340=3@0,0+1058,0|334=3@0,0+645,0|403=3@0,0+660,0|328=3@0,0+565,0|321=5@0,0+996,0|291=5@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-Medium.otf	0	ltr	taml	dflt		bb0 bcd 200c b82			318=0@0,0+600,0|339=0@-265,1+0,0|1=2@0,0+0,0|291=2@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-Regular.otf	0	ltr	tml2	dflt		b9f b95 bbe bbf bc6 b82			310=0@0,0+790,0|333=1@0,0+790,0|305=1@0,0+768,0|328=1@0,0+582,0|329=1@0,0+257,0|291=1@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-Regular.otf	0	ltr	tml2	dflt		bb5 bb0			323=0@0,0+992,0|318=1@0,0+582,0
+opentype/public/hindmadurai/HindMadurai-Regular.otf	0	ltr	tml2	dflt		bcd baf b9e bcd 200c			403=0@0,0+660,0|339=0@0,0+0,0|317=1@0,0+940,0|309=2@0,0+1213,0|339=2@-634,0+0,0|1=4@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-SemiBold.otf	0	ltr	tml2	dflt		b99 bcd bb0 bcd 200c b9f bcd			306=0@0,0+1070,0|339=0@-535,1+0,0|318=2@0,0+621,0|339=2@-276,1+0,0|1=4@0,0+0,0|310=5@0,0+810,0|339=5@-374,1+0,0
+opentype/public/hindmadurai/HindMadurai-SemiBold.otf	0	ltr	tml3	dflt		bb0 bcd 1cd0 200d 200c bd7 bb0 bcd be7 b9e bc2 b82			318=0@0,0+621,0|339=0@-276,1+0,0|0=0@0,0+754,0|403=0@0,0+660,0|1=0@0,0+0,0|1=4@0,0+0,0|341=4@0,0+1042,0|318=6@0,0+621,0|339=6@-276,1+0,0|343=8@0,0+818,0|484=9@0,0+1693,0|291=9@0,0+0,0
+opentype/public/hindmadurai/HindMadurai-SemiBold.otf	0	ltr	tml3	dflt	hlig=3,dlig=3	b88 bbf b82			296=0@0,0+774,0|329=0@0,0+279,0|291=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tml2	dflt		bb6 bb0 b82			2278=0@0,0+794,0|2272=1@0,0+452,0|2245=1@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tml3	dflt		bb0 bcd bb4 bc8 b82 b82 be9			2272=0@0,0+452,0|2293=0@0,0+0,0|2289=2@0,0+848,0|2276=2@0,0+655,0|2245=2@0,0+0,0|2245=2@0,0+0,0|2299=6@0,0+673,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tml3	dflt		bb0 bcd bcb bc6 bbf ba3			4948=0@0,0+791,0|2287=0@0,0+690,0|2288=0@0,0+500,0|2272=0@0,0+452,0|2293=0@0,0+0,0|2282=0@0,0+452,0|2283=0@0,0+176,0|2265=5@0,0+1230,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tml3	dflt	kern	bb5 bc8 200c bd7 b82			2289=0@0,0+848,0|4=0@0,0+0,0|2277=0@0,0+770,0|2295=2@0,0+844,0|2245=2@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	rtl	tml3	dflt		bcd 200c ba9 bcd bae b87 bcd b9c bc1 bc1			2262=7@0,0+700,0|2285=7@0,0+404,0|2285=7@0,0+404,0|2249=5@0,0+848,0|2293=5@0,0+0,0|2270=4@0,0+634,0|2268=2@0,0+911,0|2293=2@0,0+0,0|4=1@0,0+0,0|4948=0@0,0+791,0|2293=0@0,0+0,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt		a902 a91a			3742=0@0,0+600,0|3766=1@0,0+600,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt		a90d a915 a914 a92a			3753=0@0,0+600,0|3761=1@0,0+600,0|3760=2@0,0+600,0|3782=2@0,0+0,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt		a912 a92b			3758=0@0,0+600,0|3783=0@0,0+0,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt		a913 a929 a90c			3759=0@0,0+600,0|3781=0@0,0+0,0|3752=2@0,0+600,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt		a91d a901 a92f a919 a927 a91d a903 a90a a929 a92a a92a			3769=0@0,0+600,0|3741=1@0,0+600,0|3787=2@0,0+600,0|3765=3@0,0+600,0|3779=3@0,0+0,0|3769=5@0,0+600,0|3743=6@0,0+600,0|3750=7@0,0+600,0|3781=7@0,0+0,0|3782=7@0,0+0,0|3782=7@0,0+0,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt		a92f a92a a906 a918 a90a a915			3787=0@0,0+600,0|3782=0@0,0+0,0|3746=2@0,0+600,0|3764=3@0,0+600,0|3750=4@0,0+600,0|3761=5@0,0+600,0
+opentype/public/gnu-freefont/FreeMono.otf	0	ltr	kali	dflt	-init,ccmp=2	a908 a910 a91b a911 a92c a910 a910 a92a			3748=0@0,0+600,0|3756=1@0,0+600,0|3767=2@0,0+600,0|3757=3@0,0+600,0|3784=3@0,0+0,0|3756=5@0,0+600,0|3756=6@0,0+600,0|3782=6@0,0+0,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a906 200d			3748=0@0,0+600,0|3=0@0,0+0,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a90a a91c a91c			3752=0@0,0+600,0|3770=1@0,0+600,0|3770=2@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a918 a912 a908 a92a a92f			3766=0@0,0+600,0|3760=1@0,0+600,0|3750=2@0,0+600,0|3784=2@0,0+600,0|3789=4@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a918 a927 a913			3766=0@0,0+600,0|3781=0@0,0+600,0|3761=2@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a918 a929 a92b			3766=0@0,0+600,0|3783=0@0,0+600,0|3785=0@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a91b a926 a929			3769=0@0,0+600,0|3780=0@0,0+600,0|3783=0@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a91f a908			3773=0@0,0+600,0|3750=1@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a921 a90c a929 a900			3775=0@0,0+600,0|3754=1@0,0+600,0|3783=1@0,0+600,0|3742=3@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a921 a910			3775=0@0,0+600,0|3758=1@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a921 a924 a917 a913 a926 a92a			3775=0@0,0+600,0|3778=1@0,0+600,0|3765=2@0,0+600,0|3761=3@0,0+600,0|3780=3@0,0+600,0|3784=3@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a92f a912 a927 a92f			3789=0@0,0+600,0|3760=1@0,0+600,0|3781=1@0,0+600,0|3789=3@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a92f a92c			3789=0@0,0+600,0|3786=0@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt		a92f a92c a910 a929 a919 a910 a911 a929 a92f a92a			3789=0@0,0+600,0|3786=0@0,0+600,0|3758=2@0,0+600,0|3783=2@0,0+600,0|3767=4@0,0+600,0|3758=5@0,0+600,0|3759=6@0,0+600,0|3783=6@0,0+600,0|3789=8@0,0+600,0|3784=8@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt	-rlig	a924 a916 1cda a904			3778=0@0,0+600,0|3764=1@0,0+600,0|0=1@0,0+600,0|3746=3@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt	fina,liga,-medi	a90a a90b a928 a92a a909 a908 a92b			3752=0@0,0+600,0|3753=1@0,0+600,0|3782=1@0,0+600,0|3784=1@0,0+600,0|3751=4@0,0+600,0|3750=5@0,0+600,0|3785=5@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt	rlig=2	a90a a928			3752=0@0,0+600,0|3782=0@0,0+600,0
+truetype/public/gnu-freefont/FreeMono.ttf	0	ltr	kali	dflt	zero	a920 25cc a929 a91a			3774=0@0,0+600,0|3242=1@0,0+600,0|3783=1@0,0+600,0|3768=3@0,0+600,0
+opentype/public/gnu-freefont/FreeSans.otf	0	ltr	tfng	dflt	-mark,rphf=2	2d30 2d6f 2d62			4033=0@0,0+352,0|4089=1@0,0+442,0|4083=2@0,0+541,0
+opentype/public/gnu-freefont/FreeSansBoldOblique.otf	0	ltr	tfng	dflt		2d5a 2d34 2d32 2d44 2d3b 2d3d			2286=0@0,0+872,0|2248=1@0,0+720,0|2246=2@0,0+872,0|2264=3@0,0+696,0|2255=4@0,0+596,0|2257=5@0,0+742,0
+opentype/public/gnu-freefont/FreeSansBoldOblique.otf	0	ltr	tfng	dflt		2d63 2d32 2d65			2295=0@0,0+828,0|2246=1@0,0+872,0|2297=2@0,0+828,0
+truetype/public/gnu-freefont/FreeSansBold.ttf	0	ltr	tfng	dflt		2d56 2d3c 34f			2557=0@0,0+696,0|2531=1@0,0+698,0|3=1@0,0+0,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	ltr	tfng	dflt		2d30 2d34 2d7f 2d47			4834=0@0,0+1200,0|4838=1@0,0+1200,0|10002=1@0,0+0,0|4857=3@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tfng	dflt		2d37 2d37 2d67 2d48 2d70 2d7f 1cd0 2d3b 2d70 2d3a 200c			4840=0@0,0+1200,0|4840=1@0,0+1200,0|4888=2@0,0+1200,0|4857=3@0,0+1200,0|5792=4@0,0+1200,0|9997=4@0,0+0,0|0=4@0,0+1200,0|4844=7@0,0+1200,0|5792=8@0,0+1200,0|4843=9@0,0+1200,0|3=10@0,0+0,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tfng	dflt		2d7f 2d5d 2d7f 2d55 2d5b			9997=0@0,0+0,0|4878=1@0,0+1200,0|9997=1@0,0+0,0|4870=3@0,0+1200,0|4876=4@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tfng	dflt	numr	2d34 2d36 2d3a 2d7f 2d6f 2d30			4837=0@0,0+1200,0|4839=1@0,0+1200,0|4843=2@0,0+1200,0|9997=2@0,0+0,0|4889=4@0,0+1200,0|4833=5@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BoldItalic.ttf	0	ltr	tfng	dflt		2d36 2d3d 2d7f 2060 2d36 2d36 2d36			4839=0@0,0+1200,0|4846=1@0,0+1200,0|9997=1@0,0+0,0|3=3@0,0+0,0|4839=4@0,0+1200,0|4839=5@0,0+1200,0|4839=6@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BoldItalic.ttf	0	ltr	tfng	dflt		2d3c 2d70 2d7f 2d62 2d63 2d7f 2d48 2d7f 2d5d 2d64 2d58			4845=0@0,0+1200,0|5792=1@0,0+1200,0|9997=1@0,0+0,0|4883=3@0,0+1200,0|4884=4@0,0+1200,0|9997=4@0,0+0,0|4857=6@0,0+1200,0|9997=6@0,0+0,0|4878=8@0,0+1200,0|4885=9@0,0+1200,0|4873=10@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BoldItalic.ttf	0	ltr	tfng	dflt	sinf,ss05=2,ss02	2d6f 2d49 2d54 2d7f 2d51			4889=0@0,0+1200,0|4858=1@0,0+1200,0|4869=2@0,0+1200,0|9997=2@0,0+0,0|4866=4@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	tfng	dflt		2d3e 2d7f 2d61 2d7f 2d4e 2d7f 2d4b			4848=0@0,0+1200,0|10002=0@0,0+0,0|4883=2@0,0+1200,0|10002=2@0,0+0,0|4864=4@0,0+1200,0|10002=4@0,0+0,0|4861=6@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	tfng	dflt		2d70 2d53 2d7f 2d51			5793=0@0,0+1200,0|4869=1@0,0+1200,0|10002=1@0,0+0,0|4867=3@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	tfng	dflt		2d70 2d7f 2d7f 2d7f fe00 2d4e 2d35 2d45			5793=0@0,0+1200,0|10002=0@0,0+0,0|10002=0@0,0+0,0|10002=0@0,0+0,0|4864=5@0,0+1200,0|4839=6@0,0+1200,0|4855=7@0,0+1200,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	tfng	dflt	-ss20,ss20,ccmp=2	2d42 2d4e 2d70 2d7f 2d47 2d42			4852=0@0,0+1200,0|4864=1@0,0+1200,0|5793=2@0,0+1200,0|10002=2@0,0+0,0|4857=4@0,0+1200,0|4852=5@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tfng	dflt	ss17	2d41 2d7f 2d52 2d7f 2d4d 2d4c 2d4e 2d7f 2d63 2d7f 2d44			4850=0@0,0+1200,0|9997=0@0,0+0,0|4867=2@0,0+1200,0|9997=2@0,0+0,0|4862=4@0,0+1200,0|4861=5@0,0+1200,0|4863=6@0,0+1200,0|9997=6@0,0+0,0|4884=8@0,0+1200,0|9997=8@0,0+0,0|4853=10@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tfng	dflt	zero=2	2d44 2d34			4853=0@0,0+1200,0|4837=1@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Medium.ttf	0	ttb	tfng	dflt		2d66 2d70 2d7f 2d51 2d3e			4888=0@0,0+0,-2350|5793=1@0,0+0,-2350|10002=1@0,0+0,0|4867=3@0,0+0,-2350|4848=4@0,0+0,-2350
+truetype/public/juliamono/JuliaMono-MediumItalic.ttf	0	ltr	tfng	dflt	mark,ss03	2d5f 2d7f			4880=0@0,0+1200,0|9997=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-RegularItalic.ttf	0	ltr	tfng	dflt		2d36 2d7f 2d32 2d7f 2d31			4839=0@0,0+1200,0|9997=0@0,0+0,0|4835=2@0,0+1200,0|9997=2@0,0+0,0|4834=4@0,0+1200,0
+truetype/public/juliamono/JuliaMono-RegularItalic.ttf	0	ltr	tfng	dflt		2d70 2d7f 2d4d			5792=0@0,0+1200,0|9997=0@0,0+0,0|4862=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-RegularItalic.ttf	0	ltr	tfng	dflt	calt,ccmp=2,blwm=3	2d52 2d7f 2d3f 2d46 2d46 2d4b 2d7f 2d5b			4867=0@0,0+1200,0|9997=0@0,0+0,0|4848=2@0,0+1200,0|4855=3@0,0+1200,0|4855=4@0,0+1200,0|4860=5@0,0+1200,0|9997=5@0,0+0,0|4876=7@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBold.ttf	0	ltr	tfng	dflt		2d4f 2d7f 2d58			4865=0@0,0+1200,0|10002=0@0,0+0,0|4874=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBold.ttf	0	ltr	tfng	dflt		2d70 2d5e 2d36 2d7f 2d3f 2d7f 2d56			5793=0@0,0+1200,0|4880=1@0,0+1200,0|4840=2@0,0+1200,0|10002=2@0,0+0,0|4849=4@0,0+1200,0|10002=4@0,0+0,0|4872=6@0,0+1200,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt		1a0c 1a19 1a17 1a14			10509=0@0,0+1335,0|3174=0@0,0+0,0|3171=3@0,0+709,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt		1a11 1a19 1a19 1a09 1a11 1a19			3176=0@0,0+534,0|10514=0@0,0+1038,0|3160=3@0,0+905,0|10514=4@0,0+1038,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt		1a1f 1a0c 1a10 1a02 1a19			3180=0@0,0+500,0|3163=1@0,0+1000,0|3167=2@0,0+1177,0|10499=3@0,0+1062,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt	-sups,vatu	1a0d 1a19 1a19 1a19 1a1a 1a0b 1a0b 1a16 1a03			3176=0@0,0+534,0|3176=0@0,0+534,0|10510=0@0,0+1203,0|3177=0@0,0+690,0|3162=5@0,0+961,0|3162=6@0,0+961,0|3173=7@0,0+1075,0|3154=8@0,0+859,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt	abvm,calt,mark	1a01 1a18 1a00 1a0a 1a03 2d 1a1b 1a1a 1a1a 200c 1a1e 1a18			3152=0@0,0+958,0|3175=0@0,0+0,0|3151=2@0,0+820,0|3161=3@0,0+838,0|3154=4@0,0+859,0|15=5@0,0+333,0|3178=5@0,0+0,0|3177=5@0,0+690,0|3177=5@0,0+690,0|2=9@0,0+0,0|3179=10@0,0+697,0|3175=10@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt	hist,hist,rphf	1a17 1a18 1a03 1a07 1a04 1a1a			4946=0@0,0+791,0|3175=0@0,0+0,0|3174=0@0,0+0,0|3154=2@0,0+859,0|3158=3@0,0+940,0|3155=4@0,0+958,0|3177=4@0,0+690,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt	ss03,kern,-lnum	1a0e 1a07 1a07 1a03 1a00 1a0d 1a07 1a1a 1a0b			3165=0@0,0+1189,0|3158=1@0,0+940,0|3158=2@0,0+940,0|3154=3@0,0+859,0|3151=4@0,0+820,0|3164=5@0,0+880,0|3158=6@0,0+940,0|3177=6@0,0+690,0|3162=8@0,0+961,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	bugi	dflt	subs	1a0a 1a02 1a0d 1a14 1a0d 1a12 1a19			3161=0@0,0+838,0|3153=1@0,0+758,0|3164=2@0,0+880,0|3171=3@0,0+709,0|3164=4@0,0+880,0|10515=5@0,0+1563,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	rtl	bugi	dflt	dist,mark,psts=3	1a03 1a07 1a19 1a1a 1a0c 1a1a 1a1a 200c 1a00 1a10			3167=9@0,0+1177,0|3151=8@0,0+820,0|2=7@0,0+0,0|3163=4@0,0+1000,0|3177=4@0,0+690,0|3177=4@0,0+690,0|10504=1@0,0+1248,0|3177=1@0,0+690,0|3154=0@0,0+859,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a05 fe00 1a07 1a17 1a18 1a1a 1a1a 1a08			3158=0@0,0+727,0|3160=2@0,0+940,0|3177=2@0,0+0,0|3176=2@0,0+0,0|3179=2@0,0+690,0|3179=2@0,0+690,0|3161=7@0,0+850,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a07 1a11 1a16 1a1f 1a19 1a19			3160=0@0,0+940,0|3170=1@0,0+757,0|3175=2@0,0+1075,0|3178=3@0,0+534,0|3178=3@0,0+534,0|3182=3@0,0+500,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a0a 1a00			3163=0@0,0+838,0|3153=1@0,0+820,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a0a 1a00			3163=0@0,0+838,0|3153=1@0,0+820,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a0a 1a1a 1a1a 1a0c 1a1e 1a19			3163=0@0,0+838,0|3179=0@0,0+690,0|3179=0@0,0+690,0|3165=3@0,0+1000,0|3178=4@0,0+534,0|3181=4@0,0+697,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a0d 1a02 1a19 1a1a 200c 1a16 1a19 1a19 1a1a			3166=0@0,0+880,0|10500=1@0,0+1062,0|3179=1@0,0+690,0|4=4@0,0+0,0|3178=5@0,0+534,0|10520=5@0,0+1386,0|3179=5@0,0+690,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a12 1a09 1a18 1a09 1a1b 1a1b 1a1e 1a05 1a13 1a04 1a17			3171=0@0,0+1246,0|3162=1@0,0+905,0|3177=1@0,0+0,0|3162=3@0,0+905,0|3180=3@0,0+0,0|3180=3@0,0+0,0|3181=6@0,0+697,0|3158=7@0,0+727,0|3172=8@0,0+1192,0|3157=9@0,0+958,0|3176=9@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a1e 1a0f 1a0e 1a0f			3181=0@0,0+697,0|3168=1@0,0+1246,0|3167=2@0,0+1189,0|3168=3@0,0+1246,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a1e 1a17 1a14 1a1b 200c			3181=0@0,0+697,0|3176=0@0,0+0,0|3173=2@0,0+709,0|3180=2@0,0+0,0|4=4@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a1e 1a19 1a17 1a0d 1a0f 1a07 32 1a17 1a1b			3178=0@0,0+534,0|3181=0@0,0+697,0|3176=0@0,0+0,0|3166=3@0,0+880,0|3168=4@0,0+1246,0|3160=5@0,0+940,0|22=6@0,0+500,0|3176=6@0,0+0,0|3180=6@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt		1a1e 1a1e 1a09			3181=0@0,0+697,0|3181=1@0,0+697,0|3162=2@0,0+905,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt	-lnum	1a04 1a02 1a19 1a03 1a0b 1a1a 1a1a			3157=0@0,0+958,0|10500=1@0,0+1062,0|3156=3@0,0+859,0|3164=4@0,0+961,0|3179=4@0,0+690,0|3179=4@0,0+690,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt	blwf	1a05 1a1a			3158=0@0,0+727,0|3179=0@0,0+690,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt	calt,-haln,kern	1a0b 1a09			3164=0@0,0+961,0|3162=1@0,0+905,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	bugi	dflt	calt=3,frac,kern	1a15 1a0f 1a05 1a05 1a1a			3174=0@0,0+1192,0|3168=1@0,0+1246,0|3158=2@0,0+727,0|3158=3@0,0+727,0|3179=3@0,0+690,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt		1720 1732 1734 1726 1728 1734 172f 1722			3093=0@0,0+502,0|3111=0@0,0+0,0|3113=0@0,0+0,0|3099=3@0,0+502,0|3101=4@0,0+500,0|3113=4@0,0+0,0|3108=6@0,0+796,0|3095=7@0,0+500,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt		1723 1725 1724 1732 1733			3096=0@0,0+498,0|3098=1@0,0+502,0|3097=2@0,0+500,0|3111=2@-8,38+0,0|3112=2@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt		1725 1734 1734 1734 1726 172f 1724 172d 1734 1725 1732 1733			3098=0@0,0+502,0|3113=0@0,0+0,0|3113=0@0,0+0,0|3113=0@0,0+0,0|3099=4@0,0+502,0|3108=5@0,0+796,0|3097=6@0,0+500,0|3106=7@0,0+500,0|3113=7@0,0+0,0|10487=9@0,0+502,0|3112=9@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt		1726 1721 1723			3099=0@0,0+502,0|3094=1@0,0+502,0|3096=2@0,0+498,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt		172d 1720 1732 1733 1722 1733 1730			3106=0@0,0+500,0|3093=1@0,0+502,0|3111=1@0,0+0,0|3112=1@0,0+0,0|3095=4@0,0+500,0|3112=4@0,0+0,0|3109=6@0,0+500,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt	 RQD=3,pres=3	172d 1729 1734 1734 172b 1720 1733 172e			3106=0@0,0+500,0|3102=1@0,0+503,0|3113=1@0,0+0,0|3113=1@0,0+0,0|3104=4@0,0+502,0|3093=5@0,0+502,0|3112=5@0,0+0,0|3107=7@0,0+500,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt	blwf=2	1733 1734 1728 172f 1725			4946=0@0,0+791,0|3112=0@0,0+0,0|3113=0@0,0+0,0|3101=2@0,0+500,0|3108=3@0,0+796,0|3098=4@0,0+502,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt	ss02=2,smcp,abvm=3	1724 1732 1733 172f 172a			3097=0@0,0+500,0|3111=0@-8,38+0,0|3112=0@0,0+0,0|3108=3@0,0+796,0|3103=4@0,0+502,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	hano	dflt	ss03=2, RQD=2,aalt	1722 1727 1728 1732 1728			3095=0@0,0+500,0|3100=1@0,0+502,0|3101=2@0,0+500,0|3111=2@21,38+0,0|3101=4@0,0+500,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ttb	hano	dflt	nukt, RQD,zero	1731 172a 1733 1724 172a 1727 1721 1734			3110=0@0,0+0,-1000|3103=1@0,0+0,-1000|3112=1@0,0+0,0|3097=3@0,0+0,-1000|3103=4@0,0+0,-1000|3100=5@0,0+0,-1000|3094=6@0,0+0,-1000|3113=6@0,0+0,-1000
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		1722 1732			3097=0@0,0+500,0|3113=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		1725 172f 172c 1720 172c 1730 1721 1720 1729 172e			3100=0@0,0+502,0|3110=1@0,0+796,0|3107=2@0,0+500,0|3095=3@0,0+502,0|3107=4@0,0+500,0|3111=5@0,0+500,0|3096=6@0,0+502,0|3095=7@0,0+502,0|3104=8@0,0+503,0|3109=9@0,0+500,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		1725 1732 1732 1734 172a 1729 1722 1728 1732 1733 1733			10488=0@0,0+502,0|3113=0@0,0+0,0|3115=0@0,0+0,0|3105=4@0,0+502,0|3104=5@0,0+503,0|3097=6@0,0+500,0|3103=7@0,0+500,0|3113=7@21,38+0,0|3114=7@62,6+0,0|3114=7@62,6+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		1728 1732 1734			3103=0@0,0+500,0|3113=0@21,38+0,0|3115=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		172b 1734			3106=0@0,0+502,0|3115=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		172c 1733 172a 1732 1733			3107=0@0,0+500,0|3114=0@62,9+0,0|3105=2@0,0+502,0|3113=2@-94,38+0,0|3114=2@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		172d 1725			3108=0@0,0+500,0|3100=1@0,0+502,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		172f 172e 1723 1722			3110=0@0,0+796,0|3109=1@0,0+500,0|3098=2@0,0+498,0|3097=3@0,0+500,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt		1730 1724			3111=0@0,0+500,0|3099=1@0,0+500,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt	-c2sc,aalt,tnum	1721 1732 1734			3096=0@0,0+502,0|3113=0@0,0+0,0|3115=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt	abvs,c2sc	1724 172b 1734			3099=0@0,0+500,0|3106=1@0,0+502,0|3115=1@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt	kern=3,onum,akhn=3	1725 1725 1721 1732 1732 200c			3100=0@0,0+502,0|3100=1@0,0+502,0|3096=2@0,0+502,0|3113=2@0,0+0,0|3113=2@0,0+0,0|4=5@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt	medi=3,ss01,tnum	172e 1728 1733			3109=0@0,0+500,0|3103=1@0,0+500,0|3114=1@62,6+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	hano	dflt	mkmk	1728 1732 1724 1732 1733 1733			3103=0@0,0+500,0|3113=0@21,38+0,0|3099=2@0,0+500,0|3113=2@-8,38+0,0|3114=2@0,0+0,0|3114=2@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt		d94 d93			2430=0@0,0+741,0|2429=1@0,0+1314,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt		d96 da6			2432=0@0,0+1170,0|2445=1@0,0+677,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt		da6 dda dd3 200c			2483=0@0,0+691,0|9655=0@0,0+677,0|4946=0@0,0+791,0|2479=0@0,0+0,0|2=3@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt		db0 dd6 db7 dd6 df2 dca d85 df3 ddf da6 db3			9604=0@0,0+741,0|9563=2@0,0+787,0|2490=2@0,0+680,0|2474=2@0,0+0,0|2415=6@0,0+616,0|2491=6@0,0+481,0|2489=6@0,0+461,0|2445=9@0,0+677,0|2457=10@0,0+444,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt		db6 ddc d8e dca da9 da3 ddb dd6 d88 dcf			2483=0@0,0+691,0|2460=0@0,0+715,0|2475=0@0,0+329,0|2424=2@0,0+1311,0|2474=2@0,0+0,0|2448=4@0,0+741,0|2485=5@0,0+1333,0|9690=5@0,0+1302,0|2418=8@0,0+907,0|2475=8@0,0+329,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt		db7 da7 dca da0 dca fe0f da9 dd2 db7 dd4 dd4			2461=0@0,0+787,0|9645=1@0,0+719,0|9701=3@0,0+719,0|9631=6@0,0+741,0|9562=8@0,0+787,0|2480=8@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	sinh	dflt	zero,blwf=2	dab dd2			9626=0@0,0+1123,0
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	ltr	sinh	dflt		d96 200d dde dd3 dd4 dd4 d82			2006=0@0,0+1292,0|1950=0@0,0+1180,0|1=0@0,0+0,0|3605=0@0,0+791,0|1997=0@0,0+0,0|1998=0@0,0+0,0|1998=0@0,0+0,0|1931=0@0,0+254,0
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	ltr	sinh	dflt		dca d87 dd4 d91 dca db7 dca db0 db0 ddd			3605=0@0,0+791,0|1992=0@0,0+0,0|1935=1@0,0+908,0|1998=1@0,0+0,0|1945=3@0,0+677,0|3605=3@0,0+791,0|1992=3@0,0+0,0|4215=5@0,0+856,0|1973=7@0,0+741,0|2004=8@0,0+1278,0|4256=8@0,0+741,0
+opentype/public/gnu-freefont/FreeSerifBold.otf	0	ltr	sinh	dflt		dd9 df3 d9b 200c			2001=0@0,0+691,0|3605=0@0,0+791,0|2009=0@0,0+481,0|1952=2@0,0+715,0|1=3@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	sinh	dflt		da1 dca 32 db9 dd9 dd4 dd6 db5			3550=0@0,0+673,0|3581=0@0,0+0,0|19=2@0,0+500,0|3570=3@0,0+653,0|3590=3@0,0+495,0|3587=3@0,0+0,0|3588=3@0,0+0,0|3566=7@0,0+636,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	sinh	dflt		db0 1cda dca d8b fe0f d82 da2 dd9 dcf dca 200c			3562=0@0,0+653,0|3581=0@0,0+0,0|0=0@0,0+500,0|3541=3@0,0+630,0|3536=3@0,0+355,0|3551=6@0,0+673,0|3590=6@0,0+495,0|3582=6@0,0+328,0|3581=6@0,0+0,0|1=10@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	sinh	dflt	kern	daa dd4 db8 dd9			3557=0@0,0+653,0|3587=0@0,0+0,0|3569=2@0,0+636,0|3590=2@0,0+495,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	sinh	dflt	kern,kern	d91 dca db6 dd2 dd6 dd8 dd1 db7			3542=0@0,0+636,0|3581=0@0,0+0,0|3567=2@0,0+653,0|3585=2@0,0+0,0|3588=2@0,0+0,0|3589=2@0,0+380,0|3584=2@0,0+319,0|3568=7@0,0+739,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	sinh	dflt	liga,kern,-liga	d9e dd3 da2 dd9 d85 dd6 d82 dc1 200c			3548=0@0,0+562,0|3586=0@0,0+0,0|3551=2@0,0+673,0|3590=2@0,0+495,0|3538=4@0,0+501,0|3588=4@0,0+0,0|3536=4@0,0+355,0|3575=7@0,0+739,0|1=8@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	sinh	dflt	liga,liga,-kern	dc2 dd9 ddf d9e			3576=0@0,0+673,0|3590=0@0,0+495,0|3591=0@0,0+492,0|3548=3@0,0+562,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	sinh	dflt		d88 db3 db5 dd4			2420=0@0,0+907,0|2459=1@0,0+444,0|9587=2@0,0+677,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ttb	sinh	dflt		dad d89 daf			2454=0@0,0+0,-1000|2421=1@0,0+0,-1000|2456=2@0,0+0,-1000
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	sinh	dflt		d94 dca dae dda df4 ddd dd3			1950=0@0,0+741,0|1994=0@0,0+0,0|2004=2@0,0+1062,0|1973=2@0,0+677,0|2006=4@0,0+1278,0|2012=4@0,0+948,0|1994=4@0,0+0,0|3607=4@0,0+791,0|1999=4@0,0+0,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	sinh	dflt		d9d dca d9a d96 dd4 dd6 d8f dca d90 dde df2			4368=0@0,0+719,0|1953=2@0,0+894,0|1952=3@0,0+1180,0|2000=3@0,0+0,0|2001=3@0,0+0,0|1945=6@0,0+1050,0|1994=6@0,0+0,0|2008=8@0,0+1292,0|1946=8@0,0+1477,0|2010=8@0,0+680,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	sinh	dflt		db4 dd6 db3 dd4 d82			4232=0@0,0+677,0|4223=2@0,0+454,0|1933=2@0,0+254,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	sinh	dflt		dc3 d9c			1990=0@0,0+719,0|1955=1@0,0+715,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	sinh	dflt		df4 d83 ddb ddb			2012=0@0,0+948,0|1934=0@0,0+254,0|2005=0@0,0+1333,0|2005=0@0,0+1333,0|3607=0@0,0+791,0
+truetype/public/gnu-freefont/FreeSerifBold.ttf	0	ltr	sinh	dflt	onum,sups	db7 dd1 d96 d83 df2			1981=0@0,0+787,0|1997=0@0,0+319,0|1952=2@0,0+1180,0|1934=2@0,0+254,0|3607=2@0,0+791,0|2010=2@0,0+680,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tale	dflt		195a fe00 1959			3126=0@0,0+702,0|3125=2@0,0+583,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tale	dflt		195d 1966 1953 1974 951			3129=0@0,0+554,0|3138=1@0,0+515,0|3119=2@0,0+678,0|3150=3@0,0+544,0|1852=3@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tale	dflt		196a 1967 1973 1965 20			3142=0@0,0+515,0|3139=1@0,0+210,0|3149=2@0,0+520,0|3137=3@0,0+515,0|2=4@0,0+250,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tale	dflt	abvm	195e 1970 1969 1953 1952 300			3130=0@0,0+710,0|3146=1@0,0+649,0|3141=2@0,0+515,0|3119=3@0,0+678,0|3118=4@0,0+531,0|705=4@0,0+0,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tale	dflt	blwm	195a 195a 1955 196d 1962 196d 200c 1973 34f 1962 195b 195a			3126=0@0,0+702,0|3126=1@0,0+702,0|3121=2@0,0+628,0|3145=3@0,0+705,0|3134=4@0,0+589,0|3145=5@0,0+705,0|2=6@0,0+0,0|3149=7@0,0+520,0|2=7@0,0+0,0|3134=9@0,0+589,0|3127=10@0,0+554,0|3126=11@0,0+702,0
+opentype/public/gnu-freefont/FreeSerif.otf	0	ltr	tale	dflt	init=2,calt=3	1960 300			3132=0@0,0+523,0|705=0@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		1953 196b 196a 34f			5652=0@0,0+678,0|5676=1@0,0+515,0|5675=2@0,0+515,0|1=2@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		1954 196b 1973 196c 196c fe0f			5653=0@0,0+682,0|5676=1@0,0+515,0|5682=2@0,0+520,0|5677=3@0,0+229,0|5677=4@0,0+229,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		1963 1958 1954 34f 1972			5668=0@0,0+272,0|5657=1@0,0+598,0|5653=2@0,0+682,0|1=2@0,0+0,0|5681=4@0,0+568,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		1966 195c			5671=0@0,0+515,0|5661=1@0,0+683,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		1969 fe00			5674=0@0,0+515,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		196c 1950 34f			5677=0@0,0+229,0|5649=1@0,0+537,0|1=1@0,0+0,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt		196d 1951 34f 1953 196b			5678=0@0,0+705,0|5650=1@0,0+537,0|1=1@0,0+0,0|5652=3@0,0+678,0|5676=4@0,0+515,0
+opentype/public/txfontsb/FreeSerifb.otf	0	ltr	tale	dflt	liga,-kern	1953 1969 195f			5652=0@0,0+678,0|5674=1@0,0+515,0|5664=2@0,0+695,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt		1953 1957 31 1961			3121=0@0,0+678,0|3125=1@0,0+721,0|21=2@0,0+500,0|3135=3@0,0+678,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt		1954 200d 1966 1952 200c			3122=0@0,0+682,0|4=0@0,0+0,0|3140=2@0,0+515,0|3120=3@0,0+531,0|4=4@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt		195f 195e 195f 1974 1953 300			3133=0@0,0+695,0|3132=1@0,0+710,0|3133=2@0,0+695,0|3152=3@0,0+544,0|3121=4@0,0+678,0|707=4@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt		1965 195b 196d 1952 1956 951			3139=0@0,0+515,0|3129=1@0,0+554,0|3147=2@0,0+705,0|3120=3@0,0+531,0|3124=4@0,0+732,0|1854=4@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt		196b 1967 fe0f			3145=0@0,0+515,0|3141=1@0,0+210,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt		1973 200d 195a 1971 1971 200c 1957 195e			3151=0@0,0+520,0|4=0@0,0+0,0|3128=2@0,0+702,0|3149=3@0,0+538,0|3149=4@0,0+538,0|4=5@0,0+0,0|3125=6@0,0+721,0|3132=7@0,0+710,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt	fina	1971 196c			3149=0@0,0+538,0|3146=1@0,0+229,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt	fina=2,onum	1961 200d			3135=0@0,0+678,0|4=0@0,0+0,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	ltr	tale	dflt	haln,onum	1966 1961 300 1973			3140=0@0,0+515,0|3135=1@0,0+678,0|707=1@0,0+0,0|3151=3@0,0+520,0
+truetype/public/gnu-freefont/FreeSerif.ttf	0	rtl	tale	dflt		196b 951 195a 195a 1960 1966 196c 196c 1966			3140=8@0,0+515,0|3146=7@0,0+229,0|3146=6@0,0+229,0|3140=5@0,0+515,0|3134=4@0,0+523,0|3128=3@0,0+702,0|3128=2@0,0+702,0|3145=0@0,0+515,0|1854=0@0,0+0,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7ca 7da 7cc 7f3 7ce 7d6 7ef			1555=5@212,373+0,0|5882=5@0,0+1408,0|5859=4@0,0+1415,0|1559=2@51,373+0,0|5853=2@0,0+1113,0|5895=1@0,0+1692,0|5848=0@0,0+702,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7cc 7cc 7ef			1555=1@52,373+0,0|5852=1@0,0+1113,0|5854=0@0,0+1113,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7d3 7df 7d1 7cf 7d0 7cd 7d1 7ed 7f8			1562=8@0,0+1415,0|1553=6@195,373+0,0|5867=6@0,0+1415,0|5856=5@0,0+1335,0|5865=4@0,0+1216,0|5862=3@0,0+1415,0|5868=2@0,0+1415,0|5910=1@0,0+1448,0|5875=0@0,0+1129,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7d8 7f1			1557=0@527,373+0,0|1535=0@0,0+2094,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7d9 7ed 7d8			5888=2@0,0+2094,0|1553=0@4,373+0,0|5893=0@0,0+1037,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7de 7e5 7ee 7cc			5852=3@0,0+1113,0|1554=1@132,373+0,0|5928=1@0,0+1284,0|5908=0@0,0+1284,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt		7e6 7f3 7d6 7d0			5864=3@0,0+1216,0|5883=2@0,0+1408,0|1559=0@83,373+0,0|5932=0@0,0+1176,0
+truetype/public/dejavu/DejaVuSans-Bold.ttf	0	rtl	nko 	dflt	init	7e6 7e4 7fa 7d2 7cc 7ed 7cd 7d6			5882=7@0,0+1408,0|5856=6@0,0+1335,0|1553=4@51,373+0,0|5853=4@0,0+1113,0|5871=3@0,0+1852,0|1564=2@0,0+850,0|5925=1@0,0+1284,0|5932=0@0,0+1176,0
+truetype/public/dejavu/DejaVuSans.ttf	0	rtl	nko 	dflt		7c4 7d0 7db 7db 7e3 7cf 7f3			1559=5@157,373+0,0|5935=5@0,0+1339,0|5996=4@0,0+1085,0|5972=3@0,0+1339,0|5972=2@0,0+1339,0|5940=1@0,0+1216,0|1515=0@0,0+1303,0
+truetype/public/dejavu/DejaVuSans.ttf	0	rtl	nko 	dflt		7df 7f5 7dc 7d6 7d2 7cb 7cb 7d8 7f2			1558=7@469,1+0,0|5962=7@0,0+1964,0|5924=6@0,0+1170,0|5924=5@0,0+1170,0|5945=4@0,0+1697,0|5957=3@0,0+1253,0|5976=2@0,0+1280,0|1561=1@0,0+642,0|1542=0@0,0+1483,0
+truetype/public/dejavu/DejaVuSans.ttf	0	rtl	nko 	dflt	liga=2	7c0 7c8 7e6			1549=2@0,0+1216,0|1519=1@0,0+1303,0|1511=0@0,0+1303,0
+truetype/public/dejavu/DejaVuSans.ttf	0	rtl	nko 	dflt	locl=3,fina	7f5 7ee 200c 7e7			6007=3@0,0+1216,0|3=2@0,0+0,0|1554=0@0,0+0,0|1561=0@0,0+642,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt		7ca 7e7 7f1			1557=1@75,373+0,0|5933=1@0,0+1058,0|5848=0@0,0+631,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt		7cc 7e6 200c 7c4 7d6 7ef			1555=4@190,373+0,0|1533=4@0,0+1267,0|1515=3@0,0+1282,0|3=2@0,0+0,0|5930=1@0,0+1058,0|5854=0@0,0+1001,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt		7dc 7e6 7e4 7e4			5924=3@0,0+1155,0|5925=2@0,0+1155,0|5931=1@0,0+1058,0|5902=0@0,0+1201,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt		7de 7de 7ee 200c			3=3@0,0+0,0|1554=1@154,373+0,0|5906=1@0,0+1155,0|5908=0@0,0+1155,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt		7e2 32 7d2 7c1 7e4 7d0 ad 7e3 7de 7fa 7cb			5849=10@0,0+1008,0|1564=9@0,0+765,0|5907=8@0,0+1155,0|5922=7@0,0+1155,0|3=6@0,0+0,0|5865=5@0,0+1094,0|5926=4@0,0+1155,0|1512=3@0,0+1282,0|1529=2@0,0+1666,0|21=1@0,0+1282,0|1545=0@0,0+1058,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt		7f4 7d0 7e0			5912=2@0,0+933,0|5866=1@0,0+1094,0|1560=0@0,0+700,0
+truetype/public/dejavu/DejaVuSansCondensed-Bold.ttf	0	rtl	nko 	dflt	kern	7d6 7cb 7df 7e5 7f1			1557=3@119,373+0,0|5927=3@0,0+1155,0|5910=2@0,0+1303,0|5850=1@0,0+1008,0|5884=0@0,0+1267,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	rtl	nko 	dflt		7cc 7cc 7e5 7de 7de			5980=4@0,0+976,0|5981=3@0,0+976,0|6002=2@0,0+963,0|5927=1@0,0+781,0|5928=0@0,0+781,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	rtl	nko 	dflt		7dc 7e4 7f2 7e6			6004=3@0,0+1094,0|1558=1@254,1+0,0|5999=1@0,0+976,0|5976=0@0,0+1152,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	rtl	nko 	dflt		7df 7c4 7eb 7e3 7f3			1559=3@254,373+0,0|1546=3@0,0+976,0|1551=1@0,0+0,0|1515=1@0,0+1172,0|1542=0@0,0+1334,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	rtl	nko 	dflt	locl,aalt=2	7c2 300 7d2 7ec 7e4 7d9 7cd			5929=6@0,0+1090,0|5966=5@0,0+871,0|5999=4@0,0+976,0|1552=2@-28,373+0,0|5946=2@0,0+1527,0|689=0@0,0+0,0|1513=0@0,0+1172,0
+truetype/public/dejavu/DejaVuSansCondensed.ttf	0	rtl	nko 	dflt	mkmk,init	7cc 7f2 7cb 7cf 7c8 7da			5970=5@0,0+1443,0|1519=4@0,0+1172,0|5935=3@0,0+1205,0|5924=2@0,0+1053,0|1558=0@-76,1+0,0|5928=0@0,0+781,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	ltr	tibt	dflt		fca 34f fcb fcc fcc			6651=0@0,0+1200,0|3=0@0,0+0,0|6652=2@0,0+1200,0|6653=3@0,0+1200,0|6653=4@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Black.ttf	0	ltr	tibt	dflt	case,cv04	fca fcb 300			6651=0@0,0+1200,0|6652=1@0,0+1200,0|10010=1@0,0+0,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tibt	dflt		fcb fca fcc 200d			6651=0@0,0+1200,0|6650=1@0,0+1200,0|6652=2@0,0+1200,0|3=2@0,0+0,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tibt	dflt		fcb fe00 fcc 200c 32 fcc			6651=0@0,0+1200,0|6652=2@0,0+1200,0|3=3@0,0+0,0|5280=4@0,0+1200,0|6652=5@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tibt	dflt		fcc 300 fcc			6652=0@0,0+1200,0|10005=0@0,0+0,0|6652=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BlackItalic.ttf	0	ltr	tibt	dflt	lnum	fcb fe0f fca			6651=0@0,0+1200,0|6650=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Bold.ttf	0	ltr	tibt	dflt	ss08	fcc fcb fcb			6653=0@0,0+1200,0|6652=1@0,0+1200,0|6652=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Bold.ttf	0	rtl	tibt	dflt		fcc fca fcc fe0f			6653=2@0,0+1200,0|6651=1@0,0+1200,0|6653=0@0,0+1200,0
+truetype/public/juliamono/JuliaMono-BoldItalic.ttf	0	ltr	tibt	dflt	cv07=2,rtlm	fca fcb fca 300			6650=0@0,0+1200,0|6651=1@0,0+1200,0|6650=2@0,0+1200,0|10005=2@0,0+0,0
+truetype/public/juliamono/JuliaMono-ExtraBold.ttf	0	ltr	tibt	dflt	rlig,ss13,ss15	fca fca 200d			6651=0@0,0+1200,0|6651=1@0,0+1200,0|3=1@0,0+0,0
+truetype/public/juliamono/JuliaMono-ExtraBoldItalic.ttf	0	ltr	tibt	dflt		fcc fcc fca fe00			6652=0@0,0+1200,0|6652=1@0,0+1200,0|6650=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Light.ttf	0	ltr	tibt	dflt		fca fca 200c fcb			6651=0@0,0+1200,0|6651=1@0,0+1200,0|3=2@0,0+0,0|6652=3@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tibt	dflt		fca 34f fca fcb a0 fcc fca fcb			6650=0@0,0+1200,0|3=0@0,0+0,0|6650=2@0,0+1200,0|6651=3@0,0+1200,0|5676=4@0,0+1200,0|6652=5@0,0+1200,0|6650=6@0,0+1200,0|6651=7@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tibt	dflt		fcb 200c			6651=0@0,0+1200,0|3=1@0,0+0,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tibt	dflt		fcb 200d			6651=0@0,0+1200,0|3=0@0,0+0,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tibt	dflt	fina,-rtlm	200c 34f fcc			3=0@0,0+0,0|3=0@0,0+0,0|6652=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tibt	dflt	frac	fcc fcb fcb fe0f			6652=0@0,0+1200,0|6651=1@0,0+1200,0|6651=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-LightItalic.ttf	0	ltr	tibt	dflt	mkmk=3	fca fcb 300			6650=0@0,0+1200,0|6651=1@0,0+1200,0|10005=1@0,0+0,0
+truetype/public/juliamono/JuliaMono-Medium.ttf	0	ltr	tibt	dflt	sups	fcb fca			6652=0@0,0+1200,0|6651=1@0,0+1200,0
+truetype/public/juliamono/JuliaMono-Regular.ttf	0	ltr	tibt	dflt		fcc fcc			6653=0@0,0+1200,0|6653=1@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBold.ttf	0	ltr	tibt	dflt		fca fca fcb 300			6651=0@0,0+1200,0|6651=1@0,0+1200,0|6652=2@0,0+1200,0|10010=2@0,0+0,0
+truetype/public/juliamono/JuliaMono-SemiBold.ttf	0	ltr	tibt	dflt	numr=2,cv02=3	fcb fcb fcc fe0f			6652=0@0,0+1200,0|6652=1@0,0+1200,0|6653=2@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	ltr	tibt	dflt		fca fcb 200d fcb fcb fca fcc			6650=0@0,0+1200,0|6651=1@0,0+1200,0|3=1@0,0+0,0|6651=3@0,0+1200,0|6651=4@0,0+1200,0|6650=5@0,0+1200,0|6652=6@0,0+1200,0
+truetype/public/juliamono/JuliaMono-SemiBoldItalic.ttf	0	ltr	tibt	dflt	blwm,cv05,ordn	fcb fcb fcc fca fe00 fcb 200c fcc			6651=0@0,0+1200,0|6651=1@0,0+1200,0|6652=2@0,0+1200,0|6650=3@0,0+1200,0|6651=5@0,0+1200,0|3=6@0,0+0,0|6652=7@0,0+1200,0

@@ -1,0 +1,20 @@
+The files in this folder follow dvips, as far as it deals with what `\special`s, colours and paper sizes mean, and with the PostScript
+around pages. Its file `dvips.h` has this notice, which the others refer to:
+
+Copyright 1986-2026 Tomas Rokicki.
+This is dvips, a freely redistributable PostScript driver
+for dvi files. You may freely use, modify and/or distribute this
+program or any portion thereof.
+
+J. Hafner, E. Blanz and M. Flickner of IBM Research wrote the first version of `color.c`, which is about colours, and Russell Lang wrote what we
+follow in `emspecial.c`, which is about the lines of emTeX.
+
+Special.lean and Drawing.lean follow `drawPS.c` for the lines of `tpic`. Dorab Patel wrote that file from 1985 to 1987, and others have added to
+it. It says:
+"this code is in the public domain".
+
+The table of colours in `Tex/Dvipdfmx/Colors.lean` has the names and the inks that dvips has in `color.lpro`, except that black, gray and white are
+one number each. J. Hafner wrote that file, and Tomas Rokicki wrote it again. It says:
+"Same license as dvips".
+
+Some files of dvips have other terms, among them those for the outlines of fonts. Nothing here follows them.

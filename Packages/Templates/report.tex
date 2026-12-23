@@ -1,0 +1,102 @@
+\documentclass[11pt,a4paper]{report}
+
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\title{@title@}
+\author{@author@}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Say in a few sentences what this report is about, what you did, and what
+came of it. Many people read nothing else.
+\end{abstract}
+
+\tableofcontents
+
+\chapter{Introduction}
+
+What is the question, and who needs an answer? Mention what others have
+found out already~\cite{knuth}, and end with an outline:
+Chapter~\ref{ch:method} explains how the work was done, and
+Chapter~\ref{ch:results} shows what came of it.
+
+\chapter{Method}
+\label{ch:method}
+
+Describe your work so that somebody else could repeat it. A formula that
+you refer to gets a number:
+\begin{equation}
+  \label{eq:mean}
+  \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i .
+\end{equation}
+
+\section{Materials}
+
+A list is good for things that belong together:
+\begin{itemize}
+  \item what you used,
+  \item where it came from,
+  \item and how much of it there was.
+\end{itemize}
+
+\section{Procedure}
+
+If the order matters, number the steps:
+\begin{enumerate}
+  \item Prepare the samples.
+  \item Measure each of them three times.
+  \item Take the mean as in Equation~\eqref{eq:mean}.
+\end{enumerate}
+
+\chapter{Results}
+\label{ch:results}
+
+Tell readers what to look for in a table or a picture before they get
+there. In Table~\ref{tab:samples}, the second sample is the longest.
+
+\begin{table}[htbp]
+  \centering
+  \caption{The samples and their sizes}
+  \label{tab:samples}
+  \begin{tabular}{lrr}
+    \toprule
+    Sample & Length (mm) & Weight (g) \\
+    \midrule
+    First  & 12.4 & 3.1 \\
+    Second & 15.0 & 3.8 \\
+    Third  & 13.7 & 3.4 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% To show a picture, drop its file onto the text. You can also write:
+%
+% \begin{figure}[htbp]
+%   \centering
+%   \includegraphics[width=0.7\textwidth]{picture}
+%   \caption{What the picture shows}
+%   \label{fig:picture}
+% \end{figure}
+
+\chapter{Conclusion}
+
+Answer the question from the introduction. Say how sure you are, and what
+should come next.
+
+\begin{thebibliography}{9}
+
+\bibitem{knuth}
+Donald E. Knuth. \emph{The \TeX book}. Addison-Wesley, 1984.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,91 @@
+# Someone pushes a tag such as v0.1.0, and this puts Typeproof on the page with the releases, for everyone who does not want to build it.
+# Each system packs its own file after all tests. The file then has to get from nothing to a finished paper on systems where nothing is
+# installed, among them the oldest that the README names. Only if that works everywhere, all of them are published together.
+#
+# Started by hand, it does everything but the last step. `lake exe release` and `lake exe try-release` do the same on your own computer.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pack:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux on x86-64
+            os: ubuntu-latest
+            systems: debian:12 debian:13 ubuntu:22.04 ubuntu:24.04 ubuntu:26.04 fedora:latest rockylinux:8
+          - name: Linux on arm64
+            os: ubuntu-26.04-arm
+            systems: debian:12 ubuntu:24.04 fedora:latest
+          - name: Mac
+            os: macos-15
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install bubblewrap
+        if: runner.os == 'Linux'
+        run: sudo apt-get update --quiet && sudo apt-get install --yes --quiet bubblewrap
+
+      # The other machines of GitHub have it.
+      - name: Install Chrome
+        if: runner.os == 'Linux' && runner.arch == 'ARM64'
+        run: |
+          curl -sSfO https://dl.google.com/linux/direct/google-chrome-stable_current_arm64.deb
+          sudo apt-get install --yes --quiet ./google-chrome-stable_current_arm64.deb
+          rm google-chrome-stable_current_arm64.deb
+
+      - name: Install elan
+        run: |
+          curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build everything and run the tests
+        run: lake test
+
+      - name: Pack it
+        env:
+          TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+        run: lake exe release $TAG
+
+      - name: Try it where nothing is installed
+        run: lake exe try-release .lake/build/release/typeproof-*.tar.gz ${{ matrix.systems }}
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.name }}
+          path: |
+            .lake/build/release/*.tar.*
+            .lake/build/release/page.md
+          if-no-files-found: error
+
+  publish:
+    needs: pack
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          merge-multiple: true
+
+      - name: Publish everything
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          sha256sum *.tar.* > SHA256SUMS
+          gh release create "$TAG" --verify-tag --title "Typeproof ${TAG#v}" --notes-file page.md *.tar.* SHA256SUMS

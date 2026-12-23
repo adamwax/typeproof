@@ -1,0 +1,61 @@
+\documentclass[11pt,a4paper,addpoints]{exam}
+
+% With this line, the solutions are printed, too.
+% \printanswers
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+
+\pagestyle{headandfoot}
+\header{Name of the Course}{\textbf{@title@}}{\today}
+\headrule
+\footer{}{Page \thepage\ of \numpages}{}
+
+\begin{document}
+
+\noindent Name: \fillin[][7cm]
+
+\bigskip
+
+\noindent This exam has \numquestions\ questions with \numpoints\ points
+together. You have 60 minutes. Show how you got your answers.
+
+\bigskip
+
+\begin{center}
+  \gradetable[h][questions]
+\end{center}
+
+\begin{questions}
+
+\question[4]
+Solve the equation $x^2 - 5x + 6 = 0$.
+\begin{solution}[4cm]
+  Since $x^2 - 5x + 6 = (x - 2)(x - 3)$, the solutions are $2$ and $3$.
+\end{solution}
+
+\question[2]
+Which of these numbers is a prime?
+\begin{choices}
+  \choice 21
+  \choice 27
+  \CorrectChoice 29
+  \choice 39
+\end{choices}
+
+\question
+Let $f(x) = \sin(x) + x$.
+\begin{parts}
+  \part[2] What is $f'(x)$?
+  \begin{solution}[2cm]
+    $f'(x) = \cos(x) + 1$
+  \end{solution}
+  \part[3] Why does $f$ never decrease?
+  \begin{solution}[3cm]
+    Because $\cos(x) \geq -1$, so that $f'(x) \geq 0$ everywhere.
+  \end{solution}
+\end{parts}
+
+\end{questions}
+
+\end{document}

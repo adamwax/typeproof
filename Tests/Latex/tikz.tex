@@ -1,0 +1,73 @@
+\documentclass{article}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathmorphing,patterns,shadings,shapes.geometric,fit,matrix}
+\begin{document}
+\section{Paths}
+A path can be drawn, filled, or used to clip others: \tikz \draw (0,0) -- (0.5,0.3) -- (1,0);, and a picture can stand
+in a line of text \tikz[baseline=-0.5ex] \node[draw,circle,inner sep=1pt] {a}; just like a letter.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2]
+  \draw[help lines] (0,0) grid (4,3);
+  \draw[->,thick] (0,0) -- (4.3,0) node[right] {$x$};
+  \draw[->,thick] (0,0) -- (0,3.3) node[above] {$y$};
+  \draw[domain=0:4,smooth,variable=\x,blue,very thick] plot ({\x},{1.5+sin(\x r)});
+  \draw[red,dashed] plot coordinates {(0,0) (1,2) (2,1) (3,3) (4,0.5)};
+  \filldraw[fill=green!20,draw=green!50!black] (1,1) circle [radius=0.5];
+  \fill[pattern=north east lines] (2.5,0.3) rectangle (3.5,1);
+  \foreach \k in {1,...,4} \draw (\k,2pt) -- (\k,-2pt) node[below] {$\k$};
+\end{tikzpicture}
+\end{center}
+
+\section{Nodes}
+\begin{center}
+\begin{tikzpicture}[node distance=1.2cm and 2cm,
+    box/.style={rectangle,rounded corners,draw,fill=blue!10,minimum width=2cm,minimum height=8mm},
+    >={Stealth[length=3mm]}]
+  \node[box] (source) {Source};
+  \node[box,right=of source] (engine) {Engine};
+  \node[box,right=of engine] (pages) {Pages};
+  \node[diamond,draw,aspect=2,below=of engine] (ok) {Errors?};
+  \draw[->] (source) -- (engine);
+  \draw[->] (engine) -- node[above] {boxes} (pages);
+  \draw[->] (engine) -- (ok);
+  \draw[->] (ok.west) -| node[near start,above] {yes} (source.south);
+  \draw[->] (ok) to[bend right=30] node[below right] {no} (pages);
+  \node[draw,dotted,fit=(source) (engine) (pages) (ok),inner sep=8pt] {};
+\end{tikzpicture}
+\end{center}
+
+\section{Transparency, shadings and scopes}
+\begin{center}
+\begin{tikzpicture}
+  \shade[left color=red,right color=yellow] (0,0) rectangle (3,1);
+  \shade[ball color=blue] (4.5,0.5) circle (0.6);
+  \begin{scope}[opacity=0.5]
+    \fill[red] (6,0.3) circle (0.6);
+    \fill[blue] (6.6,0.3) circle (0.6);
+  \end{scope}
+  \begin{scope}[shift={(8,0)},rotate=20]
+    \clip (0,0) rectangle (1.5,1);
+    \fill[orange] (0,0) circle (1);
+    \draw[step=0.2,white] (0,0) grid (2,2);
+  \end{scope}
+  \draw[decorate,decoration={snake,amplitude=1mm}] (0,-1) -- (3,-1);
+  \draw[decorate,decoration=zigzag] (4,-1) -- (7,-1);
+  \coordinate (A) at (8,-1.4);
+  \coordinate (B) at (10,-0.8);
+  \draw (A) -- (B) node[midway,sloped,above] {sloped};
+  \fill ($(A)!0.5!(B)$) circle (2pt);
+\end{tikzpicture}
+\end{center}
+\begin{tikzpicture}
+  \matrix (m) [matrix of math nodes,row sep=1cm,column sep=1.5cm] {
+    A & B \\
+    C & D \\ };
+  \path[->] (m-1-1) edge node[above] {$f$} (m-1-2) edge node[left] {$g$} (m-2-1)
+    (m-1-2) edge node[right] {$h$} (m-2-2)
+    (m-2-1) edge[dashed] node[below] {$k$} (m-2-2);
+\end{tikzpicture}
+\begin{tikzpicture}[level distance=1cm,sibling distance=1.5cm]
+  \node {root} child {node {left} child {node {a}} child {node {b}}} child {node {right}};
+\end{tikzpicture}
+\end{document}

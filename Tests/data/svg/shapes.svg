@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="240" viewBox="0 0 320 240">
+<rect x="10" y="10" width="80" height="50" fill="#fc9"/>
+<rect x="100" y="10" width="80" height="50" rx="12" fill="#9cf" stroke="#036" stroke-width="3"/>
+<rect x="190" y="10" width="80" height="50" rx="20" ry="8" fill="none" stroke="green" stroke-width="2"/>
+<rect x="280" y="10" width="30" height="50" ry="40" fill="olive"/>
+<circle cx="40" cy="100" r="28" fill="crimson"/>
+<ellipse cx="120" cy="100" rx="40" ry="20" fill="gold" stroke="black"/>
+<line x1="180" y1="75" x2="250" y2="125" stroke="navy" stroke-width="4"/>
+<line x1="180" y1="125" x2="250" y2="75" fill="red"/>
+<polyline points="10,200 30,150 50,200 70,150 90,200" fill="none" stroke="purple" stroke-width="3"/>
+<polyline points="100 200,120 150 140,200" fill="pink"/>
+<polygon points="170,140 206.4,252 111,182.8 228.8,182.8 133.6,252" transform="translate(30 -10) scale(.8)" fill="teal"/>
+<polygon points="170,140 206.4,252 111,182.8 228.8,182.8 133.6,252" transform="translate(130 -10) scale(.8)" fill="teal" fill-rule="evenodd" stroke="orange" stroke-width="2"/>
+<rect x="1cm" y="57mm" width="10%" height=".1in" fill="#888"/>
+<rect x="60pt" y="57mm" width="2em" height="1ex" font-size="20" fill="blue"/>
+<path d="M150 232h150" stroke="black" stroke-width="5" stroke-dasharray="5%" stroke-dashoffset="-10"/>
+<rect x="260" y="70" width="0" height="50" stroke="red"/>
+<circle cx="290" cy="100" r="0" stroke="red"/>
+</svg>

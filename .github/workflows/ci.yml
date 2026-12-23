@@ -1,0 +1,96 @@
+# Builds everything and runs the tests with what anyone has: elan, and what `lake exe start` downloads by itself.
+# On your own computer, `lake test` does the same.
+#
+# What takes too long for every change is not here:
+# - `test-type1` and `test-tfm`, which read every font in TeX Live. The second one takes half an hour on four cores.
+# - `lake exe long-run 15`, where people type for a quarter of an hour while the server is killed again and again.
+name: Tests
+
+on:
+  push:
+    # A tag belongs to a commit that is tested already, and `release.yml` runs the tests for it, too.
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    # In a public repository this is free. In a private one, a minute on a Mac costs as much as ten on Linux.
+    if: ${{ !github.event.repository.private }}
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    # A job that takes longer is cancelled, and then does not keep what it has built for the next one.
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Linux
+            os: ubuntu-latest
+          - name: Mac
+            os: macos-latest
+          # What our programs write is compared with what TeX Live's write. This image of it is TeX Live 2026.
+          - name: Linux with TeX Live
+            os: ubuntu-latest
+            texlive: docker.io/texlive/texlive@sha256:24face11dc1c64a6e650356a90ea8624d28ebabd83c2d5d7e4f611816d204b68
+            tests: -- --texlive
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install bubblewrap and strace
+        if: runner.os == 'Linux'
+        run: sudo apt-get update --quiet && sudo apt-get install --yes --quiet bubblewrap strace
+
+      # Nothing here needs Android, and without it the disk has room for the 9 GB of TeX Live. The tests compare our pages with
+      # Poppler's, which needs these fonts for a PDF that does not bring its own. TeX Live's programs need Ghostscript for
+      # pictures in EPS.
+      - name: Install TeX Live
+        if: matrix.texlive
+        run: |
+          sudo rm -rf /usr/local/lib/android
+          sudo apt-get install --yes --quiet fonts-urw-base35 ghostscript poppler-utils
+          sudo podman pull --quiet ${{ matrix.texlive }}
+          sudo mkdir -p /usr/local/texlive
+          sudo mount --bind "$(sudo podman image mount ${{ matrix.texlive }})/usr/local/texlive" /usr/local/texlive
+          echo /usr/local/texlive/2026/bin/x86_64-linux >> "$GITHUB_PATH"
+
+      - name: Install elan
+        run: |
+          curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Restore the downloads
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cache/typeproof
+            texlive
+            texmf
+            references
+          key: downloads-${{ matrix.name }}-${{ hashFiles('Main/Fetch*.lean', 'Packages/*.lean', 'Wasm/Build.lean') }}
+          restore-keys: downloads-${{ matrix.name }}-
+
+      - name: Restore the last build
+        uses: actions/cache/restore@v6
+        with:
+          path: .lake
+          key: build-${{ matrix.name }}-${{ github.sha }}
+          restore-keys: build-${{ matrix.name }}-
+
+      - name: Build everything and run the tests
+        run: lake test ${{ matrix.tests }}
+
+      - name: Keep the build
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v6
+        with:
+          path: .lake
+          key: build-${{ matrix.name }}-${{ github.sha }}

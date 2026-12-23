@@ -1,0 +1,62 @@
+\documentclass{article}
+\usepackage[colorlinks=false,bookmarksnumbered]{hyperref}
+\hypersetup{
+  pdftitle={Links and Bookmarks},
+  pdfauthor={A. Compositor},
+  pdfsubject={Testing},
+  pdfkeywords={links, bookmarks},
+  pdfstartview=FitH}
+\title{Links and Bookmarks}
+\author{A. Compositor}
+\date{4 July 1776}
+\begin{document}
+\maketitle
+\tableofcontents
+\listoffigures
+
+\section{Links inside the document}
+\label{sec:inside}
+Every reference is a link: Section~\ref{sec:outside} is on page~\pageref{sec:outside}, equation~(\ref{eq:one}) is
+below, and \autoref{fig:rule} and \autoref{sec:outside} name what they refer to. A footnote mark\footnote{This one is
+linked to its mark, and has a link of its own to \nameref{sec:inside}.} is a link too, and so is a
+citation~\cite{lamport}.
+\begin{equation}
+  \label{eq:one}
+  \hyperref[sec:inside]{a^2+b^2} = c^2
+\end{equation}
+\hypertarget{here}{This sentence is a target}, and \hyperlink{here}{this one goes there}. A link whose text is long
+enough to be broken at the end of a line becomes more than one rectangle:
+\hyperlink{here}{the text of this link goes on for much longer than there is room for on a single line, so that it has
+to be broken at least once, and perhaps twice if the line is short}.
+
+\begin{figure}[ht]
+  \centering
+  \rule{4cm}{1cm}
+  \caption{A rule that is not empty.}
+  \label{fig:rule}
+\end{figure}
+
+\subsection{A subsection with \texorpdfstring{$x^2$}{x squared} in its title}
+The bookmark cannot have a formula in it, so it has other text there.
+\subsection[Short title]{A subsection whose title is so long that the table of contents has a shorter one}
+\newpage
+
+\section{Links to the outside: \emph{URLs} \& files}
+\label{sec:outside}
+The address \url{https://www.example.com/a_long/path/that/has/to/be/broken/somewhere?query=some%20thing&other=1#part} can
+be broken after a slash, \href{https://www.example.com/}{a word} can stand for one, and
+\href{mailto:nobody@example.com}{mail} works in the same way. There is \nolinkurl{an.address@example.com} without a link,
+too. \href{run:other.txt}{A file} can be opened.
+\pdfbookmark[1]{An extra bookmark}{extra}
+
+\subsubsection{Deeper}
+Some more text at the third level.
+\phantomsection
+\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{9}
+  \bibitem{lamport} Leslie Lamport, \emph{\LaTeX: A Document Preparation System}, 1994. \url{https://www.example.org/}
+\end{thebibliography}
+\appendix
+\section{\"Uberschrift with (parentheses) and \textbackslash}
+The title of this appendix has characters that need care in a bookmark: \"U, (, ) and a backslash.
+\end{document}

@@ -1,0 +1,121 @@
+FreeSerif, Amiri for arab: Times New Roman, Arial, Arial Unicode MS, Microsoft Sans Serif
+Libertinus Serif for hebr: Times New Roman
+Vazirmatn for arab: Calibri, Segoe UI
+FreeSans for hebr: Calibri, Segoe UI
+Shofar for hebr: Cardo, SBL BibLit
+Tinos: Times New Roman, Liberation Serif
+Arimo: Arial, Liberation Sans, Arial Unicode MS, Microsoft Sans Serif
+FreeMono: Courier New, cour, Liberation Mono, Cousine, FreeFarsi Monospace
+TeX Gyre Cursor: Courier, Nimbus Mono PS, Nimbus Mono L
+Carlito: Calibri
+Open Sans: Segoe UI
+Fira Sans: Trebuchet MS
+Gillius ADF: Gill Sans, Gill Sans MT, Gill Sans Nova
+Gillius ADF Cond: Gill Sans MT Condensed, Gill Sans Nova Cond
+Caladea: Cambria
+Gelasio: Georgia
+Inconsolatazi4: Consolas, consola
+Comic Neue: Comic Sans MS
+EB Garamond: Garamond, Adobe Garamond Pro, Garamond Premier Pro, Apple Garamond
+Libre Baskerville: Baskerville, Baskerville Old Face
+Libre Bodoni: Bodoni 72, Bodoni MT
+Libre Caslon Text: Adobe Caslon Pro, Big Caslon
+Libre Franklin: Franklin Gothic, Franklin Gothic Book
+GFS Didot: Didot
+TeX Gyre Termes: Times, Nimbus Roman, Nimbus Roman No9 L
+TeX Gyre Heros: Helvetica, Helvetica Neue, Nimbus Sans
+TeX Gyre Pagella: Palatino, Palatino Linotype, Book Antiqua, P052, URW Palladio L
+TeX Gyre Schola: Century Schoolbook, New Century Schoolbook, C059, Century Schoolbook L
+TeX Gyre Bonum: Bookman Old Style, URW Bookman, URW Bookman L
+TeX Gyre Adventor: Century Gothic, ITC Avant Garde Gothic, URW Gothic, URW Gothic L
+TeX Gyre Chorus: ITC Zapf Chancery, Z003, URW Chancery L
+DejaVu Sans: Bitstream Vera Sans, Verdana
+DejaVu Sans Condensed: Tahoma
+DejaVu Serif: Bitstream Vera Serif
+DejaVu Sans Mono: Bitstream Vera Sans Mono, Menlo, Monaco, Andale Mono, Vazir Code
+Amiri: Traditional Arabic, Simplified Arabic, Simplified Arabic Fixed, Arabic Typesetting, Sakkal Majalla, Andalus, Aldhabi
+Amiri: Urdu Typesetting, Microsoft Uighur, Adobe Arabic, Adobe Naskh, Amiri Typewriter, Scheherazade, Scheherazade New, Lateef
+Amiri: Harmattan, Noto Naskh Arabic, Noto Naskh Arabic UI, Noto Nastaliq Urdu, Droid Arabic Naskh, Droid Naskh, Markazi Text, Mirza
+Amiri: Aref Ruqaa, Katibeh, Gulzar, Al Bayan, Al Nile, Al Tarikh, Baghdad, Damascus, DecoType Naskh, Diwan Thuluth, Farisi, Mishafi
+Amiri: Muna, Nadeem, KacstOne, KacstBook, KacstNaskh, KacstLetter, KacstOffice, KacstFarsi, KacstQurn, mry_KacstQurn, KacstPen
+Amiri: KacstScreen, KacstTitle, KacstTitleL, KacstPoster, KacstArt, KacstDecorative, KacstDigital, AlArabiya, AlBattar, AlHor
+Amiri: AlManzomah, AlYarmook, Cortoba, Dimnah, Furat, Granada, Haramain, Kayrawan, Khalid, Mashq, Nagham, Ostorah, Ouhod, Petra
+Amiri: Rasheeq, Rehan, Salem, Sharjah, Sindbad, Tarablus, Tholoth, Thabit, PakType Ajrak, PakType Naqsh, PakType Naskh Basic
+Amiri: PakType Naskh Basic Farsi, PakType Naskh Basic SA, PakType Naskh Basic Sindhi, PakType Naskh Basic Urdu, PakType Tehreer
+Amiri: Jameel Noori Nastaleeq, Alvi Nastaleeq, Fajer Noori Nastalique, Nafees Nastaleeq, Nafees Naskh, Nafees Web Naskh
+Amiri: IranNastaliq, UKIJ Nasq, XB Shafigh Kurd, XB Shafigh Uzbek
+Amiri Quran: KFGQPC Uthmanic Script HAFS, KFGQPC HAFS Uthmanic Script, KFGQPC Uthman Taha Naskh, Uthmanic HAFS, me_quran
+Amiri Quran: Al Qalam Quran Majeed
+FreeSerif: FreeFarsi, Noto Serif Hebrew, MPH 2B Damase
+khatalmaqala: XB Zar, XB Niloofar, XB Kayhan, XB Tabriz, HM XZar, HM XNiloofar, HM XKayhan, HM XTabriz, Parastoo
+Parsi Nevis: XB Khoramshahr, XB Riyaz, XB Roya, XB Shafigh, XB Shiraz, XB Sols, XB Yagut, XM Vahid, XP Ziba, HM XRoya, HM XShiraz
+Parsi Nevis: HM XYagut, IRNaskh, IRTehran, IRMashhad, B Tehran, B Mashhad
+Parsi Matn: XB Yas, HM XYas, IR Yas, Yas, B Nazanin, B Lotus, B Zar, B Mitra, B Badr, B Compset, B Davat, B Ferdosi, B Kamran
+Parsi Matn: B Karim, B Narm, B Nasim, B Nazli, B Roya, B Shiraz, B Yagut, B Yas, IRNazanin, IRLotus, IRLotusICEE, IRZar, IRMitra
+Parsi Matn: IRBadr, IRCompset, IRDavat, IRFerdosi, IRKamran, IRKhorasan, IRMaryam, IRNarges, IRNazli, IRRoya, IRShiraz, IRYakout
+Parsi Matn: IRANSerif, Nazanin, Nazli, Lotus, Zar, Mitra, Badr, Compset, Ferdosi, Roya, Yagut
+Parsi Matn Bold: XB Titre, XB Titre Shadow, HM XTitre, B Titr, B Jadid, IRTitr, IRJadid, IRAmir, IREntezar, IRMomtaz, IRPooya, Titr
+Parsi Matn Bold: Titre, Lalezar, Rakkas, Jomhuria
+Vazirmatn: Vazir, Sahel, Samim, Shabnam, Tanha, Gandom, Nahid, Estedad, Yekan, Yekan Bakh, IRANSans, IRANSansWeb, IRANSansX
+Vazirmatn: IRANYekan, IRANYekanX, IRYekan, IRKoodak, IRHoma, IRTerafik, IRMehr, IRElham, IRFarnaz, IRSina, IRTabassom, IRZeytoon
+Vazirmatn: B Yekan, B Yekan+, B Koodak, B Homa, B Traffic, B Mehr, B Elham, B Farnaz, B Sina, B Tabassom, Homa, Koodak, Traffic
+Vazirmatn: XM Yekan, XM Traffic, XM Yermook, XP Paatch, XP Vosta, HM XTraffic, HM XYekan, Noto Sans Arabic, Noto Sans Arabic UI
+Vazirmatn: Noto Kufi Arabic, Droid Arabic Kufi, Droid Sans Arabic, Cairo, Tajawal, Almarai, IBM Plex Sans Arabic, Changa, El Messiri
+Vazirmatn: Mada, Reem Kufi, Lemonada, Baloo Bhaijaan, Baloo Bhaijaan 2, Readex Pro, Alexandria, Dubai, Geeza Pro, SF Arabic
+Vazirmatn: KufiStandardGK, Diwan Kufi, Beirut, Sana, Farah, Waseem, Myriad Arabic, Aljazeera, UKIJ Tuz, UKIJ Tuz Tom, UKIJ Tuz Kitab
+Vazirmatn: UKIJ Tuz Basma, UKIJ Tuz Gezit, UKIJ Basma, UKIJ Ekran
+Vazirmatn FD: Vazir FD, Sahel FD, Samim FD, Shabnam FD
+David CLM: David, David Libre, Taamey David CLM
+Frank Ruehl CLM: FrankRuehl, Frank Ruhl Libre, Taamey Frank CLM, Drugulin CLM, Narkisim, New Peninim MT, Noto Rashi Hebrew
+Frank Ruehl CLM: Guttman Vilna, Guttman Frank
+Miriam CLM: Miriam, Miriam Libre, Miriam Transparent
+Miriam Mono CLM: Miriam Fixed, Rod, Rod Transparent
+Hadasim CLM: Hadassah Friedlaender, Guttman Yad, Guttman Keren, Ktav Yad CLM
+Shofar: SBL Hebrew, Ezra SIL, Ezra SIL SR, Taamey Ashkenaz, Keter Aram Tsova
+FreeSans: Noto Sans Hebrew, IBM Plex Sans Hebrew, Open Sans Hebrew, Arial Hebrew, Arial Hebrew Scholar, SF Hebrew, Heebo, Alef
+FreeSans: Assistant, Rubik, Varela Round, Secular One, Gisha, Levenim MT, Aharoni, Aharoni CLM, Raanana, Corsiva Hebrew
+FreeSans: Myriad Hebrew
+Libertinus Serif: Cardo, SBL BibLit, SBL Greek, Adobe Hebrew
+Yinshui Song, FandolSong: FandolSong, SimSun, NSimSun, 宋体, 新宋体, STSong, STZhongsong, 华文宋体, 华文中宋, Songti SC, Songti TC
+Yinshui Song, FandolSong: STSongti SC, STSongti TC, Adobe Song Std, FZShuSong-Z01, 方正书宋_GBK, 方正书宋简体, Source Han Serif
+Yinshui Song, FandolSong: Source Han Serif SC, Source Han Serif CN, Source Han Serif TC, Source Han Serif TW, Source Han Serif HC
+Yinshui Song, FandolSong: Source Han Serif HK, Source Han Serif K, Source Han Serif KR, 思源宋体, 思源宋體, Noto Serif CJK
+Yinshui Song, FandolSong: Noto Serif CJK SC, Noto Serif CJK TC, Noto Serif CJK HK, Noto Serif CJK KR, Noto Serif SC, Noto Serif TC
+Yinshui Song, FandolSong: Noto Serif HK, Noto Serif KR, AR PL UMing CN, AR PL UMing HK, AR PL UMing TW, AR PL UMing TW MBE, PMingLiU
+Yinshui Song, FandolSong: MingLiU, 新細明體, 細明體, LiSong Pro, cwTeXMing, TW-Sung, 全字庫正宋體, HanaMinA, BabelStone Han, Batang
+Yinshui Song, FandolSong: BatangChe, 바탕, 바탕체, AppleMyungjo, Nanum Myeongjo, 나눔명조, NanumMyeongjo Eco, STZHONGS
+Yinshui Hei, FandolHei: FandolHei, SimHei, 黑体, Microsoft YaHei, Microsoft YaHei UI, msyh, 微软雅黑, DengXian, 等线, STHeiti, STXihei
+Yinshui Hei, FandolHei: 华文黑体, 华文细黑, Heiti SC, Heiti TC, STHeiti SC, STHeiti TC, PingFang SC, PingFang TC, PingFang HK
+Yinshui Hei, FandolHei: Hiragino Sans GB, Adobe Heiti Std, FZHei-B01, 方正黑体_GBK, 方正黑体简体, YouYuan, 幼圆, Source Han Sans
+Yinshui Hei, FandolHei: Source Han Sans SC, Source Han Sans CN, Source Han Sans TC, Source Han Sans TW, Source Han Sans HC
+Yinshui Hei, FandolHei: Source Han Sans HK, Source Han Sans K, Source Han Sans KR, 思源黑体, 思源黑體, Noto Sans CJK, Noto Sans CJK SC
+Yinshui Hei, FandolHei: Noto Sans CJK TC, Noto Sans CJK HK, Noto Sans CJK KR, Noto Sans Mono CJK SC, Noto Sans Mono CJK TC
+Yinshui Hei, FandolHei: Noto Sans Mono CJK HK, Noto Sans Mono CJK KR, Noto Sans SC, Noto Sans TC, Noto Sans HK, Noto Sans KR
+Yinshui Hei, FandolHei: WenQuanYi Micro Hei, WenQuanYi Micro Hei Mono, WenQuanYi Zen Hei, WenQuanYi Zen Hei Mono, WenQuanYi Zen Hei Sharp
+Yinshui Hei, FandolHei: Droid Sans Fallback, Microsoft JhengHei, msjh, 微軟正黑體, cwTeXHeiBold, cwTeXYen, Malgun Gothic, malgun, 맑은 고딕
+Yinshui Hei, FandolHei: Dotum, DotumChe, 돋움, 돋움체, Gulim, GulimChe, 굴림, 굴림체, AppleGothic, Apple SD Gothic Neo, Nanum Gothic
+Yinshui Hei, FandolHei: Nanum Gothic Coding, 나눔고딕, 나눔고딕코딩, Nanum Barun Gothic, 나눔바른고딕, Nanum Square, D2Coding
+Yinshui Hei, FandolHei: NanumGothic Eco, NanumSquareRound, NanumBarunpen, Nanum Pen Script, Nanum Brush Script, BM DoHyeon, BM EULJIRO TTF
+Yinshui Hei, FandolHei: BM HANNA 11yrs old, BM HANNA Air, BM HANNA Pro, BM JUA_TTF, BM KIRANGHAERANG, BM YEONSUNG, Bandal, Bangwool, Eunjin
+Yinshui Hei, FandolHei: Eunjin Nakseo, Guseul, LexiSaebomR, UKIJ CJK, SIMYOU
+Yinshui WenKai, FandolKai: FandolKai, KaiTi, simkai, 楷体, KaiTi_GB2312, 楷体_GB2312, STKaiti, 华文楷体, Kaiti SC, Kaiti TC, STKaiti SC
+Yinshui WenKai, FandolKai: STKaiti TC, Adobe Kaiti Std, FZKai-Z03, 方正楷体_GBK, 方正楷体简体, AR PL UKai CN, AR PL UKai HK, AR PL UKai TW
+Yinshui WenKai, FandolKai: AR PL UKai TW MBE, LXGW WenKai, LXGW WenKai Mono, LXGW WenKai TC, 霞鹜文楷, DFKai-SB, kaiu, 標楷體, BiauKai
+Yinshui WenKai, FandolKai: BiauKaiTC, BiauKaiHK, TW-Kai, 全字庫正楷體, cwTeXKai, LiSu, simli, 隶书, STXingkai, 华文行楷
+Yinshui ZhuqueFang, FandolFang: FandolFang, FangSong, simfang, 仿宋, FangSong_GB2312, 仿宋_GB2312, STFangsong, 华文仿宋, Adobe Fangsong Std
+Yinshui ZhuqueFang, FandolFang: FZFangSong-Z02, 方正仿宋_GBK, 方正仿宋简体, cwTeXFangSong, STFANGSO
+Harano Aji Mincho: MS Mincho, MS PMincho, ＭＳ 明朝, ＭＳ Ｐ明朝, Yu Mincho, 游明朝, 游明朝体, Hiragino Mincho Pro, Hiragino Mincho ProN
+Harano Aji Mincho: HiraMinPro, HiraMinProN, ヒラギノ明朝 Pro, ヒラギノ明朝 ProN, Kozuka Mincho Pro, Kozuka Mincho Pr6N, KozMinPro
+Harano Aji Mincho: KozMinPr6N, Noto Serif CJK JP, Noto Serif JP, Source Han Serif JP, 源ノ明朝, 源ノ明朝 JP, BIZ UDMincho, BIZ UDPMincho
+Harano Aji Mincho: TakaoMincho, TakaoPMincho, IPAmjMincho, Ume Mincho, Ume P Mincho, Oradano-mincho-GSRR, MisakiMincho, AoyagiKouzanFontT
+Harano Aji Mincho: AoyagiSosekiFont2, KouzanBrushFont, KouzanBrushFontGyousyo, KouzanBrushFontSousyo, KanjiStrokeOrders, yumin
+Harano Aji Gothic: MS Gothic, MS PGothic, MS UI Gothic, ＭＳ ゴシック, ＭＳ Ｐゴシック, Meiryo, Meiryo UI, メイリオ, Yu Gothic, Yu Gothic UI
+Harano Aji Gothic: 游ゴシック, 游ゴシック体, Hiragino Kaku Gothic Pro, Hiragino Kaku Gothic ProN, HiraKakuPro, HiraKakuProN, Hiragino Sans
+Harano Aji Gothic: Hiragino Maru Gothic Pro, Hiragino Maru Gothic ProN, ヒラギノ角ゴ Pro, ヒラギノ角ゴ ProN, Kozuka Gothic Pro
+Harano Aji Gothic: Kozuka Gothic Pr6N, KozGoPro, KozGoPr6N, Noto Sans CJK JP, Noto Sans Mono CJK JP, Noto Sans JP, Source Han Sans JP
+Harano Aji Gothic: 源ノ角ゴシック, 源ノ角ゴシック JP, BIZ UDGothic, BIZ UDPGothic, TakaoGothic, TakaoPGothic, VL Gothic, VL PGothic
+Harano Aji Gothic: Ume Gothic, Ume P Gothic, UmePlus Gothic, UmePlus P Gothic, MigMix 1M, MigMix 1P, MigMix 2M, MigMix 2P, Migu 1C, Migu 1M
+Harano Aji Gothic: Migu 1P, Migu 2M, Sawarabi Gothic, Ricty Diminished, Ricty Diminished Discord, MotoyaLCedar, MotoyaLMaru, MMCedar
+Harano Aji Gothic: MMCedar P, Komatuna, Komatuna P, Konatu, Konatu Tohaba, Ume Hy Gothic, MisakiGothic, Mona, Monapo, Klee One, kiloji
+Harano Aji Gothic: SetoFont, mikachan, mikachan-P, mikachan-PS, mikachan-puchi, Yusei Magic, RocknRoll One, Rampart One, Reggae One
+Harano Aji Gothic: Train One, Stick

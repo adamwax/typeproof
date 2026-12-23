@@ -1,0 +1,36 @@
+\documentclass{article}
+\usepackage{amsmath, mathtools, graphicx, hyperref, cleveref}
+
+\newcommand{\R}{\mathbf{R}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand{\inner}[3][x]{\langle #2, #3 \rangle_{#1}}
+\newcommand{\vect}{\mathbf}
+\newcommand*{\starred}[2]{#1#2}
+\newcommand\onlyoptional[1][a]{#1}
+\newcommand{\nested}[1]{\norm{#1}}
+\newcommand{\half}{\frac{1}{2}}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
+\DeclareRobustCommand{\important}[1]{\textbf{Note: #1}}
+\NewDocumentCommand{\pair}{s o m m}{(#3, #4)}
+\NewDocumentCommand{\withdefault}{O{x} +m d()}{#2}
+\NewExpandableDocumentCommand{\expandable}{m m}{#1#2}
+\def\old#1#2{#1--#2}
+\def\point(#1,#2){#1#2}
+\let\eps\varepsilon
+\let\strong\textbf
+\newif\ifdraft
+\makeatletter
+\newcommand{\inner@part}{x}
+\makeatother
+
+\newenvironment{remark}[1]{\par\textbf{#1.} }{\par}
+\newenvironment{leaning}[2][l]{\par #2}{\par}
+\NewDocumentEnvironment{fancy}{o m}{#2}{}
+\newtheorem{theorem}{Theorem}
+
+\begin{document}
+\mispelt
+A page.
+\end{document}
