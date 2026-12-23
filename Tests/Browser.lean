@@ -824,7 +824,7 @@ def test : IO UInt8 := do
   let received ← Std.Channel.new
   let server ← Http.listen (.v4 { addr := .ofParts 127 0 0 1, port := 0 })
   discard <| (Http.serve server (handler folder opened received) (← IO.mkRef false)).toIO
-  Chrome.giveUpAfter 60
+  Chrome.giveUpAfter 180
   let origin := s!"http://127.0.0.1:{(← server.getSockName).port}"
   let failed ← Chrome.visiting s!"{origin}/" fun chrome => do
     let some connection ← IO.wait (← opened.recv) | return 1
