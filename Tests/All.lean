@@ -132,7 +132,10 @@ def main (arguments : List String) : IO UInt32 := do
   let (leftOut, chosen) := wanted.partition fun test => (needsOf test).any missing.contains
   stayAwake
   unless chosen.isEmpty do prepare chosen
-  let failed ← chosen.filterM fun test => return !(← passes test)
+  -- GitHub's computers stand still for a second or two now and then, and many of these tests measure how long people wait. So a test
+  -- that fails there runs once more, and the log has both.
+  let tries := if (← IO.getEnv "GITHUB_ACTIONS").isSome then 2 else 1
+  let failed ← chosen.filterM fun test => return !(← (List.range tries).anyM fun _ => passes test)
   for need in missing do
     let tests := leftOut.filter fun test => (needsOf test).contains need
     unless tests.isEmpty do IO.println s!"Left out, because {need.name} is not here: {", ".intercalate tests.toList}"

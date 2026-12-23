@@ -3,7 +3,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, readdirSync, symlinkSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { bin, check, checkEqual, finish, sleep } from "./lib.mjs";
+import { bin, check, checkEqual, compilesSeveral, finish, sleep } from "./lib.mjs";
 import { Editor, Person, Server, temporaryFolder } from "./client.mjs";
 import { Repository } from "./repository.mjs";
 
@@ -103,11 +103,11 @@ class Paper {
   /** Compiles the document and lists what was being installed meanwhile. */
   async compile() {
     this.socket.send("compile", this.root);
-    const steps = [];
+    this.steps = [];
     for (;;) {
       const message = await this.socket.until(() => this.socket.messages.shift(), "the compile", 90000);
-      if (message.installing) steps.push(message.installing.package);
-      if (message.compiled) return { ...message.compiled, steps };
+      if (message.installing) this.steps.push(message.installing.package);
+      if (message.compiled) return { ...message.compiled, steps: this.steps };
     }
   }
 }
@@ -251,14 +251,14 @@ checkEqual("that takes no download", repository.takeRequests(), []);
     [["private"], "private"]);
 }
 
-{
+if (compilesSeveral) {
   const papers = [await Paper.start("\\input shared.sty " + page), await Paper.start("\\input shared.sty " + page)];
   repository.takeRequests();
   const release = repository.hold();
   const compiles = [papers[0].compile()];
   await isAskedFor("shared");
   compiles.push(papers[1].compile());
-  await sleep(300);
+  await until(() => papers[1].steps.length > 0);
   release();
   checkEqual("two documents can wait for the same package, and both say so", (await Promise.all(compiles)).map((c) => [c.succeeded, c.steps]),
     [[true, ["shared", null]], [true, ["shared", null]]]);
@@ -368,7 +368,8 @@ checkEqual("that takes no download", repository.takeRequests(), []);
   for (const [who, { logs }] of [["opens a document that needs five slow packages", opening], ["adds them to one that is open", adding]]) {
     check(`whoever ${who} types on and never hears that one is missing`, logs.length > 0 && logs.every(isWhole), logs.join("\n"));
   }
-  check("although their compile was stopped on the way", adding.heard.filter(({ compiling }) => compiling).length > 1);
+  // Otherwise the second document waits until the first one has them all.
+  if (compilesSeveral) check("although their compile was stopped on the way", adding.heard.filter(({ compiling }) => compiling).length > 1);
   checkEqual("each of them is downloaded once", repository.takeRequests(), five.map((name) => `${name}.tar.xz`));
 }
 

@@ -1,6 +1,7 @@
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
 import net from "node:net";
+import { availableParallelism } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -31,6 +32,9 @@ export function finish() {
   console.log(`${failures} failed`);
   process.exitCode = failures === 0 ? 0 : 1;
 }
+
+/** Whether the server compiles more than one document at a time here. It keeps half of the processors for everything else. */
+export const compilesSeveral = availableParallelism() > 3;
 
 export const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 

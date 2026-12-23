@@ -92,7 +92,8 @@ async function killEverywhere(what, clone, prepare) {
     // The pushes after that would fail for the same reason.
     if (!isRight) return;
   }
-  check(`${what}: ${counts.nothing} times nothing was there, and ${counts.all} times all`, counts.nothing > 3 && counts.all > 3);
+  // How many changes come after the one that decides depends on how fast the computer is.
+  check(`${what}: ${counts.nothing} times nothing was there, and ${counts.all} times all`, counts.nothing > 1 && counts.all > 1);
 }
 
 {

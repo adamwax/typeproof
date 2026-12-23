@@ -59,6 +59,12 @@ jobs:
           TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
         run: lake exe release $TAG
 
+      # The containers have the kernel of this machine, which is Ubuntu's. It keeps bubblewrap from working where Ubuntu's own rules for it
+      # are missing, as in Debian.
+      - name: Let bubblewrap work in containers
+        if: runner.os == 'Linux'
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
       - name: Try it where nothing is installed
         run: lake exe try-release .lake/build/release/typeproof-*.tar.gz ${{ matrix.systems }}
 

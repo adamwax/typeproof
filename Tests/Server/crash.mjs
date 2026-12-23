@@ -102,7 +102,7 @@ await server.kill();
   const comeIn = async () => {
     const socket = await person.join(other);
     socket.send("openDoc", small);
-    await socket.next("snapshot");
+    await socket.until(() => socket.messages.splice(0).find(({ snapshot }) => snapshot), "the file");
     return socket;
   };
   let talker = await comeIn();

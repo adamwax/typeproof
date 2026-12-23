@@ -2,7 +2,7 @@
 // what somebody has typed never disappears from the page again.
 import { readFileSync } from "node:fs";
 import path from "node:path";
-import { check, checkEqual, finish, root as checkout, sleep } from "./lib.mjs";
+import { check, checkEqual, compilesSeveral, finish, root as checkout, sleep } from "./lib.mjs";
 import { codec, Editor, Person, Server, temporaryFolder } from "./client.mjs";
 
 /** Says what became of each page, and is still there after the test. */
@@ -737,10 +737,16 @@ async function watch(name, pace, rest, pauses = 0.08, slips = 0) {
   for (const socket of [reader.socket, writer.socket, other.socket]) await socket.close();
 }
 
-await Promise.all([
-  breakDown("crash", "if the engine crashes"),
-  breakDown("stuck", "if it hangs"),
-]);
+/** Goes through several documents, all at once if the server can do that. */
+async function goThrough(...trials) {
+  if (compilesSeveral) return Promise.all(trials.map((trial) => trial()));
+  for (const trial of trials) await trial();
+}
+
+await goThrough(
+  () => breakDown("crash", "if the engine crashes"),
+  () => breakDown("stuck", "if it hangs"),
+);
 // With one more document at a time, the server can be crowded. Then the next page waits for as long as the last one took.
 {
   const [project, root] = await start({ "main.tex": "rest 1000\npdf whole\nsay one\n" });
@@ -764,12 +770,12 @@ await Promise.all([
   checkEqual("pages go on after that", await reader.page(), [3, "say four", compiled.pdf]);
   for (const socket of [reader.socket, writer.socket]) await socket.close();
 }
-await Promise.all([
-  watch("with quick pages and short passes", 0, 100),
-  watch("with quick pages and long passes", 20, 2000),
-  watch("with pages that take a while", 150, 500),
-  watch("with commands that are not complete", 0, 1000, 0.4, 0.3),
-]);
+await goThrough(
+  () => watch("with quick pages and short passes", 0, 100),
+  () => watch("with quick pages and long passes", 20, 2000),
+  () => watch("with pages that take a while", 150, 500),
+  () => watch("with commands that are not complete", 0, 1000, 0.4, 0.3),
+);
 
 await server.kill();
 finish();

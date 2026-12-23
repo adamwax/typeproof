@@ -128,7 +128,7 @@ def testGaps (files : Tex.FileAccess) (font : Tex.WordFont) : TestM Unit := do
   IO.FS.withTempDir fun directory => do
     IO.FS.writeBinFile (directory / "gaps.pdf") pdf
     let text ← run "pdftotext" #["-raw", "gaps.pdf", "-"] directory
-    check "Poppler copies them with a space" ((text.splitOn "\n").take 3 == .replicate 3 "one two") text
+    check "Poppler copies them with a space" (((text.replace "\x0c" "\n").splitOn "\n").take 3 == .replicate 3 "one two") text
 
 /-- Sizes and looks of a font share its outlines, also in forms. What a PDF cannot have is left out. -/
 def testSharedWordFonts (files : Tex.FileAccess) (font : Tex.WordFont) : TestM Unit := do
